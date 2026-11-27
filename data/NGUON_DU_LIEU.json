@@ -1,0 +1,1164 @@
+{
+  "source_dir": "goc",
+  "files": {
+    "danh_muc_hanh_chinh/Danh mục hành chính trước sáp nhập (01-03-2025).json": {
+      "url": "https://raw.githubusercontent.com/thanglequoc/vietnamese-provinces-database/v2.4.1/json/full_json_generated_data_vn_units.json",
+      "bytes": 5151183,
+      "sha256": "9b0498612a737019374293273a31510757016e5a9c487e1782bab4443bf45309",
+      "license_note": "MIT, ghi nguồn theo kho"
+    },
+    "danh_muc_hanh_chinh/Danh mục hành chính sau sáp nhập (01-07-2025).json": {
+      "url": "https://raw.githubusercontent.com/thanglequoc/vietnamese-provinces-database/v3.0.2/json/full_json_generated_data_vn_units.json",
+      "bytes": 1488108,
+      "sha256": "e3f04916704a9a93e9eedbc8a4b53fcab32bb94190cb1d7c7d7604cac77c47b0",
+      "license_note": "MIT, ghi nguồn theo kho",
+      "upstream_bytes": 1488106,
+      "upstream_sha256": "2bee0ae9132c2a3148f0ee0c1aaacdf8b52bb801df975a2e1ed39d85e0db3b81",
+      "format_note": "Bản JSON v3.0.2 đã hiệu chỉnh hai mục theo Quyết định 19/2025/QĐ-TTg. URL và SHA-256 nguồn mô tả bản gốc.",
+      "official_correction_source_url": "https://vanban.chinhphu.vn/?classid=0&docid=214409&pageid=27160",
+      "local_corrections": [
+        {
+          "old_code": "06978",
+          "new_code": "06970",
+          "name": "Xã Ba Chẽ",
+          "province_code": "22",
+          "fields": {
+            "Code": {
+              "before": "06978",
+              "after": "06970"
+            }
+          }
+        },
+        {
+          "old_code": "00745",
+          "new_code": "00745",
+          "name": "Xã Phố Bảng",
+          "province_code": "08",
+          "fields": {
+            "Name": {
+              "before": "Phó Bảng",
+              "after": "Phố Bảng"
+            },
+            "FullName": {
+              "before": "Xã Phó Bảng",
+              "after": "Xã Phố Bảng"
+            }
+          }
+        }
+      ]
+    },
+    "van_ban_phap_ly/Nghị quyết 1685-2025 - Sắp xếp xã phường TP Hồ Chí Minh.pdf": {
+      "url": "https://datafiles.chinhphu.vn/cpp/files/vbpq/2025/6/1685-nq.signed.pdf",
+      "bytes": 794335,
+      "sha256": "a87e21460a5f7468f96f77eff6ce599fad226e2daef19848a4d23cee2d249921",
+      "license_note": "Văn bản chính thức được công bố"
+    },
+    "van_ban_phap_ly/Quyết định 19-2025 - Danh mục mã hành chính mới.pdf": {
+      "url": "https://datafiles.chinhphu.vn/cpp/files/vbpq/2025/7/19ttg.signed.pdf",
+      "bytes": 2631808,
+      "sha256": "2fd391335947affbfb86fa2b9438f0fdca90694e80887e205266542c3236aea1",
+      "license_note": "Văn bản chính thức được công bố"
+    },
+    "ranh_gioi_hanh_chinh/Ranh giới tỉnh thành - OCHA HDX (2025).geojson.zip": {
+      "url": "https://data.humdata.org/dataset/3cb544a9-9d04-4f54-94e2-93230efd8ceb/resource/048a6012-a8c2-4fa9-be87-cb6c01e9afbf/download/vnm_admin_boundaries.geojson.zip",
+      "bytes": 28415237,
+      "sha256": "0a74e8ee18eb84b21f980fa4bd2a3135d2bc42fbd6e31450472368ff48abe41b",
+      "license_note": "OCHA/HDX, CC BY 3.0 IGO"
+    },
+    "ranh_gioi_hanh_chinh/Ranh giới tỉnh thành và xã phường (v4.1.0).geojson.zip": {
+      "url": "https://raw.githubusercontent.com/thanglequoc/vietnamese-provinces-database/v4.1.0/json/vn_provinces_wards_geojson_2026-07-12__19_50_51.zip",
+      "bytes": 49848769,
+      "sha256": "854a8d1df27450c3cc92b0538f8b57f983e8750cd647e3cbb3111653b0082147",
+      "license_note": "Công bố trong kho MIT, dữ liệu bản đồ phái sinh từ sapnhap.bando.com.vn. Cần đối chiếu quyền phân phối lại với nguồn bản đồ gốc."
+    },
+    "bang_chuyen_doi_cu_moi/Bảng chuyển đổi mới cũ - Cục Thống kê.xlsx": {
+      "url": "https://danhmuchanhchinh.nso.gov.vn/TAPTIN/BangChuyendoi%C4%90VHCmoi_cu_final.xlsx",
+      "last_modified": "Thu, 23 Oct 2025 01:28:19 GMT",
+      "bytes": 1146952,
+      "sha256": "213966723785859dedd7c88965d6f12f8c3c508c91796e003804cf60a1054fc2",
+      "publisher": "Cục Thống kê, Bộ Tài chính",
+      "publisher_url": "https://danhmuchanhchinh.nso.gov.vn/Default.aspx",
+      "reference_date": "2025-07-01",
+      "worksheet": "Tổng hợp_không merge",
+      "worksheet_relationship_count": 10571
+    }
+  },
+  "derived_files": {
+    "goc/bang_chuyen_doi_cu_moi/phan_loai_chuyen_doi/01 - Giữ nguyên xã phường và tỉnh thành.csv": {
+      "type": "classified_administrative_relationships",
+      "classification": "Giữ nguyên xã phường và tỉnh thành",
+      "classification_rule": "Giữ nguyên tên, loại và tỉnh/thành của đơn vị.",
+      "reference_date": "2025-07-01",
+      "format": "CSV UTF-8 with BOM",
+      "bytes": 27172,
+      "sha256": "b4133c13f4b55f0c624aabf2a64b70901be12caa7951b0a899b87701144376a0",
+      "row_count": 79,
+      "source_path_from_data": "goc/bang_chuyen_doi_cu_moi/Bảng chuyển đổi mới cũ - Cục Thống kê.xlsx",
+      "source_sha256": "213966723785859dedd7c88965d6f12f8c3c508c91796e003804cf60a1054fc2",
+      "source_worksheet": "Tổng hợp_không merge",
+      "rows_from_workbook": 79
+    },
+    "goc/bang_chuyen_doi_cu_moi/phan_loai_chuyen_doi/02 - Giữ nguyên xã phường, đổi tỉnh thành.csv": {
+      "type": "classified_administrative_relationships",
+      "classification": "Giữ nguyên xã phường, đổi tỉnh thành",
+      "classification_rule": "Giữ nguyên tên và loại, đổi tỉnh/thành trực thuộc.",
+      "reference_date": "2025-07-01",
+      "format": "CSV UTF-8 with BOM",
+      "bytes": 16933,
+      "sha256": "b78a108101bc1632fb81ca0090083aede5c33101c50bb7861436705500ac6f68",
+      "row_count": 48,
+      "source_path_from_data": "goc/bang_chuyen_doi_cu_moi/Bảng chuyển đổi mới cũ - Cục Thống kê.xlsx",
+      "source_sha256": "213966723785859dedd7c88965d6f12f8c3c508c91796e003804cf60a1054fc2",
+      "source_worksheet": "Tổng hợp_không merge",
+      "rows_from_workbook": 48
+    },
+    "goc/bang_chuyen_doi_cu_moi/phan_loai_chuyen_doi/03 - Nhập nguyên vào đơn vị mới.csv": {
+      "type": "classified_administrative_relationships",
+      "classification": "Nhập nguyên vào đơn vị mới",
+      "classification_rule": "Nhập toàn bộ đơn vị cũ vào một đích nhận nhiều đơn vị cũ.",
+      "reference_date": "2025-07-01",
+      "format": "CSV UTF-8 with BOM",
+      "bytes": 3321212,
+      "sha256": "a0978bdf750ea5d48d7420a5968dbae2d2ce4e059a7c81dcdd9cd6e2a3dcf7a4",
+      "row_count": 9462,
+      "source_path_from_data": "goc/bang_chuyen_doi_cu_moi/Bảng chuyển đổi mới cũ - Cục Thống kê.xlsx",
+      "source_sha256": "213966723785859dedd7c88965d6f12f8c3c508c91796e003804cf60a1054fc2",
+      "source_worksheet": "Tổng hợp_không merge",
+      "rows_from_workbook": 9462
+    },
+    "goc/bang_chuyen_doi_cu_moi/phan_loai_chuyen_doi/04 - Chia đơn vị cũ sang nhiều đơn vị mới.csv": {
+      "type": "classified_administrative_relationships",
+      "classification": "Chia đơn vị cũ sang nhiều đơn vị mới",
+      "classification_rule": "Đơn vị cũ chuyển sang nhiều đích theo diện tích hoặc dân số.",
+      "reference_date": "2025-07-01",
+      "format": "CSV UTF-8 with BOM",
+      "bytes": 360035,
+      "sha256": "f919fd780d263645721784bc9186304cae1eab4def8682ef22bfa8a1330206b4",
+      "row_count": 972,
+      "source_path_from_data": "goc/bang_chuyen_doi_cu_moi/Bảng chuyển đổi mới cũ - Cục Thống kê.xlsx",
+      "source_sha256": "213966723785859dedd7c88965d6f12f8c3c508c91796e003804cf60a1054fc2",
+      "source_worksheet": "Tổng hợp_không merge",
+      "rows_from_workbook": 971
+    },
+    "goc/bang_chuyen_doi_cu_moi/phan_loai_chuyen_doi/05 - Chuyển huyện cũ thành đặc khu.csv": {
+      "type": "classified_administrative_relationships",
+      "classification": "Chuyển huyện cũ thành đặc khu",
+      "classification_rule": "Chuyển toàn bộ huyện cũ thành đặc khu.",
+      "reference_date": "2025-07-01",
+      "format": "CSV UTF-8 with BOM",
+      "bytes": 2762,
+      "sha256": "1381fad123ac357428e3317e05b80aa62356438d5ec77032a8887215b72772f6",
+      "row_count": 6,
+      "source_path_from_data": "goc/bang_chuyen_doi_cu_moi/Bảng chuyển đổi mới cũ - Cục Thống kê.xlsx",
+      "source_sha256": "213966723785859dedd7c88965d6f12f8c3c508c91796e003804cf60a1054fc2",
+      "source_worksheet": "Tổng hợp_không merge",
+      "rows_from_workbook": 5
+    },
+    "goc/bang_chuyen_doi_cu_moi/phan_loai_chuyen_doi/06 - Đổi tên hoặc loại đơn vị cùng cấp.csv": {
+      "type": "classified_administrative_relationships",
+      "classification": "Đổi tên hoặc loại đơn vị cùng cấp",
+      "classification_rule": "Một đích nhận toàn bộ một đơn vị cũ cùng cấp và đổi tên hoặc loại.",
+      "reference_date": "2025-07-01",
+      "format": "CSV UTF-8 with BOM",
+      "bytes": 2136,
+      "sha256": "a3b76a42fbf2db9cfa9f6e7e443cedd2c05d8e2799d33d2d5c3d81255c36aac6",
+      "row_count": 5,
+      "source_path_from_data": "goc/bang_chuyen_doi_cu_moi/Bảng chuyển đổi mới cũ - Cục Thống kê.xlsx",
+      "source_sha256": "213966723785859dedd7c88965d6f12f8c3c508c91796e003804cf60a1054fc2",
+      "source_worksheet": "Tổng hợp_không merge",
+      "rows_from_workbook": 5
+    }
+  },
+  "active_conversion_dataset": {
+    "reference_date": "2025-07-01",
+    "row_count": 10572,
+    "row_count_with_territorial_change": 10570,
+    "files_from_data": [
+      "goc/bang_chuyen_doi_cu_moi/phan_loai_chuyen_doi/01 - Giữ nguyên xã phường và tỉnh thành.csv",
+      "goc/bang_chuyen_doi_cu_moi/phan_loai_chuyen_doi/02 - Giữ nguyên xã phường, đổi tỉnh thành.csv",
+      "goc/bang_chuyen_doi_cu_moi/phan_loai_chuyen_doi/03 - Nhập nguyên vào đơn vị mới.csv",
+      "goc/bang_chuyen_doi_cu_moi/phan_loai_chuyen_doi/04 - Chia đơn vị cũ sang nhiều đơn vị mới.csv",
+      "goc/bang_chuyen_doi_cu_moi/phan_loai_chuyen_doi/05 - Chuyển huyện cũ thành đặc khu.csv",
+      "goc/bang_chuyen_doi_cu_moi/phan_loai_chuyen_doi/06 - Đổi tên hoặc loại đơn vị cùng cấp.csv"
+    ]
+  },
+  "conversion_provenance": {
+    "workbook_path_from_data": "goc/bang_chuyen_doi_cu_moi/Bảng chuyển đổi mới cũ - Cục Thống kê.xlsx",
+    "workbook_rows_used": 10570,
+    "official_resolutions_index": "https://xaydungchinhsach.chinhphu.vn/toan-van-34-nghi-quyet-cua-ubtvqh-ve-sap-xep-cac-don-vi-hanh-chinh-cap-xa-119250616215143373.htm",
+    "official_ward_codes_url": "https://www.nso.gov.vn/wp-content/uploads/2025/07/19_2025_qd-ttg_30062025-signed-6-143-da-nen.pdf",
+    "excluded_workbook_rows": [
+      {
+        "excel_row": 4748,
+        "reason": "Địa bàn bãi bồi ven biển do huyện Kim Sơn quản lý."
+      }
+    ],
+    "supplementary_relationships": [
+      {
+        "xa_cu": "Xã Hòa Thắng",
+        "huyen_cu": "Huyện Bắc Bình",
+        "tinh_cu": "Tỉnh Bình Thuận",
+        "xa_moi": "Xã Hồng Thái",
+        "tinh_moi": "Tỉnh Lâm Đồng",
+        "ma_xa_moi": "23041",
+        "pham_vi_chuyen": "mot_phan",
+        "nghi_quyet": "1671/NQ-UBTVQH15",
+        "khoan": "46",
+        "url_nghi_quyet": "https://xaydungchinhsach.chinhphu.vn/toan-van-nghi-quyet-so-1671-nq-ubtvqh15-sap-xep-cac-dvhc-cap-xa-cua-tinh-lam-dong-nam-2025-119250616201715664.htm"
+      },
+      {
+        "xa_cu": "Huyện Kiên Hải",
+        "huyen_cu": "Huyện Kiên Hải",
+        "tinh_cu": "Tỉnh Kiên Giang",
+        "xa_moi": "Đặc khu Kiên Hải",
+        "tinh_moi": "Tỉnh An Giang",
+        "ma_xa_moi": "31108",
+        "pham_vi_chuyen": "toan_bo",
+        "nghi_quyet": "1654/NQ-UBTVQH15",
+        "khoan": "94",
+        "url_nghi_quyet": "https://xaydungchinhsach.chinhphu.vn/toan-van-nghi-quyet-so-1654-nq-ubtvqh15-sap-xep-cac-dvhc-cap-xa-cua-tinh-an-giang-nam-2025-119250616191813652.htm"
+      }
+    ],
+    "workbook_field_corrections": {
+      "1260": {
+        "resolution": "1684/NQ-UBTVQH15",
+        "clause": 28,
+        "resolution_url": "https://xaydungchinhsach.chinhphu.vn/toan-van-nghi-quyet-so-1684-nq-ubtvqh15-sap-xep-cac-dvhc-cap-xa-cua-tinh-tuyen-quang-nam-2025-119250616211706973.htm",
+        "fields": {
+          "ma_xa_cu": {
+            "before": "02485",
+            "after": "02482",
+            "evidence": "Danh mục của Tổng cục Thống kê"
+          }
+        }
+      },
+      "2331": {
+        "resolution": "1683/NQ-UBTVQH15",
+        "clause": 39,
+        "resolution_url": "https://xaydungchinhsach.chinhphu.vn/toan-van-nghi-quyet-so-1683-nq-ubtvqh15-sap-xep-cac-dvhc-cap-xa-cua-tinh-thai-nguyen-nam-2025-119250616205855207.htm",
+        "fields": {
+          "xa_moi": {
+            "before": "Xã Điềm Thuỵ",
+            "after": "Xã Điềm Thụy",
+            "evidence": "Quyết định 19/2025/QĐ-TTg, Phụ lục II, mã 05941"
+          }
+        }
+      },
+      "2333": {
+        "resolution": "1683/NQ-UBTVQH15",
+        "clause": 39,
+        "resolution_url": "https://xaydungchinhsach.chinhphu.vn/toan-van-nghi-quyet-so-1683-nq-ubtvqh15-sap-xep-cac-dvhc-cap-xa-cua-tinh-thai-nguyen-nam-2025-119250616205855207.htm",
+        "fields": {
+          "xa_moi": {
+            "before": "Xã Điềm Thuỵ",
+            "after": "Xã Điềm Thụy",
+            "evidence": "Quyết định 19/2025/QĐ-TTg, Phụ lục II, mã 05941"
+          }
+        }
+      },
+      "2332": {
+        "resolution": "1683/NQ-UBTVQH15",
+        "clause": 39,
+        "resolution_url": "https://xaydungchinhsach.chinhphu.vn/toan-van-nghi-quyet-so-1683-nq-ubtvqh15-sap-xep-cac-dvhc-cap-xa-cua-tinh-thai-nguyen-nam-2025-119250616205855207.htm",
+        "fields": {
+          "xa_moi": {
+            "before": "Xã Điềm Thuỵ",
+            "after": "Xã Điềm Thụy",
+            "evidence": "Quyết định 19/2025/QĐ-TTg, Phụ lục II, mã 05941"
+          }
+        }
+      },
+      "426": {
+        "resolution": "1656/NQ-UBTVQH15",
+        "clause": 110,
+        "resolution_url": "https://xaydungchinhsach.chinhphu.vn/toan-van-nghi-quyet-so-1656-nq-ubtvqh15-sap-xep-cac-dvhc-cap-xa-cua-thanh-pho-ha-noi-nam-2025-119250616192433872.htm",
+        "fields": {
+          "ma_xa_cu": {
+            "before": "00553",
+            "after": "00556",
+            "evidence": "Danh mục của Tổng cục Thống kê"
+          }
+        }
+      },
+      "2817": {
+        "resolution": "1658/NQ-UBTVQH15",
+        "clause": 73,
+        "resolution_url": "https://xaydungchinhsach.chinhphu.vn/toan-van-nghi-quyet-so-1658-nq-ubtvqh15-sap-xep-cac-dvhc-cap-xa-cua-tinh-bac-ninh-nam-2025-119250616193651987.htm",
+        "fields": {
+          "xa_cu": {
+            "before": "Phường Trạng Hạ",
+            "after": "Phường Trang Hạ",
+            "evidence": "Nghị quyết 1658, khoản 73"
+          }
+        }
+      },
+      "4381": {
+        "resolution": "1674/NQ-UBTVQH15",
+        "clause": 102,
+        "resolution_url": "https://xaydungchinhsach.chinhphu.vn/toan-van-nghi-quyet-so-1674-nq-ubtvqh15-sap-xep-cac-dvhc-cap-xa-cua-tinh-ninh-binh-nam-2025-119250616203223135.htm",
+        "fields": {
+          "xa_cu": {
+            "before": "Phường Tiên Sơn",
+            "after": "Xã Tiên Sơn",
+            "evidence": "Nghị quyết 829/NQ-UBTVQH14 và hồ sơ ngày 03/06/2025 của UBND xã Tiên Sơn"
+          }
+        }
+      },
+      "10030": {
+        "resolution": "1654/NQ-UBTVQH15",
+        "clause": 97,
+        "resolution_url": "https://xaydungchinhsach.chinhphu.vn/toan-van-nghi-quyet-so-1654-nq-ubtvqh15-sap-xep-cac-dvhc-cap-xa-cua-tinh-an-giang-nam-2025-119250616191813652.htm",
+        "fields": {
+          "tinh_cu": {
+            "before": "Tỉnh An Giang",
+            "after": "Tỉnh Kiên Giang",
+            "evidence": "Danh mục trước 01/07/2025 và mã xã cũ"
+          },
+          "ma_tinh_cu": {
+            "before": "89",
+            "after": "91",
+            "evidence": "Danh mục trước 01/07/2025 và mã xã cũ"
+          }
+        }
+      },
+      "10460": {
+        "resolution": "1655/NQ-UBTVQH15",
+        "clause": 36,
+        "resolution_url": "https://xaydungchinhsach.chinhphu.vn/toan-van-nghi-quyet-so-1655-nq-ubtvqh15-sap-xep-cac-dvhc-cap-xa-cua-tinh-ca-mau-nam-2025-11925061619471695.htm",
+        "fields": {
+          "xa_cu": {
+            "before": "Thi trấn Ngan Dừa",
+            "after": "Thị trấn Ngan Dừa",
+            "evidence": "Nghị quyết 1655, khoản 36"
+          }
+        }
+      },
+      "912": {
+        "resolution": "1657/NQ-UBTVQH15",
+        "clause": 38,
+        "resolution_url": "https://xaydungchinhsach.chinhphu.vn/nghi-quyet-1657-nq-ubtvqh15-ve-viec-sap-xep-cac-don-vi-hanh-chinh-cap-xa-cua-tinh-cao-bang-nam-2025-119250616223837133.htm",
+        "fields": {
+          "ma_xa_cu": {
+            "before": "01615",
+            "after": "01651",
+            "evidence": "Danh mục của Bộ Tài nguyên và Môi trường"
+          }
+        }
+      },
+      "6225": {
+        "resolution": "1675/NQ-UBTVQH15",
+        "clause": 15,
+        "resolution_url": "https://xaydungchinhsach.chinhphu.vn/toan-van-nghi-quyet-so-1675-nq-ubtvqh15-sap-xep-cac-dvhc-cap-xa-cua-thanh-pho-hue-nam-2025-119250616195617897.htm",
+        "fields": {
+          "xa_cu": {
+            "before": "Phường Đúc",
+            "after": "Phường Phường Đúc",
+            "evidence": "Nghị quyết 1675, khoản 15 và hồ sơ UBND thành phố Huế"
+          }
+        }
+      },
+      "7179": {
+        "resolution": "1664/NQ-UBTVQH15",
+        "clause": 71,
+        "resolution_url": "https://xaydungchinhsach.chinhphu.vn/toan-van-nghi-quyet-so-1664-nq-ubtvqh15-sap-xep-cac-dvhc-cap-xa-cua-tinh-gia-lai-nam-2025-119250616194200895.htm",
+        "fields": {
+          "xa_cu": {
+            "before": "Xã Đắk Kơ Ning",
+            "after": "Xã Đăk Kơ Ning",
+            "evidence": "Nghị quyết 1664, khoản 71"
+          }
+        }
+      },
+      "7169": {
+        "resolution": "1664/NQ-UBTVQH15",
+        "clause": 93,
+        "resolution_url": "https://xaydungchinhsach.chinhphu.vn/toan-van-nghi-quyet-so-1664-nq-ubtvqh15-sap-xep-cac-dvhc-cap-xa-cua-tinh-gia-lai-nam-2025-119250616194200895.htm",
+        "fields": {
+          "xa_cu": {
+            "before": "Xã Đăk Trôi",
+            "after": "Xã Đak Trôi",
+            "evidence": "Nghị quyết 1664, khoản 93"
+          }
+        }
+      },
+      "7951": {
+        "resolution": "1671/NQ-UBTVQH15",
+        "clause": 77,
+        "resolution_url": "https://xaydungchinhsach.chinhphu.vn/toan-van-nghi-quyet-so-1671-nq-ubtvqh15-sap-xep-cac-dvhc-cap-xa-cua-tinh-lam-dong-nam-2025-119250616201715664.htm",
+        "fields": {
+          "xa_cu": {
+            "before": "Xã Đăk Wil",
+            "after": "Xã Đắk Wil",
+            "evidence": "Nghị quyết 1671, khoản 77"
+          }
+        }
+      },
+      "7560": {
+        "resolution": "1660/NQ-UBTVQH15",
+        "clause": 80,
+        "resolution_url": "https://xaydungchinhsach.chinhphu.vn/toan-van-nghi-quyet-so-1660-nq-ubtvqh15-sap-xep-cac-dvhc-cap-xa-cua-tinh-dak-lak-nam-2025-119250616215112462.htm",
+        "fields": {
+          "xa_cu": {
+            "before": "Xuân Phước",
+            "after": "Xã Xuân Phước",
+            "evidence": "Nghị quyết 1660, khoản 80"
+          }
+        }
+      },
+      "7559": {
+        "resolution": "1660/NQ-UBTVQH15",
+        "clause": 80,
+        "resolution_url": "https://xaydungchinhsach.chinhphu.vn/toan-van-nghi-quyet-so-1660-nq-ubtvqh15-sap-xep-cac-dvhc-cap-xa-cua-tinh-dak-lak-nam-2025-119250616215112462.htm",
+        "fields": {
+          "xa_cu": {
+            "before": "Xuân Quang 3",
+            "after": "Xã Xuân Quang 3",
+            "evidence": "Nghị quyết 1660, khoản 80"
+          }
+        }
+      },
+      "7513": {
+        "resolution": "1660/NQ-UBTVQH15",
+        "clause": 94,
+        "resolution_url": "https://xaydungchinhsach.chinhphu.vn/toan-van-nghi-quyet-so-1660-nq-ubtvqh15-sap-xep-cac-dvhc-cap-xa-cua-tinh-dak-lak-nam-2025-119250616215112462.htm",
+        "fields": {
+          "xa_cu": {
+            "before": "Phường Hòa Tân Đông",
+            "after": "Xã Hòa Tân Đông",
+            "evidence": "Nghị quyết 1660, khoản 94"
+          }
+        }
+      },
+      "8914": {
+        "resolution": "1682/NQ-UBTVQH15",
+        "clause": 84,
+        "resolution_url": "https://xaydungchinhsach.chinhphu.vn/toan-van-nghi-quyet-so-1682-nq-ubtvqh15-sap-xep-cac-dvhc-cap-xa-cua-tinh-tay-ninh-nam-2025-119250616210257367.htm",
+        "fields": {
+          "tinh_cu": {
+            "before": "Tỉnh Tiền Giang",
+            "after": "Tỉnh Long An",
+            "evidence": "Danh mục trước 01/07/2025 và mã xã cũ"
+          },
+          "ma_tinh_cu": {
+            "before": "82",
+            "after": "80",
+            "evidence": "Danh mục trước 01/07/2025 và mã xã cũ"
+          }
+        }
+      },
+      "7742": {
+        "resolution": "1660/NQ-UBTVQH15",
+        "clause": 29,
+        "resolution_url": "https://xaydungchinhsach.chinhphu.vn/toan-van-nghi-quyet-so-1660-nq-ubtvqh15-sap-xep-cac-dvhc-cap-xa-cua-tinh-dak-lak-nam-2025-119250616215112462.htm",
+        "fields": {
+          "xa_moi": {
+            "before": "Xa Ea Kly",
+            "after": "Xã Ea Kly",
+            "evidence": "Khoản 29 Nghị quyết 1660/NQ-UBTVQH15 và danh sách mã cấp xã của Cục Thống kê."
+          }
+        }
+      },
+      "7743": {
+        "resolution": "1660/NQ-UBTVQH15",
+        "clause": 29,
+        "resolution_url": "https://xaydungchinhsach.chinhphu.vn/toan-van-nghi-quyet-so-1660-nq-ubtvqh15-sap-xep-cac-dvhc-cap-xa-cua-tinh-dak-lak-nam-2025-119250616215112462.htm",
+        "fields": {
+          "xa_moi": {
+            "before": "Xa Ea Kly",
+            "after": "Xã Ea Kly",
+            "evidence": "Khoản 29 Nghị quyết 1660/NQ-UBTVQH15 và danh sách mã cấp xã của Cục Thống kê."
+          }
+        }
+      },
+      "6211": {
+        "resolution": "1680/NQ-UBTVQH15",
+        "clause": 77,
+        "resolution_url": "https://xaydungchinhsach.chinhphu.vn/toan-van-nghi-quyet-so-1680-nq-ubtvqh15-sap-xep-cac-dvhc-cap-xa-cua-tinh-quang-tri-nam-2025-119250616205443422.htm",
+        "fields": {
+          "ma_tinh_cu": {
+            "before": "44",
+            "after": "45",
+            "evidence": "Danh mục của Tổng cục Thống kê ghi huyện Cồn Cỏ mã 471 thuộc tỉnh Quảng Trị mã 45."
+          }
+        }
+      }
+    },
+    "additional_references": {
+      "tien_son_old_unit_type": "https://datafiles.chinhphu.vn/cpp/files/vbpq/2019/12/829.signed.pdf",
+      "tien_son_old_june_2025": "https://thamvan.mae.gov.vn/Uploads/20062025/A720.6.%20BC%20DTM%20DA%20KDT%20DONG%20NAM%20TIEN%20SON-HA%20NAM.pdf",
+      "phuong_duc_old_unit_name": "https://hue.gov.vn/Portals/0/Uploads/VBPL/Nam2025/T2/00.00.H57-311-QD-UBND-2025-PL1_signed.pdf",
+      "ma_xa_cu_my_hung": "https://ceid.gov.vn/wp-content/uploads/2023/05/454-qd-btnmt_Signed.pdf",
+      "ma_xa_cu_phu_thinh": "https://portal.thongke.gov.vn/khontnn/DanhMucHC.aspx?H=075&T=08",
+      "ma_xa_cu_dang_xa": "https://portal.thongke.gov.vn/khontnn/DanhMucHC.aspx?H=018&T=01",
+      "ma_tinh_cu_con_co": "https://portal.thongke.gov.vn/khontnn/DanhMucHC.aspx?H=471&T=45",
+      "ten_xa_moi_ea_kly": "https://www.nso.gov.vn/wp-content/uploads/2025/06/Danh-sach-va-ma-so-cac-don-vi-hanh-chinh-cap-xa.pdf"
+    },
+    "scope_source": "Phạm vi chuyển được chuẩn hóa theo từng khoản nghị quyết. Ghi chú gốc của Cục Thống kê giữ tại cột riêng."
+  },
+  "catalog_alignment": {
+    "new_catalog_reference_date": "2025-07-01",
+    "new_catalog_decision_url": "https://vanban.chinhphu.vn/?classid=0&docid=214409&pageid=27160",
+    "new_catalog_official_list_url": "https://www.nso.gov.vn/wp-content/uploads/2025/07/19_2025_qd-ttg_30062025-signed-6-143-da-nen.pdf",
+    "historical_catalog_source_url": "https://danhmuchanhchinh.nso.gov.vn/Default.aspx",
+    "historical_catalog_export_settings": "Chọn cấp Tỉnh, chọn ngày, Thực hiện, đánh dấu Quận Huyện, Phường Xã, Xuất Excel.",
+    "historical_catalog_export_checks": {
+      "2025-03-01": {
+        "ward_rows": 9843,
+        "sha256": "5fb80295009de9e1a97ac50ffcb5a37e9c4c8a65b67f6383c6f4b1d0cea514ae"
+      },
+      "2025-06-30": {
+        "ward_rows": 9843,
+        "sha256": "5fb80295009de9e1a97ac50ffcb5a37e9c4c8a65b67f6383c6f4b1d0cea514ae"
+      }
+    },
+    "historical_catalog_note": "Hai bản xuất có cùng tập mã, tên và đơn vị trực thuộc. Cả hai có đủ 186 mã đang đối chiếu và thiếu 192 mã thuộc tỉnh Bắc Giang cũ (24).",
+    "old_name_aliases_by_ward_code": {
+      "00712": {
+        "xa_cu": "Thị trấn Phó Bảng"
+      },
+      "00736": {
+        "xa_cu": "Xã Xà Phìn"
+      },
+      "00829": {
+        "xa_cu": "Xã Sủng Tráng"
+      },
+      "01060": {
+        "xa_cu": "Xã Sán Xả Hồ"
+      },
+      "01087": {
+        "xa_cu": "Xã Nậm Tỵ"
+      },
+      "01483": {
+        "xa_cu": "Xã Phong Nậm"
+      },
+      "01978": {
+        "xa_cu": "Xã Sĩ Bình"
+      },
+      "02263": {
+        "xa_cu": "Xã Khau Tinh"
+      },
+      "02431": {
+        "xa_cu": "Xã Quí Quân"
+      },
+      "02755": {
+        "xa_cu": "Xã Tả Ngải Chồ"
+      },
+      "02836": {
+        "xa_cu": "Xã Nàn Xín"
+      },
+      "02902": {
+        "xa_cu": "Thị trấn N.T Phong Hải"
+      },
+      "03073": {
+        "xa_cu": "Xã Nậm Rạng"
+      },
+      "03076": {
+        "xa_cu": "Xã Nậm Chầy"
+      },
+      "03115": {
+        "xa_cu": "Xã Thẩm Dương"
+      },
+      "03177": {
+        "xa_cu": "Xã Huổi Lếnh"
+      },
+      "03178": {
+        "xa_cu": "Xã Xá Tổng"
+      },
+      "03223": {
+        "xa_cu": "Xã Xín Chải"
+      },
+      "03244": {
+        "xa_cu": "Xã Sáng Nhè"
+      },
+      "03352": {
+        "xa_cu": "Xã Noọng Hẹt"
+      },
+      "03370": {
+        "xa_cu": "Xã Pú Nhi"
+      },
+      "03379": {
+        "xa_cu": "Xã Luân Giới"
+      },
+      "03391": {
+        "xa_cu": "Xã Lả Nhì Thàng"
+      },
+      "03448": {
+        "xa_cu": "Xã Pa Vệ Sử"
+      },
+      "03460": {
+        "xa_cu": "Xã Hua Bun"
+      },
+      "03469": {
+        "xa_cu": "Xã Kan Hồ"
+      },
+      "03565": {
+        "xa_cu": "Xã Tông Qua Lìn"
+      },
+      "03574": {
+        "xa_cu": "Xã Ma Ly Pho"
+      },
+      "03640": {
+        "xa_cu": "Xã Tà Gia"
+      },
+      "03712": {
+        "xa_cu": "Xã Nậm ét"
+      },
+      "03754": {
+        "xa_cu": "Xã Noong Lay"
+      },
+      "03826": {
+        "xa_cu": "Xã Nậm Păm"
+      },
+      "04162": {
+        "xa_cu": "Xã Nà Ơt"
+      },
+      "04174": {
+        "xa_cu": "Xã Pú Pẩu"
+      },
+      "04456": {
+        "xa_cu": "Thị trấn Mù Căng Chải"
+      },
+      "04486": {
+        "xa_cu": "Xã Dế Su Phình"
+      },
+      "04603": {
+        "xa_cu": "Xã Tà Si Láng"
+      },
+      "04618": {
+        "xa_cu": "Xã Hát Lìu"
+      },
+      "04621": {
+        "xa_cu": "Thị trấn NT Liên Sơn"
+      },
+      "04627": {
+        "xa_cu": "Thị trấn NT Trần Phú"
+      },
+      "05083": {
+        "xa_cu": "Xã Mi Hòa"
+      },
+      "05245": {
+        "xa_cu": "Xã Săm Khóe"
+      },
+      "05431": {
+        "xa_cu": "Phường Quán Triều"
+      },
+      "06616": {
+        "xa_cu": "Thị trấn NT Thái Bình"
+      },
+      "11092": {
+        "xa_cu": "Xã Bình Lăng"
+      },
+      "12538": {
+        "xa_cu": "Xã An Quí"
+      },
+      "12664": {
+        "xa_cu": "Xã Kim Chung"
+      },
+      "13141": {
+        "xa_cu": "Xã Vũ Quí"
+      },
+      "15076": {
+        "xa_cu": "Xã Vân Âm"
+      },
+      "15712": {
+        "xa_cu": "Xã Văn Sơn"
+      },
+      "16774": {
+        "xa_cu": "Xã Căm Muộn"
+      },
+      "16906": {
+        "xa_cu": "Xã Lưỡng Minh"
+      },
+      "18007": {
+        "xa_cu": "Xã Hưng Yên"
+      },
+      "18391": {
+        "xa_cu": "Xã Cỗ Đạm"
+      },
+      "19114": {
+        "xa_cu": "Thị trấn NT Việt Trung"
+      },
+      "19246": {
+        "xa_cu": "Thị trấn NT Lệ Ninh"
+      },
+      "19564": {
+        "xa_cu": "Xã Đa Krông"
+      },
+      "20440": {
+        "xa_cu": "Xã Ga Ri"
+      },
+      "20443": {
+        "xa_cu": "Xã A Xan"
+      },
+      "20452": {
+        "xa_cu": "Xã A Nông"
+      },
+      "20455": {
+        "xa_cu": "Xã A Tiêng"
+      },
+      "20458": {
+        "xa_cu": "Xã Bha Lê"
+      },
+      "20461": {
+        "xa_cu": "Xã A Vương"
+      },
+      "20467": {
+        "xa_cu": "Thị trấn P Rao"
+      },
+      "20491": {
+        "xa_cu": "Xã Za Hung"
+      },
+      "20494": {
+        "xa_cu": "Xã Mà Cooi"
+      },
+      "20497": {
+        "xa_cu": "Xã Ka Dăng"
+      },
+      "20698": {
+        "xa_cu": "Xã Laêê"
+      },
+      "20701": {
+        "xa_cu": "Xã Zuôich"
+      },
+      "20710": {
+        "xa_cu": "Xã Tà Bhinh"
+      },
+      "22192": {
+        "xa_cu": "Xã Eachà Rang"
+      },
+      "22225": {
+        "xa_cu": "Xã EaBar"
+      },
+      "22228": {
+        "xa_cu": "Xã EaBia"
+      },
+      "22231": {
+        "xa_cu": "Xã EaTrol"
+      },
+      "22237": {
+        "xa_cu": "Xã Ealy"
+      },
+      "23140": {
+        "xa_cu": "Xã Thuận Quí"
+      },
+      "23272": {
+        "huyen_cu": "Huyện Phú Quí"
+      },
+      "23275": {
+        "huyen_cu": "Huyện Phú Quí"
+      },
+      "23278": {
+        "huyen_cu": "Huyện Phú Quí"
+      },
+      "23311": {
+        "xa_cu": "Xã Đắk Cấm"
+      },
+      "23323": {
+        "xa_cu": "Xã Đắk Blà"
+      },
+      "23335": {
+        "xa_cu": "Xã Đắk Rơ Wa"
+      },
+      "23341": {
+        "xa_cu": "Thị trấn Đắk Glei"
+      },
+      "23344": {
+        "xa_cu": "Xã Đắk Blô"
+      },
+      "23347": {
+        "xa_cu": "Xã Đắk Man"
+      },
+      "23350": {
+        "xa_cu": "Xã Đắk Nhoong"
+      },
+      "23353": {
+        "xa_cu": "Xã Đắk Pék"
+      },
+      "23356": {
+        "xa_cu": "Xã Đắk Choong"
+      },
+      "23368": {
+        "xa_cu": "Xã Đắk Long"
+      },
+      "23371": {
+        "xa_cu": "Xã Đắk KRoong"
+      },
+      "23374": {
+        "xa_cu": "Xã Đắk Môn"
+      },
+      "23380": {
+        "xa_cu": "Xã Đắk Ang"
+      },
+      "23383": {
+        "xa_cu": "Xã Đắk Dục"
+      },
+      "23386": {
+        "xa_cu": "Xã Đắk Nông"
+      },
+      "23389": {
+        "xa_cu": "Xã Đắk Xú"
+      },
+      "23392": {
+        "xa_cu": "Xã Đắk Kan"
+      },
+      "23395": {
+        "xa_cu": "Xã Bờ Y"
+      },
+      "23401": {
+        "xa_cu": "Thị trấn Đắk Tô"
+      },
+      "23404": {
+        "xa_cu": "Xã Ngọc Lây"
+      },
+      "23407": {
+        "xa_cu": "Xã Đắk Na"
+      },
+      "23413": {
+        "xa_cu": "Xã Ngọc Yêu"
+      },
+      "23416": {
+        "xa_cu": "Xã Đắk Sao"
+      },
+      "23417": {
+        "xa_cu": "Xã Đắk Rơ Ông"
+      },
+      "23419": {
+        "xa_cu": "Xã Đắk Tờ Kan"
+      },
+      "23425": {
+        "xa_cu": "Xã Đắk Hà"
+      },
+      "23427": {
+        "xa_cu": "Xã Đắk Rơ Nga"
+      },
+      "23430": {
+        "xa_cu": "Xã Đắk Trăm"
+      },
+      "23452": {
+        "xa_cu": "Xã Đắk Nên"
+      },
+      "23455": {
+        "xa_cu": "Xã Đắk Ring"
+      },
+      "23458": {
+        "xa_cu": "Xã Măng Buk"
+      },
+      "23461": {
+        "xa_cu": "Xã Đắk Tăng"
+      },
+      "23464": {
+        "xa_cu": "Xã Ngok Tem"
+      },
+      "23479": {
+        "xa_cu": "Thị trấn Đắk Rve"
+      },
+      "23482": {
+        "xa_cu": "Xã Đắk Kôi"
+      },
+      "23485": {
+        "xa_cu": "Xã Đắk Tơ Lung"
+      },
+      "23488": {
+        "xa_cu": "Xã Đắk Ruồng"
+      },
+      "23491": {
+        "xa_cu": "Xã Đắk Pne"
+      },
+      "23494": {
+        "xa_cu": "Xã Đắk Tờ Re"
+      },
+      "23500": {
+        "xa_cu": "Thị trấn Đắk Hà"
+      },
+      "23503": {
+        "xa_cu": "Xã Đắk PXi"
+      },
+      "23506": {
+        "xa_cu": "Xã Đắk HRing"
+      },
+      "23509": {
+        "xa_cu": "Xã Đắk Ui"
+      },
+      "23512": {
+        "xa_cu": "Xã Đắk Mar"
+      },
+      "23515": {
+        "xa_cu": "Xã Ngok Wang"
+      },
+      "23518": {
+        "xa_cu": "Xã Ngok Réo"
+      },
+      "23524": {
+        "xa_cu": "Xã Đắk La"
+      },
+      "23530": {
+        "xa_cu": "Xã Rơ Kơi"
+      },
+      "23644": {
+        "xa_cu": "Xã Đăk Roong"
+      },
+      "23677": {
+        "xa_cu": "Thị trấn Đăk Đoa"
+      },
+      "23683": {
+        "xa_cu": "Xã Đăk Sơmei"
+      },
+      "23684": {
+        "xa_cu": "Xã Đăk Krong"
+      },
+      "23698": {
+        "xa_cu": "Xã K' Dang"
+      },
+      "23701": {
+        "xa_cu": "Xã H' Neng"
+      },
+      "23710": {
+        "xa_cu": "Xã A Dơk"
+      },
+      "23746": {
+        "xa_cu": "Xã Chư Đăng Ya"
+      },
+      "23776": {
+        "xa_cu": "Xã Ia KRai"
+      },
+      "23806": {
+        "xa_cu": "Xã Đăk Djrăng"
+      },
+      "23821": {
+        "xa_cu": "Xã Đăk Trôi"
+      },
+      "23827": {
+        "xa_cu": "Xã Chư Krêy"
+      },
+      "23840": {
+        "xa_cu": "Xã Đắk Kơ Ning"
+      },
+      "23851": {
+        "xa_cu": "Xã Chơ Long"
+      },
+      "23893": {
+        "xa_cu": "Xã Ia Drăng"
+      },
+      "23968": {
+        "xa_cu": "Xã H Bông"
+      },
+      "24031": {
+        "xa_cu": "Xã Ia Ma Rơn"
+      },
+      "24037": {
+        "xa_cu": "Xã Ia Trok"
+      },
+      "24091": {
+        "xa_cu": "Xã Ia Mláh"
+      },
+      "24100": {
+        "xa_cu": "Xã Ia HDreh"
+      },
+      "24202": {
+        "xa_cu": "Xã Ea Khal"
+      },
+      "24271": {
+        "xa_cu": "Xã Cư Dliê M'nông"
+      },
+      "24274": {
+        "xa_cu": "Xã Ea H'đinh"
+      },
+      "24283": {
+        "xa_cu": "Xã Ea M'DRóh"
+      },
+      "24292": {
+        "xa_cu": "Xã Ea D'Rơng"
+      },
+      "24301": {
+        "xa_cu": "Xã Cuor Đăng"
+      },
+      "24310": {
+        "xa_cu": "Xã Chư KBô"
+      },
+      "24346": {
+        "xa_cu": "Xã ĐLiê Ya"
+      },
+      "24359": {
+        "xa_cu": "Xã Ea Puk"
+      },
+      "24409": {
+        "xa_cu": "Xã Cư Jang"
+      },
+      "24412": {
+        "xa_cu": "Thị trấn M'Đrắk"
+      },
+      "24439": {
+        "xa_cu": "Xã Cư K Róa"
+      },
+      "24505": {
+        "xa_cu": "Xã Ea KNuec"
+      },
+      "24541": {
+        "xa_cu": "Xã Cư Ê Wi"
+      },
+      "24610": {
+        "xa_cu": "Xã Ea R'Bin"
+      },
+      "24618": {
+        "xa_cu": "Xã Đăk R'Moan"
+      },
+      "24652": {
+        "xa_cu": "Xã Đắk DRông"
+      },
+      "24658": {
+        "xa_cu": "Xã Cư Knia"
+      },
+      "24694": {
+        "xa_cu": "Xã Buôn Choah"
+      },
+      "24727": {
+        "xa_cu": "Xã Đắk N'Dung"
+      },
+      "24832": {
+        "xa_cu": "Xã Đạm Bri"
+      },
+      "24850": {
+        "xa_cu": "Xã Đưng KNớ"
+      },
+      "24859": {
+        "xa_cu": "Xã Đạ M' Rong"
+      },
+      "24973": {
+        "xa_cu": "Xã N'Thol Hạ"
+      },
+      "25099": {
+        "xa_cu": "Thị trấn Ma Đa Guôi"
+      },
+      "25117": {
+        "xa_cu": "Xã Ma Đa Guôi"
+      },
+      "25225": {
+        "xa_cu": "Xã Đak Ơ"
+      },
+      "25462": {
+        "xa_cu": "Phường 4"
+      },
+      "26119": {
+        "xa_cu": "Xã Dak Lua"
+      },
+      "27640": {
+        "xa_cu": "Xã Quy Đức"
+      },
+      "28807": {
+        "xa_cu": "Xã Qưới Sơn"
+      },
+      "29218": {
+        "xa_cu": "Xã An Quy"
+      },
+      "29431": {
+        "xa_cu": "Xã Vĩnh Kim"
+      },
+      "29857": {
+        "xa_cu": "Xã Lục Sỹ Thành"
+      },
+      "30055": {
+        "xa_cu": "Xã Mỹ Quý"
+      },
+      "30328": {
+        "xa_cu": "Phường Vĩnh Ngươn"
+      },
+      "30475": {
+        "xa_cu": "Xã Ô Long Vỹ"
+      },
+      "31231": {
+        "xa_cu": "Thị trấn Thanh An"
+      },
+      "31729": {
+        "xa_cu": "Xã Hòa Tú II"
+      }
+    },
+    "boundary_archive_code_by_new_ward_code": {
+      "06970": {
+        "archive_from_source_dir": "ranh_gioi_hanh_chinh/Ranh giới tỉnh thành và xã phường (v4.1.0).geojson.zip",
+        "archive_code": "06978",
+        "entry": "geojson/22_quang_ninh/wards/06978_ba_che.geojson"
+      }
+    }
+  },
+  "test_datasets": {
+    "kiem_thu/01 - Giữ nguyên xã phường và tỉnh thành.jsonl": {
+      "format": "JSON Lines UTF-8",
+      "row_count": 79,
+      "bytes": 17297,
+      "sha256": "686ec6f858a914ef3595714df82652f83169235e73dacc4baf339de90e5dd496",
+      "expected_status_counts": {
+        "da_chuyen_doi": 79
+      },
+      "input_level": "xa",
+      "input_catalog_from_data": "goc/danh_muc_hanh_chinh/Danh mục hành chính trước sáp nhập (01-03-2025).json",
+      "output_catalog_from_data": "goc/danh_muc_hanh_chinh/Danh mục hành chính sau sáp nhập (01-07-2025).json",
+      "conversion_table_from_data": "goc/bang_chuyen_doi_cu_moi/phan_loai_chuyen_doi/01 - Giữ nguyên xã phường và tỉnh thành.csv"
+    },
+    "kiem_thu/02 - Giữ nguyên xã phường, đổi tỉnh thành.jsonl": {
+      "format": "JSON Lines UTF-8",
+      "row_count": 48,
+      "bytes": 10731,
+      "sha256": "1c6776d40301ad969e7c62266ba30953caad2776aa397bc2596da1b759a92004",
+      "expected_status_counts": {
+        "da_chuyen_doi": 48
+      },
+      "input_level": "xa",
+      "input_catalog_from_data": "goc/danh_muc_hanh_chinh/Danh mục hành chính trước sáp nhập (01-03-2025).json",
+      "output_catalog_from_data": "goc/danh_muc_hanh_chinh/Danh mục hành chính sau sáp nhập (01-07-2025).json",
+      "conversion_table_from_data": "goc/bang_chuyen_doi_cu_moi/phan_loai_chuyen_doi/02 - Giữ nguyên xã phường, đổi tỉnh thành.csv"
+    },
+    "kiem_thu/03 - Nhập nguyên vào đơn vị mới.jsonl": {
+      "format": "JSON Lines UTF-8",
+      "row_count": 9462,
+      "bytes": 2134735,
+      "sha256": "7d49bb52fb47c3ac487f438b2033bd11d40419c4da65a20433d8849f41ade38b",
+      "expected_status_counts": {
+        "da_chuyen_doi": 9462
+      },
+      "input_level": "xa",
+      "input_catalog_from_data": "goc/danh_muc_hanh_chinh/Danh mục hành chính trước sáp nhập (01-03-2025).json",
+      "output_catalog_from_data": "goc/danh_muc_hanh_chinh/Danh mục hành chính sau sáp nhập (01-07-2025).json",
+      "conversion_table_from_data": "goc/bang_chuyen_doi_cu_moi/phan_loai_chuyen_doi/03 - Nhập nguyên vào đơn vị mới.csv"
+    },
+    "kiem_thu/04 - Chia đơn vị cũ sang nhiều đơn vị mới.jsonl": {
+      "format": "JSON Lines UTF-8",
+      "row_count": 441,
+      "bytes": 168202,
+      "sha256": "29828b2b2d7b92e4082348792461599e34679d8d54ab0a90dc27cbf7dac0ef4b",
+      "expected_status_counts": {
+        "chua_xac_dinh_dich": 440,
+        "da_chuyen_doi": 1
+      },
+      "input_level": "xa",
+      "input_catalog_from_data": "goc/danh_muc_hanh_chinh/Danh mục hành chính trước sáp nhập (01-03-2025).json",
+      "output_catalog_from_data": "goc/danh_muc_hanh_chinh/Danh mục hành chính sau sáp nhập (01-07-2025).json",
+      "conversion_table_from_data": "goc/bang_chuyen_doi_cu_moi/phan_loai_chuyen_doi/04 - Chia đơn vị cũ sang nhiều đơn vị mới.csv"
+    },
+    "kiem_thu/05 - Chuyển huyện cũ thành đặc khu.jsonl": {
+      "format": "JSON Lines UTF-8",
+      "row_count": 6,
+      "bytes": 1325,
+      "sha256": "39d874d9ecee8f6c881936417d664bcb01caaf11de5947beaa05d1e52f5c723a",
+      "expected_status_counts": {
+        "da_chuyen_doi": 6
+      },
+      "input_level": "huyen",
+      "input_catalog_from_data": "goc/danh_muc_hanh_chinh/Danh mục hành chính trước sáp nhập (01-03-2025).json",
+      "output_catalog_from_data": "goc/danh_muc_hanh_chinh/Danh mục hành chính sau sáp nhập (01-07-2025).json",
+      "conversion_table_from_data": "goc/bang_chuyen_doi_cu_moi/phan_loai_chuyen_doi/05 - Chuyển huyện cũ thành đặc khu.csv"
+    },
+    "kiem_thu/06 - Đổi tên hoặc loại đơn vị cùng cấp.jsonl": {
+      "format": "JSON Lines UTF-8",
+      "row_count": 5,
+      "bytes": 1147,
+      "sha256": "545d208402637bd7eb3963c936ef126338d8027796d8170f890433d060a40646",
+      "expected_status_counts": {
+        "da_chuyen_doi": 5
+      },
+      "input_level": "xa",
+      "input_catalog_from_data": "goc/danh_muc_hanh_chinh/Danh mục hành chính trước sáp nhập (01-03-2025).json",
+      "output_catalog_from_data": "goc/danh_muc_hanh_chinh/Danh mục hành chính sau sáp nhập (01-07-2025).json",
+      "conversion_table_from_data": "goc/bang_chuyen_doi_cu_moi/phan_loai_chuyen_doi/06 - Đổi tên hoặc loại đơn vị cùng cấp.csv"
+    }
+  }
+}
