@@ -4,7 +4,7 @@ Thêm các mốc làm việc vào nhật ký theo thứ tự. Khi có kết lu�
 
 ## Trạng thái hiện tại
 
-**Giai đoạn** · Đã chuẩn bị bộ kiểm thử chuyển đổi địa chỉ cũ sạch. Đang thiết kế bộ kiểm thử khôi phục địa chỉ nhập sai ở cả hai mốc và module tách phần hành chính khỏi chi tiết địa chỉ.
+**Giai đoạn** · Dùng checkpoint Char-CNN + CRF đã hoàn tất 3-fold cho bước gán nhãn. Đã chốt tra tuyến bằng hai cây Beam Search và trích xong **5 bộ dữ liệu huấn luyện tương ứng** theo cây và cấp. Bộ chấm và luồng tra tuyến đang ở bước thiết kế. Bộ B giữ riêng để đánh giá toàn module.
 
 **Kết quả hiện có** · Hai danh mục chứa **10.035 mã cấp xã cũ** và **3.321 mã cấp xã mới** đã nối với bảng chuyển đổi. Sáu bảng dẫn xuất có **10.572 dòng** và được đặt cạnh Excel nguồn. Phần số nhà, đường, thôn/xóm và tổ dân phố lấy từ địa chỉ đầu vào. Đã tách ca kiểm thử địa chỉ cũ sạch thành sáu bộ theo bảng chuyển đổi, gồm 10.035 ca cấp xã và sáu ca cấp huyện.
 
@@ -264,9 +264,228 @@ Dùng quy tắc cho nhóm 01–10 và các lỗi gõ có quy luật. Flash trong
 
 Bản đầu cần tách được phần hành chính và bảo toàn nguyên văn phần chi tiết, gồm số nhà, hẻm/ngõ, tên đường, thôn/xóm, tổ dân phố hoặc căn hộ. Phần chi tiết được giữ khi khôi phục cách viết và khi chuyển đổi xã/tỉnh. Dùng ca giả lập có số nhà dạng `12/5B` hoặc tên đường/thôn trùng tên địa danh hành chính để kiểm tra lỗi tách. Chấm lỗi tách riêng với lỗi nhận diện hoặc chuyển đổi địa danh.
 
+### 33. Đổi tên nhật ký và khởi tạo Git
+
+Đổi tên tệp nhật ký thành `NHAT_KY.md`. Đã khởi tạo Git cục bộ trên nhánh `main`. Commit đầu tiên `bd18511` lưu dữ liệu, bộ ca kiểm thử và nhật ký. Dùng `.gitattributes` để Git giữ byte gốc của dữ liệu nguồn và dữ liệu kiểm thử. Đã đối chiếu SHA-256 của 19 tệp đã khai báo lúc tạo commit.
+
+### 34. Chọn hai module con cho bước khôi phục địa chỉ
+
+Sau khi xem dự án cũ, thống nhất thiết kế luồng mới từ bài toán, danh mục, bảng chuyển đổi và các bộ kiểm thử của dự án hiện tại. Bước khôi phục trả về địa chỉ sạch theo mốc của đầu vào. Bước chuyển đổi địa giới chạy sau khi đã khôi phục.
+
+**Module gán nhãn và phân loại thành phần.** Thử Char-CNN + CRF trước. Char-CNN tính điểm nhãn trên từng ký tự của chuỗi gốc. CRF chọn dãy nhãn liền mạch để xác định ranh giới và vai trò của từng đoạn. Gán nhãn ngay trên chuỗi có lỗi gõ. Ví dụ, `P. Trúc Bạhc` vẫn được gán nhãn phường. Phân biệt từng thành phần dưới xã như số nhà, đường/phố, ngõ, ngách, hẻm, thôn, xóm, tổ dân phố, tòa nhà và căn hộ. Kết quả chuyển tiếp gồm chuỗi gốc, vị trí và nhãn của từng đoạn, cùng các nhãn khả dĩ ở chỗ còn nhập nhằng.
+
+**Module khôi phục giá trị hành chính.** Dựng cây cũ tỉnh → huyện → xã và cây mới tỉnh → xã. Dùng `dict` theo tên có dấu, khóa bỏ dấu và cách viết tắt để lấy ứng viên. Dùng quy tắc tiếng Việt cho lỗi có mẫu như Telex và so gần đúng bằng Damerau–Levenshtein cho lỗi gõ. Beam Search dùng điểm khớp tên, nhãn khả dĩ và quan hệ trực thuộc trên cả hai cây để giữ các tổ hợp phù hợp nhất. Khi xác định được tổ hợp, lấy tên chuẩn từ danh mục cùng mốc và giữ nguyên từng đoạn dưới xã. Khi còn nhiều cách hiểu hợp lý, trả trạng thái mơ hồ.
+
+Bước chuyển đổi nhận địa chỉ sạch cùng mốc. Địa chỉ cũ được tra bảng đối chiếu. Nếu đơn vị cũ có nhiều đích và thiếu căn cứ chọn, giữ tập đích có thể có. Với địa chỉ đã theo mốc mới, dùng ngay kết quả khôi phục để ghép đầu ra.
+
+### 35. Xác định cách chấm riêng từng bước
+
+Mỗi ca kiểm thử giữ chuỗi bẩn, vị trí và nhãn tham chiếu cho từng đoạn, cùng địa chỉ sạch mong đợi. Khi sinh lỗi trong một đoạn, giữ nhãn thành phần và tính lại vị trí của các đoạn trên chuỗi bẩn. Loại lỗi gõ được ghi riêng để phân tích. Ví dụ, `12/5B` cần được nhận đủ là số nhà, và tên `Ba Đình` ở đoạn đường phố cần được phân biệt với tên quận ở phần hành chính.
+
+Chấm riêng module gán nhãn theo đúng vị trí và đúng nhãn. Khi đo module khôi phục giá trị hành chính, cấp nhãn tham chiếu cùng chuỗi gốc để xác định lỗi do bước tra ứng viên hay bước Beam Search chọn tổ hợp. Sau đó chạy cả hai module với đầu vào là chuỗi bẩn. Chỉ tiêu của nhóm cơ bản 01–10 là khôi phục chính xác 100%. Dùng sáu bộ ca sạch để kiểm tra riêng bước chuyển đổi.
+
+### 36. Thiết kế hai bộ dữ liệu bẩn cho hai mục đích
+
+Giữ bộ kiểm thử khôi phục dự kiến ở mục 30 để đo địa chỉ bẩn → địa chỉ sạch cùng thời kỳ. Dựng thêm bộ dữ liệu dành cho Char-CNN + CRF theo cùng phạm vi dạng địa chỉ cũ, mới và nhóm lỗi, với câu bẩn, mẫu diễn đạt và cách phối lỗi riêng. Các tập train, dev và test của bộ gán nhãn được chia theo địa chỉ gốc trước khi sinh lỗi. Các biến thể của cùng một địa chỉ và hai cách ghi cũ–mới đã xác định thuộc cùng một địa điểm đi chung tập. Bộ kiểm thử khôi phục phủ danh mục có thể chứa địa danh xuất hiện trong tập huấn luyện. Dùng test riêng của bộ gán nhãn để đo trên các địa chỉ gốc được giữ lại.
+
+Dựng mẫu từ các đoạn có vai trò sẵn, lấy phần hành chính theo hai danh mục. Phần dưới xã có thể sinh theo cấu trúc thực tế của địa chỉ đô thị hoặc nông thôn, gồm số nhà, đường, ngõ/hẻm, thôn/xóm, tổ dân phố, tòa nhà và căn hộ. Làm bẩn từng đoạn rồi ghép thành câu, tính vị trí ký tự theo quy ước đầu đoạn tính từ 0 và cuối đoạn không tính vào đoạn. Mỗi mẫu lưu câu bẩn, nhãn và vị trí từng đoạn, địa chỉ sạch cùng thời kỳ và mã hành chính gốc. Ghi riêng ca nhập nhằng và kiểm tra cả nhãn chi tiết dưới xã trong lô thử.
+
+### 37. Giữ Char-CNN + CRF và đổi cách khôi phục từ các đoạn đã gán nhãn
+
+Đã cân nhắc PhoBERT cho gán nhãn và xếp hạng ứng viên. Quyết định giữ Char-CNN + CRF và tập trung xây bước khôi phục. Bộ khôi phục nhận câu gốc và các đoạn vẫn còn lỗi gõ. Nó sinh các mã có khả năng khớp, lấy tuyến có thật chứa các mã đó và chấm từng tuyến bằng mức khớp tên và bằng chứng từ các đoạn khác trong câu. Tuyến cũ thường gồm tỉnh, huyện và xã. Tuyến mới gồm tỉnh và xã. Có thêm tuyến cấp huyện cho sáu ca chuyển huyện cũ thành đặc khu.
+
+Có thể lưu sẵn các tuyến hợp lệ và chấm trực tiếp để thay cách duyệt bằng Beam Search ở mục 34. Khi chọn được tuyến, lấy tên chính thức theo mã và ghép với chi tiết dưới xã từ câu gốc. Nếu bộ gán nhãn cho kết quả thiếu hoặc mâu thuẫn, dùng lại câu gốc để mở rộng tìm kiếm. Nếu còn nhiều tuyến hợp lý thì trả trạng thái mơ hồ. Bước chuyển đổi cũ–mới nhận mã cùng thời kỳ với đầu vào sau khi đã khôi phục.
+
+Đo độ phủ ứng viên theo tỷ lệ mã đúng có trong top K, rồi đo riêng tỷ lệ mã đúng đứng đầu. Chạy một lượt với nhãn tham chiếu trên câu vẫn bẩn và một lượt với nhãn mô hình để thấy phần suy giảm do gán nhãn.
+
+### 38. Làm rõ cách sinh ứng viên và kiểm tra dữ liệu viết tắt
+
+Từ tên chính thức có thể tạo khóa tra dạng nguyên dấu, bỏ dấu và chuẩn hóa khoảng trắng. `dict` trả về các mã có khóa khớp chính xác. Với tên sai chính tả, phương án đầu để thử là dùng RapidFuzz so từng tên trong vùng ứng viên, chẳng hạn trong quận đã nhận diện được, rồi mở rộng vùng tìm nếu bằng chứng chưa đủ. Damerau–Levenshtein xử lý được lỗi đảo ký tự như `Trúc Bạhc`. Một Trie có tìm gần đúng là phương án khác để giới hạn các nhánh phải duyệt. Chưa triển khai và chưa đo hai phương án.
+
+Đã kiểm tra hai JSON danh mục. Cả hai ghi `Hà Nội`, `Thành phố Hà Nội` và `ha_noi`, không có khóa viết tắt `HN`. Mục `old_name_aliases_by_ward_code` trong `data/NGUON_DU_LIEU.json` có 186 mã cấp xã cũ gắn với cách ghi tên lịch sử, chưa có bảng viết tắt địa danh. Bộ tra có thể dùng các trường khác để suy ra tuyến khi gặp chữ viết tắt. Các dạng viết tắt muốn tra trực tiếp cần nguồn hoặc quy tắc riêng. Khi sinh ca viết tắt, cần kiểm tra câu còn đủ ngữ cảnh để khôi phục một địa chỉ cụ thể.
+
+### 39. Chốt hai bộ dữ liệu và thêm ca đối chứng sạch
+
+Hai bộ A và B cùng đo toàn bộ module khôi phục, từ câu nhập nguyên văn đến địa chỉ sạch cùng thời kỳ. Cả hai dự kiến phủ 10.035 địa chỉ gốc cấp xã cũ và 3.321 địa chỉ gốc cấp xã mới. Hai bộ dùng cùng ma trận lỗi, độ khó và nhóm thành phần dưới xã. Mẫu diễn đạt, chi tiết giả lập và cách phối lỗi của A và B được sinh riêng.
+
+Bộ A dùng để phát triển và thử hệ thống. Chia train, dev và test theo nhóm địa chỉ gốc trước khi sinh biến thể. Khi xác định được hai cách ghi cũ–mới của cùng địa điểm, xếp chúng vào cùng tập. Bộ B giữ riêng cho lần chấm toàn module sau khi đã chốt mô hình và luật tra. Hai bộ dùng chung danh mục hành chính nên phép thử B đo trên các cách viết và mẫu chưa dùng để tinh chỉnh.
+
+Thêm ca 00 lấy nguyên địa chỉ sạch làm đầu vào và đáp án, kể cả địa chỉ cũ. Mỗi gốc có 1 ca sạch và 20 ca bẩn. Với 13.356 gốc cấp xã, quy mô dự kiến là **280.476 ca mỗi bộ**, tổng **560.952 ca** trước khi lọc trùng và tách ca mơ hồ. Sáu bộ ca chuyển đổi sạch tiếp tục dùng để kiểm tra riêng bước đổi địa giới.
+
+### 40. Thử sinh qua Antigravity CLI và chốt cách dùng mô hình
+
+Đã xác nhận Antigravity CLI có model `gemini-3.8-flash-medium`. Phép thử bốn lượt song song sinh 80 khuôn trong 59 giây và ghi nhận 66.483 token. Giữ 74 khuôn sau khi loại trùng và loại các trường hợp chưa phù hợp. Lô đầu chỉ thử cách viết tắt và câu đính chính nên nhiều câu lặp cấu trúc. Lần thử sau mở rộng sang đô thị và nông thôn, gồm ca tên đường trùng tên phường và tên thôn trùng tên xã. Đã thêm ca sạch cho tám địa chỉ gốc trong lô này.
+
+Đã thử cho `agy` tự viết một câu bẩn và tự tính nhãn. Kết quả một ca khớp cả sáu đoạn, mất 61 giây và dùng 19.268 token. Lượt thử chỉ yêu cầu khuôn và phép biến đổi cho một câu mất 16,78 giây và dùng 13.389 token. Từ đó chốt dùng `agy` để viết khuôn, chọn phép biến đổi hoặc gói lỗi được phép, và tạo lời nhắn. Chương trình điền địa chỉ, áp dụng biến đổi, ghi nhãn và lấy đáp án từ dữ liệu gốc.
+
+Gom nhiều khuôn ngắn vào một lượt và tái sử dụng kho khuôn đã rà để giảm chi phí. Khi xây hai kho khuôn lớn, có thể chạy thử bốn luồng theo bộ A/B và nhóm cơ bản/khó. Mỗi kho cần kiểm tra trùng câu nguyên văn và trùng cách diễn đạt sau khi che địa danh, số nhà. Các khuôn đã xem trong lô thử được để riêng khỏi bộ B dùng chấm cuối.
+
+### 41. Chốt ma trận 21 ca cho mỗi địa chỉ
+
+| Ca | Hướng sinh |
+| --- | --- |
+| **00** | Địa chỉ sạch. Đầu ra giữ nguyên chuỗi và thời kỳ. |
+| **01–10** | Lỗi cơ bản như hoa thường, mất dấu, viết tắt từ chỉ cấp, dấu phân cách, đảo thứ tự có dấu hiệu nhận diện, cách ghi biểu mẫu hoặc lời nhắn ngắn. Mục tiêu khôi phục chính xác 100%. |
+| **11–13** | Ba ca tự soạn để thử đảo chữ, sót Telex và dính ranh giới trường. |
+| **14–18** | Năm ca gõ bẩn dựa trên cách viết người dùng đưa. Có thể phối viết tắt, Telex, thiếu dấu, chữ lẫn số, gõ nhầm và đổi vị trí các trường. Giữ nguyên giá trị số nhà và số hẻm. Chuỗi cần còn đủ căn cứ suy ra địa chỉ. |
+| **19–20** | Hai ca phủ định. Một ca loại một địa danh ghi nhầm và một ca loại cách ghi thuộc thời kỳ kia. Lời nhắn chỉ rõ địa chỉ hoặc thời kỳ cần lấy. |
+
+Nhóm 11–20 phân bổ dự kiến 3 ca vừa, 4 ca khó và 3 ca rất khó. Ba ví dụ người dùng đưa được dùng để căn kiểu gõ. Một ví dụ là `Taan Dinh, so 24 hemr 8 HCM quan 1`. Ca nhiều lỗi cần mô phỏng cách người dùng mất dấu, gõ nhầm hoặc tự rút gọn trường trong câu. Khi phần dưới xã chỉ có số nhà và hẻm, đáp án phục hồi hai chi tiết đó cùng phần hành chính. Với ca thiếu căn cứ chọn một địa chỉ, ghi nhận trạng thái mơ hồ.
+
+Mỗi dòng JSONL dự kiến gồm câu nguyên văn, nhãn từng đoạn trên câu, địa chỉ sạch cùng thời kỳ và mã hành chính gốc. Vị trí ký tự lưu theo `[start, end)`, bắt đầu từ 0. Chương trình chuyển nhãn đoạn sang BIO khi tạo đầu vào huấn luyện Char-CNN + CRF. Câu có nhiều địa danh lưu nhãn của từng đoạn và vai trò như đích, địa danh ghi nhầm hoặc cách ghi ở thời kỳ kia.
+
+### 42. Duyệt mẫu đầy đủ cho một địa chỉ gốc
+
+Đã thử đủ 21 ca trên một địa chỉ theo danh mục cũ của phường Tân Định, quận 1, thành phố Hồ Chí Minh, mã phường `26734`. Số nhà, hẻm và tên đường là chi tiết giả lập. Giữ tên đường trong toàn bộ lô để cùng một địa chỉ sạch có thể làm đáp án cho 21 câu. Điều này cũng cho phép kiểm tra ca tên đường trùng tên phường.
+
+`agy` tạo 17 khuôn trong một lượt. Ca sạch 00 do chương trình tạo và ba ca 11–13 được tự soạn. Lượt `agy` mất khoảng 36 giây và ghi nhận **17.912 token**. Đã kiểm tra đủ 21 câu, 129 đoạn nhãn và mã của các địa danh đích hoặc bị loại. Bản để đọc và duyệt là `mau-21-ca-agy-de-duyet.md` trong thư mục `outputs` của cuộc trò chuyện. Kết quả hiện tại xác nhận dữ liệu và nhãn tham chiếu. Chỉ tiêu khôi phục sẽ được đo khi chạy module.
+
+### 43. Đưa bộ sinh vào dự án và sinh đủ hai bộ
+
+Đã đưa bộ sinh, trình lọc khuôn, trình gọi `agy` theo lô và trình kiểm tra vào `scripts/`. Bốn lượt song song bằng `gemini-3.8-flash-medium` ghi nhận tổng **91.774 token**. Kho sau rà có 150 khuôn từ `agy` và 78 khuôn cục bộ. Dùng khuôn cục bộ cho ca phủ định giữa hai thời kỳ để thể hiện rõ thời kỳ cần giữ và thời kỳ bị loại. Đã sinh thử trên 80 địa chỉ gốc mỗi bộ, gồm cả địa chỉ cũ và mới, trước khi chạy đủ danh mục.
+
+Kết quả đặt ở `data/du_lieu_khoi_phuc/bo_du_lieu/` dưới dạng JSONL UTF-8 nén gzip. A có 223.041 dòng train, 30.198 dòng dev và 27.237 dòng test. B có 280.476 dòng đánh giá. Cả hai bộ có đủ 10.035 mã cấp xã cũ và 3.321 mã cấp xã mới, mỗi mã có 21 ca. Bốn tệp dữ liệu khoảng 41,5 MB. Bộ B được giữ riêng để kiểm thử sau khi chốt mô hình và luật tra. [Hướng dẫn đọc và sinh lại](data/du_lieu_khoi_phuc/README.md)
+
+### 44. Kiểm tra toàn bộ dữ liệu đã sinh
+
+Đã mở lại cả bốn tệp và kiểm tra **560.952 dòng**, **2.486.742 đoạn nhãn**, mã và cấp hành chính, nguyên giá trị chi tiết dưới xã, địa chỉ sạch và phân nhóm train/dev/test. Mỗi mã có đủ 21 ca. Hai bộ có cùng phân bố 19 bố cục dưới xã và cùng tập 32 loại nhãn. Không có câu trùng nguyên văn trong hoặc giữa A và B.
+
+Đã đánh dấu **860 ca mơ hồ** do nhiều tuyến có cùng chữ hành chính sau luật làm bẩn, gồm 412 ca ở A và 448 ca ở B. Các dòng này giữ mã ứng viên và để địa chỉ sạch là `null` để chấm riêng. Cùng một bộ có 10.790 ca 16 rút gọn được tên xã/phường theo ngữ cảnh tuyến cha. Những mã không có dạng rút gọn phù hợp vẫn giữ đủ thông tin tên và thử viết tắt ở cấp hoặc tỉnh/thành. Đã lưu thống kê, kích thước và SHA-256 từng tệp trong `THONG_KE.json`. Các con số xác nhận dữ liệu tham chiếu. Điểm khôi phục sẽ đo khi có module.
+
+### 45. Cấu hình so sánh hai mô hình bằng 3-fold
+
+Tạo phiên bản tập A trong `data/du_lieu_khoi_phuc/kfold`. Ba fold có lần lượt 84.147, 84.126 và 84.147 câu. Tập test cuối có 28.056 câu. Giữ 21 ca của mỗi gốc và toàn bộ nhóm liên kết cũ–mới trong cùng phân vùng. Hai ca phủ định lấy địa danh cấp xã trong phân vùng của câu. Cả bốn phân vùng có đủ 32 loại nhãn và lần lượt có 4, 4, 3 và 2 gốc đặc khu.
+
+Trainer chạy ba lượt cho mỗi mô hình và lưu checkpoint theo mô hình, fold và epoch. So sánh bằng F1 đoạn trung bình, độ lệch chuẩn qua ba fold và tỷ lệ đúng cả câu. Lượt cuối của mô hình được chọn dùng cả ba fold với số epoch lấy từ trung vị CV rồi chấm A/test. [Cấu hình Colab](colab/README.md)
+
+### 46. Chạy Char-CNN + CRF trên Colab và PhoBERT trên Kaggle
+
+Chạy đủ ba fold của Char-CNN + CRF trên Colab T4 và lưu checkpoint từng epoch vào Drive. Lần gắn Drive đầu báo lỗi. Lần chạy lại đã xác minh kết nối và ghi được checkpoint. Sau khi Kaggle cấp GPU, chạy PhoBERT 3-fold bằng tokenizer chính thức đã sửa lỗi chỉ số từ điển. Hai lượt dùng cùng cách chia tập A. Giai đoạn này đo gán nhãn đoạn trên validation.
+
+### 47. Rà các ca khó và cách chấm câu phủ định
+
+Đã xem đủ 21 phiên bản cùng vị trí nhãn của hai gốc `A-cu-00946` (xã Phương Độ) và `A-cu-14332` (phường Bích Đào). Mẫu Bích Đào có số nhà, ngõ, ngách và tên đường trùng tên phường. Cả 21 câu vẫn giữ nguyên chuỗi tên đường và các giá trị số nhà, ngõ, ngách. Một số ca khó còn giữ trật tự trường dễ đoán. Hai khuôn phủ định thường nêu trực tiếp đoạn cần loại. Các quan sát này là căn cứ để rà tiếp độ khó của bộ sinh.
+
+Ca 19 và 20 có nhãn vai trò đích và bị loại trong dữ liệu. Trainer hiện dùng loại và vị trí đoạn để tạo BIO. Vì thế, điểm gán nhãn cao ở hai ca này xác nhận khả năng tìm đúng đoạn, còn tỷ lệ chọn đúng địa chỉ đích cần đo riêng ở bước khôi phục.
+
+### 48. Dừng lượt PhoBERT đầu và chẩn đoán lỗi giải mã
+
+Ở fold 1, loss train giảm từ `0,1899` xuống `0,0134` giữa epoch 1 và 2, trong khi F1 validation giảm từ 87,01% xuống 84,79%. Số đoạn dự đoán tăng 20.101 và số đoạn đúng tăng 233. Đã dừng lượt Kaggle và tải checkpoint của cả hai epoch về để kiểm tra. [Lượt PhoBERT ban đầu](https://www.kaggle.com/code/annghong/nlp-dia-chi-phobert-3fold-v1)
+
+Trên 1.680 câu validation lấy từ 80 gốc, checkpoint epoch 2 có 843 đoạn sai do tách vụn và 602 đoạn sai do thừa khoảng trắng ở biên. Ví dụ, `đường Ánh Dương` có lúc bị tách thành `đường Ánh` và `Dương`. Viterbi tìm chuỗi BIO hợp lệ từ điểm PhoBERT, với chuyển tiếp cố định. Sau đó cắt khoảng trắng ở đầu và cuối đoạn. Dùng cùng checkpoint, hai bước đưa F1 mẫu đầu từ 84,13% lên 100%. Trên 1.680 câu của 80 gốc khác thuộc cùng fold, F1 tăng từ 84,39% lên 99,97% và đúng hết nhãn ở 1.679/1.680 câu. Chưa chấm lại đủ 84.147 câu của fold 1.
+
+### 49. Cập nhật PhoBERT với Viterbi và gửi lại Kaggle
+
+Đã đưa giải mã BIO bằng Viterbi vào `gan_nhan/network.py`, cắt khoảng trắng ở biên khi chấm PhoBERT và thêm lệnh chấm lại checkpoint. Phần huấn luyện vẫn dùng cross-entropy theo ký tự. Đã kiểm thử nạp và chấm trên CPU với checkpoint gốc. Kế hoạch là chấm lại hai epoch của fold 1, rồi chạy hai epoch cho mỗi fold 2 và 3 với lịch learning rate có cùng mốc như lượt đầu. Notebook phân mỗi fold một GPU nếu Kaggle cấp đủ hai T4.
+
+Kaggle không gắn trực tiếp output của lượt đã dừng, nên đã tạo dataset riêng tư chứa hai checkpoint và các fold cần đối chiếu. Phiên gửi thử thiếu nguồn checkpoint đã dừng. Phiên bản 2 có đủ đầu vào và đang `QUEUED` tại thời điểm cập nhật. [Lượt PhoBERT với Viterbi](https://www.kaggle.com/code/annghong/nlp-dia-chi-phobert-3fold-viterbi)
+
+### 50. Lưu checkpoint Char-CNN + CRF để dùng trước
+
+Char-CNN + CRF hoàn tất cả ba fold trên Colab. F1 gán nhãn trung bình đạt 99,87% và tỷ lệ đúng toàn câu trung bình đạt 99,49% trên validation. Ca 15 và 17 chiếm phần lớn câu sai. Nhãn đặc khu tìm đúng 187/278 đoạn tham chiếu. Lượt chấm A/test cuối chưa thực hiện.
+
+Đã lưu checkpoint tốt nhất và báo cáo của từng fold tại [mo_hinh/gan_nhan/char_cnn_crf_3fold](mo_hinh/gan_nhan/char_cnn_crf_3fold/). Dùng tạm `dang_dung.pt` từ fold 3, epoch 5, vì có F1 validation cao nhất trong ba lượt. Nạp cả ba checkpoint trên CPU và chạy thử 21 câu validation mỗi fold.
+
+### 51. Đối chiếu sơ đồ kiến trúc và hiện trạng mã nguồn
+
+Bước khôi phục trả địa chỉ sạch cùng thời kỳ, kèm mã hành chính. Char-CNN + CRF đọc cả câu và gán nhãn các đoạn. Bộ tra nhận câu gốc và các đoạn đã gán nhãn, sinh ứng viên từ hai danh mục, rồi chọn tuyến theo mức khớp tên, ngữ cảnh và quan hệ trực thuộc. Cần xử lý vai trò trong câu có nhiều địa danh trước khi chọn tuyến. Phương án tìm gần đúng và xếp hạng tuyến sẽ được đo trước khi chọn cách triển khai.
+
+Sau khôi phục, tuyến cũ đi qua bảng chuyển đổi và tuyến mới có thể dùng ngay. Kết quả ghép tuyến hành chính mới với chi tiết dưới xã của địa chỉ đích. Khi thiếu căn cứ chọn một tuyến hoặc một đích chuyển đổi, trả các ứng viên còn hợp lý.
+
+```mermaid
+flowchart TD
+    A["Địa chỉ đầu vào cũ hoặc mới"]
+    subgraph R["Khôi phục địa chỉ"]
+        B["Char-CNN + CRF gán nhãn đoạn"]
+        C["Sinh ứng viên và chọn tuyến hành chính"]
+        B -->|"Câu gốc và các đoạn đã gán nhãn"| C
+    end
+    D["Hai danh mục hành chính cũ và mới"]
+    E["Địa chỉ sạch cùng thời kỳ và mã hành chính"]
+    F{"Mốc của tuyến"}
+    G["Tra bảng chuyển đổi bằng mã cũ"]
+    H["Địa chỉ chuẩn sau sáp nhập"]
+    I["Trả các ứng viên còn hợp lý"]
+    A --> B
+    D -.-> C
+    C -->|"Chọn được tuyến"| E
+    C -->|"Còn mơ hồ"| I
+    E --> F
+    F -->|"Cũ"| G
+    F -->|"Mới"| H
+    G -->|"Xác định được đích mới"| H
+    G -->|"Nhiều đích, thiếu căn cứ"| I
+```
+
+Mã hiện có gồm mô hình, trainer và checkpoint gán nhãn. Cần nối thành đường chạy suy luận từ một chuỗi địa chỉ qua gán nhãn, tra tuyến và chuyển đổi.
+
+### 52. Chốt Beam Search trên hai cây và năm bộ chấm riêng
+
+Sơ đồ dưới đây mô tả kiến trúc hiện tại. Sơ đồ ở mục 51 ghi lại phương án đã thảo luận trước khi chốt thiết kế này.
+
+Char-CNN + CRF đọc câu và trả các đoạn nguyên văn kèm nhãn. Với câu có nhiều địa danh, bước xác định các đoạn thuộc địa chỉ đích cần được triển khai riêng. Hai beam khởi tạo từ gốc của hai cây danh mục. Cây cũ đi theo **tỉnh → huyện → xã**, cây mới đi theo **tỉnh → xã**.
+
+Ở mỗi tầng, Beam Search lấy toàn bộ con trực tiếp của từng nút cha còn trong beam. Bộ chấm của đúng cây và cấp so đoạn chữ đã gán nhãn với tên chính thức của từng nút con, rồi trả mã và điểm. Beam Search dùng điểm đó để chọn các nhánh giữ lại trong từng cây. Ví dụ, ở cấp huyện, nếu beam cũ đang giữ hai tỉnh thì bộ chấm huyện cũ chấm riêng danh sách con của từng tỉnh đang giữ.
+
+Chốt **ba bộ chấm cho cây cũ** và **hai bộ chấm cho cây mới**. Trong mỗi cây, bộ chấm của một cấp dùng chung cho các nút cha ở cấp tương ứng. Khi train, lấy nút cha đúng từ nhãn và danh mục. Khi chạy, lấy nút cha từ beam. Phương án huấn luyện đang xem xét là Char-CNN chấm cặp đoạn chữ và tên chính thức, rồi tính softmax trên các nút con của cùng một cha.
+
+Nếu xác định địa chỉ đích có thành phần cấp huyện, dừng beam mới. Với giả định đầu vào đủ thành phần, khi xác nhận tuyến mới đầy đủ và phần hành chính của địa chỉ đích gồm tỉnh và xã, dừng beam cũ. Tuyến cũ đã khôi phục đi qua bảng chuyển đổi. Tuyến mới dùng thẳng để ghép với chi tiết dưới xã của địa chỉ đích.
+
+```mermaid
+flowchart TD
+    A["Địa chỉ đầu vào"] --> B["Char-CNN + CRF<br/>Gán nhãn đoạn nguyên văn"]
+    B --> C["Xác định đoạn thuộc địa chỉ đích"]
+
+    subgraph OLD["Cây trước sáp nhập"]
+        OD["Danh mục cũ"]
+        OB["Beam cũ<br/>Tỉnh → huyện → xã"]
+        OS["Ba bộ chấm riêng<br/>Tỉnh cũ · Huyện cũ · Xã cũ"]
+        OD -->|"Con trực tiếp"| OB
+        OB -->|"Đoạn chữ và tên con"| OS
+        OS -->|"Mã con và điểm"| OB
+    end
+
+    subgraph NEW["Cây sau sáp nhập"]
+        ND["Danh mục mới"]
+        NB["Beam mới<br/>Tỉnh → xã"]
+        NS["Hai bộ chấm riêng<br/>Tỉnh mới · Xã mới"]
+        ND -->|"Con trực tiếp"| NB
+        NB -->|"Đoạn chữ và tên con"| NS
+        NS -->|"Mã con và điểm"| NB
+    end
+
+    C -->|"Khởi tạo beam cũ"| OB
+    C -->|"Khởi tạo beam mới"| NB
+    OB --> S{"Chọn tuyến theo cấu trúc đích"}
+    NB --> S
+
+    S -->|"Tuyến cũ"| M["Tra bảng chuyển đổi theo mã cũ"]
+    S -->|"Tuyến mới"| G["Ghép tuyến mới<br/>với chi tiết dưới xã"]
+    M -->|"Một đích xác định"| G
+    G --> O["Địa chỉ chuẩn sau sáp nhập"]
+    S -->|"Còn nhiều tuyến phù hợp"| U["Trả các ứng viên còn phù hợp"]
+    M -->|"Còn nhiều đích phù hợp"| U
+```
+
+### 53. Tạo và kiểm tra năm bộ dữ liệu chấm hành chính
+
+Đã trích toàn bộ 21 phiên bản từ nhãn gốc của bộ A phiên bản 3-fold. Mỗi địa chỉ cũ góp một mẫu cho từng cấp tỉnh, huyện và xã. Mỗi địa chỉ mới góp một mẫu cho từng cấp tỉnh và xã. Ở ca 19 và 20, chỉ lấy các đoạn có vai trò địa chỉ đích.
+
+| Bộ dữ liệu | Fold 1 | Fold 2 | Fold 3 | Test | Tổng |
+|---|---:|---:|---:|---:|---:|
+| Tỉnh cũ | 63.147 | 63.189 | 63.273 | 21.126 | 210.735 |
+| Huyện cũ | 63.147 | 63.189 | 63.273 | 21.126 | 210.735 |
+| Xã cũ | 63.147 | 63.189 | 63.273 | 21.126 | 210.735 |
+| Tỉnh mới | 21.000 | 20.937 | 20.874 | 6.930 | 69.741 |
+| Xã mới | 21.000 | 20.937 | 20.874 | 6.930 | 69.741 |
+| **Tổng** | **231.441** | **231.441** | **231.567** | **77.238** | **771.687** |
+
+Đã đọc lại 20 tệp JSONL nén gzip và đối chiếu từng dòng với đoạn nhãn, mã đáp án và quan hệ cha–con trong đúng danh mục. Mỗi mẫu giữ nguyên `text`, mã đáp án `ma`, mã cha `ma_cha`, cây, cấp và phân vùng gốc. Cấp tỉnh biểu diễn cha là gốc cây bằng `null`. [Hướng dẫn đọc dữ liệu và sinh lại](data/du_lieu_khoi_phuc/cham_hanh_chinh/README.md)
+
+Fold và test giữ nguyên cách chia theo địa chỉ gốc của A. Tính theo tổ hợp duy nhất `(ma_cha, text, ma)`, có 449/449 tổ hợp tỉnh cũ, 2.067/2.158 tổ hợp huyện cũ và 254/255 tổ hợp tỉnh mới trong test đã xuất hiện trong ba fold. Khi đánh giá khả năng tổng quát hóa theo từng cấp, cần tách kết quả của cách viết đã gặp và cách viết chưa gặp trong phần huấn luyện. Cũng đã ghi nhận 172 cặp `(ma_cha, text)` ở cấp xã cũ và 41 cặp ở cấp xã mới có hơn một mã đáp án. Các dòng được giữ để bảo toàn đủ 21 phiên bản. [Thống kê từng tệp](data/du_lieu_khoi_phuc/cham_hanh_chinh/THONG_KE.json)
+
 ## Việc tiếp theo
 
-1. **Làm rõ cách tách thành phần.** Chốt dạng dữ liệu module trả về và cách dùng chuỗi gốc tại bước tra cứu. Dựng ca kiểm thử có phần dưới xã để kiểm tra tách và giữ nguyên chi tiết.
-2. **Chuẩn bị bộ kiểm thử khôi phục.** Sinh đầu vào sạch theo địa giới mới từ danh mục, chốt cách tạo 10 ca cơ bản và tiêu chí xử lý ca mơ hồ ở cả hai mốc.
-3. **Thử sinh ca khó.** Soạn prompt để dán vào Antigravity khi triển khai bước này, rồi duyệt một lô nhỏ trước khi sinh hàng loạt.
-4. **Đo kết quả từng bước.** Dùng bộ ca để chấm khả năng tách, khôi phục và chuyển đổi. Với ca chuyển đổi có nhiều đích, đối chiếu trạng thái và tập đích có thể có.
+1. **Huấn luyện và đánh giá năm bộ chấm.** Chạy kiểm chứng chéo trên ba fold với mã cha đúng. Đo theo từng cây và cấp, ghi riêng các đầu vào mơ hồ và các cách viết chưa gặp trong phần huấn luyện.
+2. **Nối luồng gán nhãn và tra tuyến.** Dùng checkpoint Char-CNN + CRF đã lưu, xác định đoạn thuộc địa chỉ đích, chạy hai beam và kiểm tra cách dừng theo cấu trúc cũ hoặc mới. Đo riêng ca 19 và 20.
+3. **Nối bước chuyển đổi và đánh giá từng phần.** Chấm chuyển đổi bằng sáu bộ ca sạch. Dùng B để chấm toàn module khôi phục sau khi chốt mô hình và luật tra.
