@@ -1,0 +1,72 @@
+{
+  "cu/tinh": {
+    "fold": [
+      "fold_1",
+      "fold_2",
+      "fold_3"
+    ],
+    "top_1_trung_binh": 1.0,
+    "top_3_trung_binh": 1.0,
+    "epoch_tot_nhat": [
+      6,
+      6,
+      6
+    ]
+  },
+  "cu/huyen": {
+    "fold": [
+      "fold_1",
+      "fold_2",
+      "fold_3"
+    ],
+    "top_1_trung_binh": 0.99999471505483,
+    "top_3_trung_binh": 1.0,
+    "epoch_tot_nhat": [
+      6,
+      6,
+      6
+    ]
+  },
+  "cu/xa": {
+    "fold": [
+      "fold_1",
+      "fold_2",
+      "fold_3"
+    ],
+    "top_1_trung_binh": 0.9963608980178833,
+    "top_3_trung_binh": 0.9999050498008728,
+    "epoch_tot_nhat": [
+      2,
+      6,
+      6
+    ]
+  },
+  "moi/tinh": {
+    "fold": [
+      "fold_1",
+      "fold_2",
+      "fold_3"
+    ],
+    "top_1_trung_binh": 1.0,
+    "top_3_trung_binh": 1.0,
+    "epoch_tot_nhat": [
+      6,
+      6,
+      6
+    ]
+  },
+  "moi/xa": {
+    "fold": [
+      "fold_1",
+      "fold_2",
+      "fold_3"
+    ],
+    "top_1_trung_binh": 0.9935210545857748,
+    "top_3_trung_binh": 0.9991881847381592,
+    "epoch_tot_nhat": [
+      6,
+      6,
+      6
+    ]
+  }
+}

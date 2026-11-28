@@ -1,0 +1,860 @@
+{
+  "model": "char_cnn_crf",
+  "epoch_tot_nhat": 5,
+  "sample_counts": {
+    "train": 168273,
+    "dev": 84147
+  },
+  "so_cau_dung_bpe_goc": {
+    "train": 0,
+    "dev": 0
+  },
+  "dev": {
+    "toan_bo": {
+      "so_cau": 84147,
+      "exact_match": 0.9954365574530286,
+      "precision": 0.9988016310685859,
+      "recall": 0.9989408909922108,
+      "f1": 0.9988712561765881,
+      "so_doan_dung": 372560,
+      "so_doan_du_doan": 373007,
+      "so_doan_tham_chieu": 372955
+    },
+    "theo_muc_do": {
+      "co_ban": {
+        "so_cau": 40070,
+        "exact_match": 0.9990516595957075,
+        "precision": 0.999591658159545,
+        "recall": 0.9997374562427072,
+        "f1": 0.9996645518850725,
+        "so_doan_dung": 171355,
+        "so_doan_du_doan": 171425,
+        "so_doan_tham_chieu": 171400
+      },
+      "doi_chung": {
+        "so_cau": 4007,
+        "exact_match": 0.999500873471425,
+        "precision": 0.9997666549994166,
+        "recall": 0.9998833138856477,
+        "f1": 0.9998249810396126,
+        "so_doan_dung": 17138,
+        "so_doan_du_doan": 17142,
+        "so_doan_tham_chieu": 17140
+      },
+      "kho": {
+        "so_cau": 16028,
+        "exact_match": 0.9870851010731221,
+        "precision": 0.9967334081927289,
+        "recall": 0.9969224037339557,
+        "f1": 0.9968278970050972,
+        "so_doan_dung": 68349,
+        "so_doan_du_doan": 68573,
+        "so_doan_tham_chieu": 68560
+      },
+      "rat_kho": {
+        "so_cau": 12021,
+        "exact_match": 0.9895183428999251,
+        "precision": 0.9978323101616666,
+        "recall": 0.9979148738995168,
+        "f1": 0.9978735903227675,
+        "so_doan_dung": 60302,
+        "so_doan_du_doan": 60433,
+        "so_doan_tham_chieu": 60428
+      },
+      "vua": {
+        "so_cau": 12021,
+        "exact_match": 0.9990849346976125,
+        "precision": 0.9996752895334993,
+        "recall": 0.999801540765331,
+        "f1": 0.9997384111635291,
+        "so_doan_dung": 55416,
+        "so_doan_du_doan": 55434,
+        "so_doan_tham_chieu": 55427
+      }
+    },
+    "theo_ca": {
+      "00": {
+        "so_cau": 4007,
+        "exact_match": 0.999500873471425,
+        "precision": 0.9997666549994166,
+        "recall": 0.9998833138856477,
+        "f1": 0.9998249810396126,
+        "so_doan_dung": 17138,
+        "so_doan_du_doan": 17142,
+        "so_doan_tham_chieu": 17140
+      },
+      "01": {
+        "so_cau": 4007,
+        "exact_match": 0.9997504367357125,
+        "precision": 0.9998833206930751,
+        "recall": 0.9999416569428238,
+        "f1": 0.9999124879670954,
+        "so_doan_dung": 17139,
+        "so_doan_du_doan": 17141,
+        "so_doan_tham_chieu": 17140
+      },
+      "02": {
+        "so_cau": 4007,
+        "exact_match": 0.999500873471425,
+        "precision": 0.9997666549994166,
+        "recall": 0.9998833138856477,
+        "f1": 0.9998249810396126,
+        "so_doan_dung": 17138,
+        "so_doan_du_doan": 17142,
+        "so_doan_tham_chieu": 17140
+      },
+      "03": {
+        "so_cau": 4007,
+        "exact_match": 0.99900174694285,
+        "precision": 0.9995333644423705,
+        "recall": 0.9997666277712952,
+        "f1": 0.999649982499125,
+        "so_doan_dung": 17136,
+        "so_doan_du_doan": 17144,
+        "so_doan_tham_chieu": 17140
+      },
+      "04": {
+        "so_cau": 4007,
+        "exact_match": 0.999500873471425,
+        "precision": 0.9997666549994166,
+        "recall": 0.9998833138856477,
+        "f1": 0.9998249810396126,
+        "so_doan_dung": 17138,
+        "so_doan_du_doan": 17142,
+        "so_doan_tham_chieu": 17140
+      },
+      "05": {
+        "so_cau": 4007,
+        "exact_match": 0.999500873471425,
+        "precision": 0.9997666549994166,
+        "recall": 0.9998833138856477,
+        "f1": 0.9998249810396126,
+        "so_doan_dung": 17138,
+        "so_doan_du_doan": 17142,
+        "so_doan_tham_chieu": 17140
+      },
+      "06": {
+        "so_cau": 4007,
+        "exact_match": 0.9985026204142751,
+        "precision": 0.9993001283098099,
+        "recall": 0.9996499416569429,
+        "f1": 0.9994750043749635,
+        "so_doan_dung": 17134,
+        "so_doan_du_doan": 17146,
+        "so_doan_tham_chieu": 17140
+      },
+      "07": {
+        "so_cau": 4007,
+        "exact_match": 0.9992513102071375,
+        "precision": 0.9996500029166424,
+        "recall": 0.9998249708284714,
+        "f1": 0.9997374792171047,
+        "so_doan_dung": 17137,
+        "so_doan_du_doan": 17143,
+        "so_doan_tham_chieu": 17140
+      },
+      "08": {
+        "so_cau": 4007,
+        "exact_match": 0.996506114299975,
+        "precision": 0.9987165276238259,
+        "recall": 0.9987747957992998,
+        "f1": 0.9987456608617018,
+        "so_doan_dung": 17119,
+        "so_doan_du_doan": 17141,
+        "so_doan_tham_chieu": 17140
+      },
+      "09": {
+        "so_cau": 4007,
+        "exact_match": 0.999500873471425,
+        "precision": 0.9997666549994166,
+        "recall": 0.9998833138856477,
+        "f1": 0.9998249810396126,
+        "so_doan_dung": 17138,
+        "so_doan_du_doan": 17142,
+        "so_doan_tham_chieu": 17140
+      },
+      "10": {
+        "so_cau": 4007,
+        "exact_match": 0.999500873471425,
+        "precision": 0.9997666549994166,
+        "recall": 0.9998833138856477,
+        "f1": 0.9998249810396126,
+        "so_doan_dung": 17138,
+        "so_doan_du_doan": 17142,
+        "so_doan_tham_chieu": 17140
+      },
+      "11": {
+        "so_cau": 4007,
+        "exact_match": 0.999500873471425,
+        "precision": 0.9997666549994166,
+        "recall": 0.9998833138856477,
+        "f1": 0.9998249810396126,
+        "so_doan_dung": 17138,
+        "so_doan_du_doan": 17142,
+        "so_doan_tham_chieu": 17140
+      },
+      "12": {
+        "so_cau": 4007,
+        "exact_match": 0.999500873471425,
+        "precision": 0.9997666549994166,
+        "recall": 0.9998833138856477,
+        "f1": 0.9998249810396126,
+        "so_doan_dung": 17138,
+        "so_doan_du_doan": 17142,
+        "so_doan_tham_chieu": 17140
+      },
+      "13": {
+        "so_cau": 4007,
+        "exact_match": 0.999500873471425,
+        "precision": 0.9997666549994166,
+        "recall": 0.9998833138856477,
+        "f1": 0.9998249810396126,
+        "so_doan_dung": 17138,
+        "so_doan_du_doan": 17142,
+        "so_doan_tham_chieu": 17140
+      },
+      "14": {
+        "so_cau": 4007,
+        "exact_match": 0.9987521836785626,
+        "precision": 0.9996499620792253,
+        "recall": 0.999708284714119,
+        "f1": 0.9996791225460168,
+        "so_doan_dung": 17135,
+        "so_doan_du_doan": 17141,
+        "so_doan_tham_chieu": 17140
+      },
+      "15": {
+        "so_cau": 4007,
+        "exact_match": 0.9533316695782381,
+        "precision": 0.9890321451490578,
+        "recall": 0.9890898483080514,
+        "f1": 0.9890609958869344,
+        "so_doan_dung": 16953,
+        "so_doan_du_doan": 17141,
+        "so_doan_tham_chieu": 17140
+      },
+      "16": {
+        "so_cau": 4007,
+        "exact_match": 0.99700524082855,
+        "precision": 0.9988334111059263,
+        "recall": 0.9990665110851809,
+        "f1": 0.9989499474973749,
+        "so_doan_dung": 17124,
+        "so_doan_du_doan": 17144,
+        "so_doan_tham_chieu": 17140
+      },
+      "17": {
+        "so_cau": 4007,
+        "exact_match": 0.9693037184926379,
+        "precision": 0.9927079687317699,
+        "recall": 0.9928238039673278,
+        "f1": 0.9927658829706552,
+        "so_doan_dung": 17017,
+        "so_doan_du_doan": 17142,
+        "so_doan_tham_chieu": 17140
+      },
+      "18": {
+        "so_cau": 4007,
+        "exact_match": 0.9985026204142751,
+        "precision": 0.9993001283098099,
+        "recall": 0.9996499416569429,
+        "f1": 0.9994750043749635,
+        "so_doan_dung": 17134,
+        "so_doan_du_doan": 17146,
+        "so_doan_tham_chieu": 17140
+      },
+      "19": {
+        "so_cau": 4007,
+        "exact_match": 0.99900174694285,
+        "precision": 0.9996217672923267,
+        "recall": 0.999810847874403,
+        "f1": 0.9997162986429619,
+        "so_doan_dung": 21143,
+        "so_doan_du_doan": 21151,
+        "so_doan_tham_chieu": 21147
+      },
+      "20": {
+        "so_cau": 4007,
+        "exact_match": 0.9997504367357125,
+        "precision": 0.9999235152395886,
+        "recall": 0.9999617561572587,
+        "f1": 0.9999426353328107,
+        "so_doan_dung": 26147,
+        "so_doan_du_doan": 26149,
+        "so_doan_tham_chieu": 26148
+      }
+    },
+    "theo_nhan": {
+      "ap": {
+        "precision": 0.9994925145902055,
+        "recall": 0.9994925145902055,
+        "f1": 0.9994925145902055,
+        "so_doan_dung": 11817,
+        "so_doan_du_doan": 11823,
+        "so_doan_tham_chieu": 11823
+      },
+      "ban": {
+        "precision": 0.9995590828924162,
+        "recall": 0.9995590828924162,
+        "f1": 0.9995590828924162,
+        "so_doan_dung": 2267,
+        "so_doan_du_doan": 2268,
+        "so_doan_tham_chieu": 2268
+      },
+      "buon": {
+        "precision": 1.0,
+        "recall": 1.0,
+        "f1": 1.0,
+        "so_doan_dung": 1218,
+        "so_doan_du_doan": 1218,
+        "so_doan_tham_chieu": 1218
+      },
+      "can_ho": {
+        "precision": 1.0,
+        "recall": 1.0,
+        "f1": 1.0,
+        "so_doan_dung": 2457,
+        "so_doan_du_doan": 2457,
+        "so_doan_tham_chieu": 2457
+      },
+      "dac_khu": {
+        "precision": 0.7540983606557377,
+        "recall": 0.575,
+        "f1": 0.6524822695035462,
+        "so_doan_dung": 46,
+        "so_doan_du_doan": 61,
+        "so_doan_tham_chieu": 80
+      },
+      "day_nha": {
+        "precision": 1.0,
+        "recall": 1.0,
+        "f1": 1.0,
+        "so_doan_dung": 2541,
+        "so_doan_du_doan": 2541,
+        "so_doan_tham_chieu": 2541
+      },
+      "duong_pho": {
+        "precision": 0.9982030548068284,
+        "recall": 0.9982030548068284,
+        "f1": 0.9982030548068284,
+        "so_doan_dung": 11110,
+        "so_doan_du_doan": 11130,
+        "so_doan_tham_chieu": 11130
+      },
+      "hem": {
+        "precision": 1.0,
+        "recall": 1.0,
+        "f1": 1.0,
+        "so_doan_dung": 1680,
+        "so_doan_du_doan": 1680,
+        "so_doan_tham_chieu": 1680
+      },
+      "huyen": {
+        "precision": 1.0,
+        "recall": 1.0,
+        "f1": 1.0,
+        "so_doan_dung": 48457,
+        "so_doan_du_doan": 48457,
+        "so_doan_tham_chieu": 48457
+      },
+      "khom": {
+        "precision": 1.0,
+        "recall": 1.0,
+        "f1": 1.0,
+        "so_doan_dung": 63,
+        "so_doan_du_doan": 63,
+        "so_doan_tham_chieu": 63
+      },
+      "khu_pho": {
+        "precision": 1.0,
+        "recall": 1.0,
+        "f1": 1.0,
+        "so_doan_dung": 924,
+        "so_doan_du_doan": 924,
+        "so_doan_tham_chieu": 924
+      },
+      "kiet": {
+        "precision": 1.0,
+        "recall": 1.0,
+        "f1": 1.0,
+        "so_doan_dung": 1596,
+        "so_doan_du_doan": 1596,
+        "so_doan_tham_chieu": 1596
+      },
+      "lang": {
+        "precision": 0.9994669509594882,
+        "recall": 0.9994669509594882,
+        "f1": 0.9994669509594882,
+        "so_doan_dung": 11250,
+        "so_doan_du_doan": 11256,
+        "so_doan_tham_chieu": 11256
+      },
+      "lo": {
+        "precision": 1.0,
+        "recall": 1.0,
+        "f1": 1.0,
+        "so_doan_dung": 2541,
+        "so_doan_du_doan": 2541,
+        "so_doan_tham_chieu": 2541
+      },
+      "ngach": {
+        "precision": 1.0,
+        "recall": 1.0,
+        "f1": 1.0,
+        "so_doan_dung": 2247,
+        "so_doan_du_doan": 2247,
+        "so_doan_tham_chieu": 2247
+      },
+      "ngo": {
+        "precision": 1.0,
+        "recall": 1.0,
+        "f1": 1.0,
+        "so_doan_dung": 2247,
+        "so_doan_du_doan": 2247,
+        "so_doan_tham_chieu": 2247
+      },
+      "phong": {
+        "precision": 1.0,
+        "recall": 1.0,
+        "f1": 1.0,
+        "so_doan_dung": 2541,
+        "so_doan_du_doan": 2541,
+        "so_doan_tham_chieu": 2541
+      },
+      "phum": {
+        "precision": 1.0,
+        "recall": 1.0,
+        "f1": 1.0,
+        "so_doan_dung": 1197,
+        "so_doan_du_doan": 1197,
+        "so_doan_tham_chieu": 1197
+      },
+      "phuong": {
+        "precision": 0.9825289236882084,
+        "recall": 0.9978636282713192,
+        "f1": 0.9901369056381569,
+        "so_doan_dung": 16815,
+        "so_doan_du_doan": 17114,
+        "so_doan_tham_chieu": 16851
+      },
+      "quan": {
+        "precision": 1.0,
+        "recall": 1.0,
+        "f1": 1.0,
+        "so_doan_dung": 2976,
+        "so_doan_du_doan": 2976,
+        "so_doan_tham_chieu": 2976
+      },
+      "so_nha": {
+        "precision": 0.9998671890563783,
+        "recall": 1.0,
+        "f1": 0.9999335901182096,
+        "so_doan_dung": 15057,
+        "so_doan_du_doan": 15059,
+        "so_doan_tham_chieu": 15057
+      },
+      "soc": {
+        "precision": 1.0,
+        "recall": 1.0,
+        "f1": 1.0,
+        "so_doan_dung": 1218,
+        "so_doan_du_doan": 1218,
+        "so_doan_tham_chieu": 1218
+      },
+      "tang": {
+        "precision": 1.0,
+        "recall": 1.0,
+        "f1": 1.0,
+        "so_doan_dung": 2457,
+        "so_doan_du_doan": 2457,
+        "so_doan_tham_chieu": 2457
+      },
+      "thanh_pho": {
+        "precision": 0.9999511671061627,
+        "recall": 1.0,
+        "f1": 0.9999755829569039,
+        "so_doan_dung": 20477,
+        "so_doan_du_doan": 20478,
+        "so_doan_tham_chieu": 20477
+      },
+      "thi_tran": {
+        "precision": 0.9905913978494624,
+        "recall": 0.9322033898305084,
+        "f1": 0.9605108823146097,
+        "so_doan_dung": 3685,
+        "so_doan_du_doan": 3720,
+        "so_doan_tham_chieu": 3953
+      },
+      "thi_xa": {
+        "precision": 1.0,
+        "recall": 1.0,
+        "f1": 1.0,
+        "so_doan_dung": 4585,
+        "so_doan_du_doan": 4585,
+        "so_doan_tham_chieu": 4585
+      },
+      "thon": {
+        "precision": 0.9997702733746842,
+        "recall": 0.9997702733746842,
+        "f1": 0.9997702733746842,
+        "so_doan_dung": 30464,
+        "so_doan_du_doan": 30471,
+        "so_doan_tham_chieu": 30471
+      },
+      "tinh": {
+        "precision": 0.9998814775795087,
+        "recall": 1.0,
+        "f1": 0.9999407352776553,
+        "so_doan_dung": 75926,
+        "so_doan_du_doan": 75935,
+        "so_doan_tham_chieu": 75926
+      },
+      "to_dan_pho": {
+        "precision": 1.0,
+        "recall": 1.0,
+        "f1": 1.0,
+        "so_doan_dung": 1995,
+        "so_doan_du_doan": 1995,
+        "so_doan_tham_chieu": 1995
+      },
+      "toa_nha": {
+        "precision": 1.0,
+        "recall": 1.0,
+        "f1": 1.0,
+        "so_doan_dung": 2457,
+        "so_doan_du_doan": 2457,
+        "so_doan_tham_chieu": 2457
+      },
+      "xa": {
+        "precision": 0.9993548929963818,
+        "recall": 0.9997614938900347,
+        "f1": 0.9995581520938681,
+        "so_doan_dung": 71260,
+        "so_doan_du_doan": 71306,
+        "so_doan_tham_chieu": 71277
+      },
+      "xom": {
+        "precision": 1.0,
+        "recall": 1.0,
+        "f1": 1.0,
+        "so_doan_dung": 16989,
+        "so_doan_du_doan": 16989,
+        "so_doan_tham_chieu": 16989
+      }
+    },
+    "vi_du": [
+      {
+        "id": "A-cu-00376-00",
+        "cau_dau_vao": "166/10, ngõ 19, ngách 1, đường Bạch Mai, thị trấn Sóc Sơn, huyện Sóc Sơn, thành phố Hà Nội",
+        "tham_chieu": [
+          [
+            0,
+            6,
+            "so_nha"
+          ],
+          [
+            8,
+            14,
+            "ngo"
+          ],
+          [
+            16,
+            23,
+            "ngach"
+          ],
+          [
+            25,
+            39,
+            "duong_pho"
+          ],
+          [
+            41,
+            57,
+            "thi_tran"
+          ],
+          [
+            59,
+            72,
+            "huyen"
+          ],
+          [
+            74,
+            90,
+            "thanh_pho"
+          ]
+        ],
+        "du_doan": [
+          [
+            0,
+            6,
+            "so_nha"
+          ],
+          [
+            8,
+            14,
+            "ngo"
+          ],
+          [
+            16,
+            23,
+            "ngach"
+          ],
+          [
+            25,
+            39,
+            "duong_pho"
+          ],
+          [
+            41,
+            57,
+            "thi_tran"
+          ],
+          [
+            59,
+            72,
+            "huyen"
+          ],
+          [
+            74,
+            90,
+            "thanh_pho"
+          ]
+        ]
+      },
+      {
+        "id": "A-cu-00376-01",
+        "cau_dau_vao": "166/10 ngõ 19 ngách 1 đường Bạch Mai, thị trấn sóc sơn huyện sóc sơn thành phố hà nội",
+        "tham_chieu": [
+          [
+            0,
+            6,
+            "so_nha"
+          ],
+          [
+            7,
+            13,
+            "ngo"
+          ],
+          [
+            14,
+            21,
+            "ngach"
+          ],
+          [
+            22,
+            36,
+            "duong_pho"
+          ],
+          [
+            38,
+            54,
+            "thi_tran"
+          ],
+          [
+            55,
+            68,
+            "huyen"
+          ],
+          [
+            69,
+            85,
+            "thanh_pho"
+          ]
+        ],
+        "du_doan": [
+          [
+            0,
+            6,
+            "so_nha"
+          ],
+          [
+            7,
+            13,
+            "ngo"
+          ],
+          [
+            14,
+            21,
+            "ngach"
+          ],
+          [
+            22,
+            36,
+            "duong_pho"
+          ],
+          [
+            38,
+            54,
+            "thi_tran"
+          ],
+          [
+            55,
+            68,
+            "huyen"
+          ],
+          [
+            69,
+            85,
+            "thanh_pho"
+          ]
+        ]
+      },
+      {
+        "id": "A-cu-00376-02",
+        "cau_dau_vao": "166/10, ngõ 19, ngách 1, đường Bạch Mai, THỊ TRẤN SÓC SƠN, HUYỆN SÓC SƠN, THÀNH PHỐ HÀ NỘI",
+        "tham_chieu": [
+          [
+            0,
+            6,
+            "so_nha"
+          ],
+          [
+            8,
+            14,
+            "ngo"
+          ],
+          [
+            16,
+            23,
+            "ngach"
+          ],
+          [
+            25,
+            39,
+            "duong_pho"
+          ],
+          [
+            41,
+            57,
+            "thi_tran"
+          ],
+          [
+            59,
+            72,
+            "huyen"
+          ],
+          [
+            74,
+            90,
+            "thanh_pho"
+          ]
+        ],
+        "du_doan": [
+          [
+            0,
+            6,
+            "so_nha"
+          ],
+          [
+            8,
+            14,
+            "ngo"
+          ],
+          [
+            16,
+            23,
+            "ngach"
+          ],
+          [
+            25,
+            39,
+            "duong_pho"
+          ],
+          [
+            41,
+            57,
+            "thi_tran"
+          ],
+          [
+            59,
+            72,
+            "huyen"
+          ],
+          [
+            74,
+            90,
+            "thanh_pho"
+          ]
+        ]
+      },
+      {
+        "id": "A-cu-00376-03",
+        "cau_dau_vao": "166/10 ngõ 19 ngách 1 đường Bạch Mai - TT. Sóc Sơn, h. Sóc Sơn TP. Hà Nội",
+        "tham_chieu": [
+          [
+            0,
+            6,
+            "so_nha"
+          ],
+          [
+            7,
+            13,
+            "ngo"
+          ],
+          [
+            14,
+            21,
+            "ngach"
+          ],
+          [
+            22,
+            36,
+            "duong_pho"
+          ],
+          [
+            39,
+            50,
+            "thi_tran"
+          ],
+          [
+            52,
+            62,
+            "huyen"
+          ],
+          [
+            63,
+            73,
+            "thanh_pho"
+          ]
+        ],
+        "du_doan": [
+          [
+            0,
+            6,
+            "so_nha"
+          ],
+          [
+            7,
+            13,
+            "ngo"
+          ],
+          [
+            14,
+            21,
+            "ngach"
+          ],
+          [
+            22,
+            36,
+            "duong_pho"
+          ],
+          [
+            39,
+            50,
+            "thi_tran"
+          ],
+          [
+            52,
+            62,
+            "huyen"
+          ],
+          [
+            63,
+            73,
+            "thanh_pho"
+          ]
+        ]
+      }
+    ]
+  }
+}

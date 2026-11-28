@@ -2,19 +2,19 @@
   "schema": 1,
   "nguon": {
     "test": {
-      "tep": "du_lieu_khoi_phuc/kfold/A/test.jsonl.gz",
+      "tep": "du_lieu_khoi_phuc/kfold/phat_trien/test.jsonl.gz",
       "sha256": "3cfd941624d0de4b11f59a3d6389d92c9134fe9db959ea64a8f98ec46dda1bfb"
     },
     "fold_1": {
-      "tep": "du_lieu_khoi_phuc/kfold/A/fold_1.jsonl.gz",
+      "tep": "du_lieu_khoi_phuc/kfold/phat_trien/fold_1.jsonl.gz",
       "sha256": "6ff3ed440fd0f0b8d9af163c58d3f8263e9a0f3f9209d062ecca5add3869fa5b"
     },
     "fold_2": {
-      "tep": "du_lieu_khoi_phuc/kfold/A/fold_2.jsonl.gz",
+      "tep": "du_lieu_khoi_phuc/kfold/phat_trien/fold_2.jsonl.gz",
       "sha256": "d4ecc6f4012848597e055ac4532b6be2032f3ed35cc51b0a447f64056941d704"
     },
     "fold_3": {
-      "tep": "du_lieu_khoi_phuc/kfold/A/fold_3.jsonl.gz",
+      "tep": "du_lieu_khoi_phuc/kfold/phat_trien/fold_3.jsonl.gz",
       "sha256": "40d9784a85c520cae438b6a833382f9cae5a7bf3884aed5151c8a746ad0d9f86"
     }
   },

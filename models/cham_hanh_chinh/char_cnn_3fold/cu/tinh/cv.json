@@ -1,0 +1,14 @@
+{
+  "fold": [
+    "fold_1",
+    "fold_2",
+    "fold_3"
+  ],
+  "top_1_trung_binh": 1.0,
+  "top_3_trung_binh": 1.0,
+  "epoch_tot_nhat": [
+    6,
+    6,
+    6
+  ]
+}

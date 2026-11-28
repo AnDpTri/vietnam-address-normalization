@@ -4,9 +4,11 @@ Thêm các mốc làm việc vào nhật ký theo thứ tự. Khi có kết lu�
 
 ## Trạng thái hiện tại
 
-**Giai đoạn** · Dùng checkpoint Char-CNN + CRF đã hoàn tất 3-fold cho bước gán nhãn. Đã chốt tra tuyến bằng hai cây Beam Search và trích xong **5 bộ dữ liệu huấn luyện tương ứng** theo cây và cấp. Bộ chấm và luồng tra tuyến đang ở bước thiết kế. Bộ B giữ riêng để đánh giá toàn module.
+**Giai đoạn** · Đã nối gán nhãn, chọn đoạn đích, chấm ứng viên trên hai cây Beam Search, khôi phục chi tiết dưới xã và chuẩn hóa theo bảng chuyển đổi. Đường chạy mặc định dùng Char-CNN + CRF. Có thể dùng PhoBERT + Viterbi để chạy đối chứng với cùng năm bộ chấm.
 
 **Kết quả hiện có** · Hai danh mục chứa **10.035 mã cấp xã cũ** và **3.321 mã cấp xã mới** đã nối với bảng chuyển đổi. Sáu bảng dẫn xuất có **10.572 dòng** và được đặt cạnh Excel nguồn. Phần số nhà, đường, thôn/xóm và tổ dân phố lấy từ địa chỉ đầu vào. Đã tách ca kiểm thử địa chỉ cũ sạch thành sáu bộ theo bảng chuyển đổi, gồm 10.035 ca cấp xã và sáu ca cấp huyện.
+
+**Kiểm thử chính thức** · Giữ bản gốc 280.476 câu cho lượt chạy toàn luồng. Đã tách hai tệp cùng ID để chấm riêng gán nhãn và các bước sau gán nhãn. PhoBERT đạt **91,48% khớp toàn bộ nhãn** và **83,39% khớp nguyên địa chỉ sạch cùng thời kỳ**. Hai ca phủ định 19–20 còn vướng ở bước chọn địa chỉ đích. [Kết quả theo bước](reports/khoi_phuc/kiem_thu_chinh_thuc/danh_gia_sau_gan_nhan.json)
 
 ### Bài toán đã thống nhất
 
@@ -39,7 +41,7 @@ Từ ngày 01/07/2025, chính quyền địa phương vận hành theo mô hình
 | Xã/phường giữ nguyên, địa chỉ mới bỏ cấp huyện | Xã Thạnh An, huyện Cần Giờ, TP.HCM → xã Thạnh An, TP.HCM. [Nghị quyết 1685, khoản 164](https://datafiles.chinhphu.vn/cpp/files/vbpq/2025/6/1685-nq.signed.pdf) |
 | Xã giữ nguyên nhưng đổi tỉnh/thành trực thuộc | Xã Long Sơn, TP. Vũng Tàu, tỉnh Bà Rịa – Vũng Tàu → xã Long Sơn, TP.HCM. [Địa chỉ trụ sở các xã, phường mới](https://tphcm.chinhphu.vn/dia-chi-tru-so-168-phuong-xa-moi-o-tphcm-tu-ngay-1-7-101250626094828113.htm) |
 | Nhiều đơn vị cũ nhập nguyên vào một đơn vị mới | Thị trấn Kim Long, xã Bàu Chinh và xã Láng Lớn → xã Kim Long. Tên Kim Long được dùng lại cho đơn vị có loại và địa bàn mới. [Nghị quyết 1685, khoản 155](https://datafiles.chinhphu.vn/cpp/files/vbpq/2025/6/1685-nq.signed.pdf) |
-| Một đơn vị cũ bị chia cho nhiều đơn vị mới | Phường Đa Kao cũ → phường Sài Gòn hoặc phường Tân Định. Phường Sài Gòn mới đồng thời nhận toàn bộ Bến Nghé và một phần Nguyễn Thái Bình, nên trên cùng khu vực có thể xảy ra cả chia lẫn nhập. [Nghị quyết 1685, khoản 1–3](https://xaydungchinhsach.chinhphu.vn/toan-van-nghi-quyet-so-1685-nq-ubtvqh15-sap-xep-cac-dvhc-cap-xa-cua-thanh-pho-chi-minh-nam-2025-119250616211341304.htm) |
+| Một đơn vị cũ bị chia cho nhiều đơn vị mới | Phường Đa Kao cũ → phường Sài Gòn hoặc phường Tân Định. Phường Sài Gòn mới đồng thời nhận toàn bộ kiểm thử chính thứcến Nghé và một phần Nguyễn Thái Bình, nên trên cùng khu vực có thể xảy ra cả chia lẫn nhập. [Nghị quyết 1685, khoản 1–3](https://xaydungchinhsach.chinhphu.vn/toan-van-nghi-quyet-so-1685-nq-ubtvqh15-sap-xep-cac-dvhc-cap-xa-cua-thanh-pho-chi-minh-nam-2025-119250616211341304.htm) |
 | Đơn vị cũ chuyển loại và cấp | Toàn bộ huyện Côn Đảo, tỉnh Bà Rịa – Vũng Tàu → đặc khu Côn Đảo, TP.HCM. [Nghị quyết 1685, khoản 163](https://datafiles.chinhphu.vn/cpp/files/vbpq/2025/6/1685-nq.signed.pdf), [Nghị quyết 202/2025/QH15](https://vanban.chinhphu.vn/?classid=1&docid=213930&orggroupid=1&pageid=27160) |
 
 **Hệ quả đối với dữ liệu.** Khi đơn vị cũ đã được nhận diện và toàn bộ địa bàn của nó thuộc một đích, có thể tra bảng đối chiếu. Khi đơn vị cũ bị chia, bảng chỉ cho biết danh sách đích có thể có. Muốn đưa một địa chỉ cụ thể trong nhóm này vào phạm vi hỗ trợ, cần căn cứ xác định nó thuộc phần địa bàn nào, ví dụ tọa độ của địa chỉ đi kèm ranh giới mới.
@@ -306,9 +308,9 @@ Từ tên chính thức có thể tạo khóa tra dạng nguyên dấu, bỏ d�
 
 ### 39. Chốt hai bộ dữ liệu và thêm ca đối chứng sạch
 
-Hai bộ A và B cùng đo toàn bộ module khôi phục, từ câu nhập nguyên văn đến địa chỉ sạch cùng thời kỳ. Cả hai dự kiến phủ 10.035 địa chỉ gốc cấp xã cũ và 3.321 địa chỉ gốc cấp xã mới. Hai bộ dùng cùng ma trận lỗi, độ khó và nhóm thành phần dưới xã. Mẫu diễn đạt, chi tiết giả lập và cách phối lỗi của A và B được sinh riêng.
+Hai bộ phát triển và B cùng đo toàn bộ module khôi phục, từ câu nhập nguyên văn đến địa chỉ sạch cùng thời kỳ. Cả hai dự kiến phủ 10.035 địa chỉ gốc cấp xã cũ và 3.321 địa chỉ gốc cấp xã mới. Hai bộ dùng cùng ma trận lỗi, độ khó và nhóm thành phần dưới xã. Mẫu diễn đạt, chi tiết giả lập và cách phối lỗi của A và B được sinh riêng.
 
-Bộ A dùng để phát triển và thử hệ thống. Chia train, dev và test theo nhóm địa chỉ gốc trước khi sinh biến thể. Khi xác định được hai cách ghi cũ–mới của cùng địa điểm, xếp chúng vào cùng tập. Bộ B giữ riêng cho lần chấm toàn module sau khi đã chốt mô hình và luật tra. Hai bộ dùng chung danh mục hành chính nên phép thử B đo trên các cách viết và mẫu chưa dùng để tinh chỉnh.
+Bộ phát triển dùng để phát triển và thử hệ thống. Chia train, dev và test theo nhóm địa chỉ gốc trước khi sinh biến thể. Khi xác định được hai cách ghi cũ–mới của cùng địa điểm, xếp chúng vào cùng tập. Bộ kiểm thử chính thức giữ riêng cho lần chấm toàn module sau khi đã chốt mô hình và luật tra. Hai bộ dùng chung danh mục hành chính nên phép thử B đo trên các cách viết và mẫu chưa dùng để tinh chỉnh.
 
 Thêm ca 00 lấy nguyên địa chỉ sạch làm đầu vào và đáp án, kể cả địa chỉ cũ. Mỗi gốc có 1 ca sạch và 20 ca bẩn. Với 13.356 gốc cấp xã, quy mô dự kiến là **280.476 ca mỗi bộ**, tổng **560.952 ca** trước khi lọc trùng và tách ca mơ hồ. Sáu bộ ca chuyển đổi sạch tiếp tục dùng để kiểm tra riêng bước đổi địa giới.
 
@@ -318,7 +320,7 @@ Thêm ca 00 lấy nguyên địa chỉ sạch làm đầu vào và đáp án, k�
 
 Đã thử cho `agy` tự viết một câu bẩn và tự tính nhãn. Kết quả một ca khớp cả sáu đoạn, mất 61 giây và dùng 19.268 token. Lượt thử chỉ yêu cầu khuôn và phép biến đổi cho một câu mất 16,78 giây và dùng 13.389 token. Từ đó chốt dùng `agy` để viết khuôn, chọn phép biến đổi hoặc gói lỗi được phép, và tạo lời nhắn. Chương trình điền địa chỉ, áp dụng biến đổi, ghi nhãn và lấy đáp án từ dữ liệu gốc.
 
-Gom nhiều khuôn ngắn vào một lượt và tái sử dụng kho khuôn đã rà để giảm chi phí. Khi xây hai kho khuôn lớn, có thể chạy thử bốn luồng theo bộ A/B và nhóm cơ bản/khó. Mỗi kho cần kiểm tra trùng câu nguyên văn và trùng cách diễn đạt sau khi che địa danh, số nhà. Các khuôn đã xem trong lô thử được để riêng khỏi bộ B dùng chấm cuối.
+Gom nhiều khuôn ngắn vào một lượt và tái sử dụng kho khuôn đã rà để giảm chi phí. Khi xây hai kho khuôn lớn, có thể chạy thử bốn luồng theo hai bộ dữ liệu và nhóm cơ bản/khó. Mỗi kho cần kiểm tra trùng câu nguyên văn và trùng cách diễn đạt sau khi che địa danh, số nhà. Các khuôn đã xem trong lô thử được để riêng khỏi bộ kiểm thử chính thức dùng chấm cuối.
 
 ### 41. Chốt ma trận 21 ca cho mỗi địa chỉ
 
@@ -344,7 +346,7 @@ Mỗi dòng JSONL dự kiến gồm câu nguyên văn, nhãn từng đoạn trê
 
 Đã đưa bộ sinh, trình lọc khuôn, trình gọi `agy` theo lô và trình kiểm tra vào `scripts/`. Bốn lượt song song bằng `gemini-3.8-flash-medium` ghi nhận tổng **91.774 token**. Kho sau rà có 150 khuôn từ `agy` và 78 khuôn cục bộ. Dùng khuôn cục bộ cho ca phủ định giữa hai thời kỳ để thể hiện rõ thời kỳ cần giữ và thời kỳ bị loại. Đã sinh thử trên 80 địa chỉ gốc mỗi bộ, gồm cả địa chỉ cũ và mới, trước khi chạy đủ danh mục.
 
-Kết quả đặt ở `data/du_lieu_khoi_phuc/bo_du_lieu/` dưới dạng JSONL UTF-8 nén gzip. A có 223.041 dòng train, 30.198 dòng dev và 27.237 dòng test. B có 280.476 dòng đánh giá. Cả hai bộ có đủ 10.035 mã cấp xã cũ và 3.321 mã cấp xã mới, mỗi mã có 21 ca. Bốn tệp dữ liệu khoảng 41,5 MB. Bộ B được giữ riêng để kiểm thử sau khi chốt mô hình và luật tra. [Hướng dẫn đọc và sinh lại](data/du_lieu_khoi_phuc/README.md)
+Kết quả đặt ở `data/du_lieu_khoi_phuc/bo_du_lieu/` dưới dạng JSONL UTF-8 nén gzip. A có 223.041 dòng train, 30.198 dòng dev và 27.237 dòng test. B có 280.476 dòng đánh giá. Cả hai bộ có đủ 10.035 mã cấp xã cũ và 3.321 mã cấp xã mới, mỗi mã có 21 ca. Bốn tệp dữ liệu khoảng 41,5 MB. Bộ kiểm thử chính thức được giữ riêng để kiểm thử sau khi chốt mô hình và luật tra. [Hướng dẫn đọc và sinh lại](data/du_lieu_khoi_phuc/README.md)
 
 ### 44. Kiểm tra toàn bộ dữ liệu đã sinh
 
@@ -354,13 +356,13 @@ Kết quả đặt ở `data/du_lieu_khoi_phuc/bo_du_lieu/` dưới dạng JSONL
 
 ### 45. Cấu hình so sánh hai mô hình bằng 3-fold
 
-Tạo phiên bản tập A trong `data/du_lieu_khoi_phuc/kfold`. Ba fold có lần lượt 84.147, 84.126 và 84.147 câu. Tập test cuối có 28.056 câu. Giữ 21 ca của mỗi gốc và toàn bộ nhóm liên kết cũ–mới trong cùng phân vùng. Hai ca phủ định lấy địa danh cấp xã trong phân vùng của câu. Cả bốn phân vùng có đủ 32 loại nhãn và lần lượt có 4, 4, 3 và 2 gốc đặc khu.
+Tạo phiên bản bộ phát triển trong `data/du_lieu_khoi_phuc/kfold`. Ba fold có lần lượt 84.147, 84.126 và 84.147 câu. Tập test cuối có 28.056 câu. Giữ 21 ca của mỗi gốc và toàn bộ nhóm liên kết cũ–mới trong cùng phân vùng. Hai ca phủ định lấy địa danh cấp xã trong phân vùng của câu. Cả bốn phân vùng có đủ 32 loại nhãn và lần lượt có 4, 4, 3 và 2 gốc đặc khu.
 
-Trainer chạy ba lượt cho mỗi mô hình và lưu checkpoint theo mô hình, fold và epoch. So sánh bằng F1 đoạn trung bình, độ lệch chuẩn qua ba fold và tỷ lệ đúng cả câu. Lượt cuối của mô hình được chọn dùng cả ba fold với số epoch lấy từ trung vị CV rồi chấm A/test. [Cấu hình Colab](colab/README.md)
+Trainer chạy ba lượt cho mỗi mô hình và lưu checkpoint theo mô hình, fold và epoch. So sánh bằng F1 đoạn trung bình, độ lệch chuẩn qua ba fold và tỷ lệ đúng cả câu. Lượt cuối của mô hình được chọn dùng cả ba fold với số epoch lấy từ trung vị CV rồi chấm tập kiểm tra nội bộ của bộ phát triển. [Cấu hình Colab](notebooks/colab/README.md)
 
 ### 46. Chạy Char-CNN + CRF trên Colab và PhoBERT trên Kaggle
 
-Chạy đủ ba fold của Char-CNN + CRF trên Colab T4 và lưu checkpoint từng epoch vào Drive. Lần gắn Drive đầu báo lỗi. Lần chạy lại đã xác minh kết nối và ghi được checkpoint. Sau khi Kaggle cấp GPU, chạy PhoBERT 3-fold bằng tokenizer chính thức đã sửa lỗi chỉ số từ điển. Hai lượt dùng cùng cách chia tập A. Giai đoạn này đo gán nhãn đoạn trên validation.
+Chạy đủ ba fold của Char-CNN + CRF trên Colab T4 và lưu checkpoint từng epoch vào Drive. Lần gắn Drive đầu báo lỗi. Lần chạy lại đã xác minh kết nối và ghi được checkpoint. Sau khi Kaggle cấp GPU, chạy PhoBERT 3-fold bằng tokenizer chính thức đã sửa lỗi chỉ số từ điển. Hai lượt dùng cùng cách chia bộ phát triển. Giai đoạn này đo gán nhãn đoạn trên validation.
 
 ### 47. Rà các ca khó và cách chấm câu phủ định
 
@@ -382,9 +384,9 @@ Kaggle không gắn trực tiếp output của lượt đã dừng, nên đã t�
 
 ### 50. Lưu checkpoint Char-CNN + CRF để dùng trước
 
-Char-CNN + CRF hoàn tất cả ba fold trên Colab. F1 gán nhãn trung bình đạt 99,87% và tỷ lệ đúng toàn câu trung bình đạt 99,49% trên validation. Ca 15 và 17 chiếm phần lớn câu sai. Nhãn đặc khu tìm đúng 187/278 đoạn tham chiếu. Lượt chấm A/test cuối chưa thực hiện.
+Char-CNN + CRF hoàn tất cả ba fold trên Colab. F1 gán nhãn trung bình đạt 99,87% và tỷ lệ đúng toàn câu trung bình đạt 99,49% trên validation. Ca 15 và 17 chiếm phần lớn câu sai. Nhãn đặc khu tìm đúng 187/278 đoạn tham chiếu. Lượt chấm tập kiểm tra nội bộ của bộ phát triển cuối chưa thực hiện.
 
-Đã lưu checkpoint tốt nhất và báo cáo của từng fold tại [mo_hinh/gan_nhan/char_cnn_crf_3fold](mo_hinh/gan_nhan/char_cnn_crf_3fold/). Dùng tạm `dang_dung.pt` từ fold 3, epoch 5, vì có F1 validation cao nhất trong ba lượt. Nạp cả ba checkpoint trên CPU và chạy thử 21 câu validation mỗi fold.
+Đã lưu checkpoint tốt nhất và báo cáo của từng fold tại [models/gan_nhan/char_cnn_crf_3fold](models/gan_nhan/char_cnn_crf_3fold/). Dùng tạm `dang_dung.pt` từ fold 3, epoch 5, vì có F1 validation cao nhất trong ba lượt. Nạp cả ba checkpoint trên CPU và chạy thử 21 câu validation mỗi fold.
 
 ### 51. Đối chiếu sơ đồ kiến trúc và hiện trạng mã nguồn
 
@@ -469,7 +471,7 @@ flowchart TD
 
 ### 53. Tạo và kiểm tra năm bộ dữ liệu chấm hành chính
 
-Đã trích toàn bộ 21 phiên bản từ nhãn gốc của bộ A phiên bản 3-fold. Mỗi địa chỉ cũ góp một mẫu cho từng cấp tỉnh, huyện và xã. Mỗi địa chỉ mới góp một mẫu cho từng cấp tỉnh và xã. Ở ca 19 và 20, chỉ lấy các đoạn có vai trò địa chỉ đích.
+Đã trích toàn bộ 21 phiên bản từ nhãn gốc của bộ phát triển phiên bản 3-fold. Mỗi địa chỉ cũ góp một mẫu cho từng cấp tỉnh, huyện và xã. Mỗi địa chỉ mới góp một mẫu cho từng cấp tỉnh và xã. Ở ca 19 và 20, chỉ lấy các đoạn có vai trò địa chỉ đích.
 
 | Bộ dữ liệu | Fold 1 | Fold 2 | Fold 3 | Test | Tổng |
 |---|---:|---:|---:|---:|---:|
@@ -484,8 +486,67 @@ flowchart TD
 
 Fold và test giữ nguyên cách chia theo địa chỉ gốc của A. Tính theo tổ hợp duy nhất `(ma_cha, text, ma)`, có 449/449 tổ hợp tỉnh cũ, 2.067/2.158 tổ hợp huyện cũ và 254/255 tổ hợp tỉnh mới trong test đã xuất hiện trong ba fold. Khi đánh giá khả năng tổng quát hóa theo từng cấp, cần tách kết quả của cách viết đã gặp và cách viết chưa gặp trong phần huấn luyện. Cũng đã ghi nhận 172 cặp `(ma_cha, text)` ở cấp xã cũ và 41 cặp ở cấp xã mới có hơn một mã đáp án. Các dòng được giữ để bảo toàn đủ 21 phiên bản. [Thống kê từng tệp](data/du_lieu_khoi_phuc/cham_hanh_chinh/THONG_KE.json)
 
+### 54. Huấn luyện và lưu năm bộ chấm hành chính
+
+Đã huấn luyện 3-fold trên Colab cho tỉnh, huyện, xã của cây cũ và tỉnh, xã của cây mới. Lưu trọng số và kết quả từng fold. Luồng khôi phục dùng năm checkpoint fold 3. Mỗi bộ chấm nhận đoạn chữ của cấp tương ứng và danh sách con trực tiếp của node cha trên cây. [Kết quả kiểm chứng chéo](models/cham_hanh_chinh/char_cnn_3fold/cv-all-all.json)
+
+### 55. Tổ chức lại mã nguồn và nối luồng xử lý
+
+Mã suy luận nằm trong `src/chuan_hoa_dia_chi/`, mã huấn luyện trong `training/`, mã chuẩn bị và đánh giá dữ liệu trong `scripts/`. Đổi tên hai bộ dữ liệu thành **phát triển** và **kiểm thử chính thức**. Luồng khôi phục trả địa chỉ sạch cùng thời kỳ và mã tuyến. Bước chuẩn hóa tra bảng chuyển đổi từ mã tuyến rồi ghép với phần chi tiết dưới xã.
+
+Khi cấp đúng mã, bước chuẩn hóa khớp cả **10.041/10.041** ca chuyển đổi cũ trong sáu bộ kiểm thử và xác nhận **3.321/3.321** mã xã mới đã chuẩn. Trên phân vùng kiểm tra nội bộ 3-fold của bộ phát triển, khôi phục khớp nguyên địa chỉ **27.693/28.005** câu có đáp án duy nhất (**98,89%**). Lượt chạy đến địa chỉ sau chuyển đổi khớp **27.702/28.056** câu (**98,74%**), tính cả trạng thái và tập đích nếu đáp án có nhiều đích. [Khôi phục nội bộ](reports/khoi_phuc/phat_trien/test.json) · [Chuẩn hóa nội bộ](reports/chuan_hoa/phat_trien/test.json)
+
+### 56. Chạy tập kiểm thử chính thức với Char-CNN + CRF
+
+Tập có **280.476 câu**, gồm **280.028 câu có một đáp án** và **448 câu mơ hồ**. Với đầu vào nguyên văn, pipeline khớp **212.428/280.028** địa chỉ sạch (**75,86%**). Nhóm cơ bản 01–10 đạt **86,01%**, riêng ca 10 đúng **4/13.356**. Hai ca phủ định 19–20 đúng **0/26.712**. Ca 03 có lỗi gộp xã với huyện khi dùng dấu gạch chéo. Ca 10 có lỗi gán nhãn địa danh vào lời dặn giao hàng. [Báo cáo Char-CNN + CRF](reports/khoi_phuc/kiem_thu_chinh_thuc/kiem_thu_chinh_thuc.json)
+
+### 57. Đối chiếu PhoBERT + Viterbi trong cùng pipeline khôi phục
+
+Lượt huấn luyện PhoBERT + Viterbi trên Kaggle đã hoàn tất. Dùng checkpoint fold 3, epoch 2 để gán nhãn trên Colab T4 với FP16. Giữ cùng bộ chọn đích, năm bộ chấm và Beam Search độ rộng 4. Khớp **233.526/280.028** địa chỉ sạch (**83,39%**), thêm **21.098 câu** so với lượt dùng Char-CNN. Nhóm 11–18 tăng từ **79,14%** lên **95,58%**. Ca 10 đúng **1/13.356**, hai ca phủ định vẫn đúng **0/26.712**. [Báo cáo PhoBERT + Viterbi](reports/khoi_phuc/kiem_thu_chinh_thuc/phobert_viterbi.json)
+
+### 58. Tách tập kiểm thử chính thức để chấm từng bước
+
+Giữ `danh_gia.jsonl.gz` làm tệp gốc để chạy toàn luồng. Hai tệp mới cùng giữ **280.476 câu**, cùng thứ tự và cùng `id`. Đã đối chiếu toàn bộ bản ghi và kiểm tra SHA-256 của tệp gốc.
+
+| Tệp | Dùng để chấm |
+|---|---|
+| `theo_buoc/gan_nhan.jsonl.gz` | Vị trí bắt đầu, vị trí kết thúc và loại của từng đoạn trong câu. |
+| `theo_buoc/danh_gia_sau_gan_nhan.jsonl.gz` | Chọn đoạn đích, chấm ứng viên hành chính, Beam Search và chi tiết dưới xã. Giữ vai trò đoạn, mã tuyến, đáp án sạch và các mã ứng viên mơ hồ. Chi tiết dưới xã lấy từ ca sạch 00 của cùng địa chỉ gốc. |
+
+[Hướng dẫn đọc dữ liệu và chạy theo bước](data/du_lieu_khoi_phuc/README.md)
+
+### 59. Chấm riêng gán nhãn trên cả hai mô hình
+
+Char-CNN + CRF chạy trên CPU. PhoBERT + Viterbi chạy trên Colab T4 với FP16. Một đoạn chỉ được tính đúng khi khớp cả hai vị trí biên và loại nhãn. F1 tổng hợp số đoạn đúng, thừa và thiếu trên toàn tập. Khi chấm khớp cả câu, chỉ cần thừa, thiếu hoặc sai một đoạn là câu bị tính sai.
+
+| Chỉ số trên 280.476 câu | Char-CNN + CRF | PhoBERT + Viterbi |
+|---|---:|---:|
+| F1 theo đoạn | 95,93% | 98,16% |
+| Khớp toàn bộ nhãn trong câu | 219.664 · 78,32% | 256.582 · 91,48% |
+| Khớp toàn bộ nhãn hành chính | 79,54% | 93,41% |
+| Khớp toàn bộ nhãn dưới xã | 97,81% | 96,72% |
+
+Ca 10 có **0/13.356** câu khớp toàn bộ nhãn ở cả hai mô hình. PhoBERT khớp **13.356/13.356** câu ở ca 20, gồm cả đoạn thuộc địa chỉ đích và địa danh bị phủ định. Lưu dự đoán theo `id` và kiểm tra lại chỉ số từ tất cả các dòng dự đoán. [Báo cáo và dự đoán gán nhãn](reports/gan_nhan/kiem_thu_chinh_thuc/)
+
+### 60. Chạy đối chứng các bước sau gán nhãn
+
+Chạy đủ 280.476 câu với hai tệp dự đoán đã lưu và hai lượt đối chứng. Tỷ lệ dưới đây dùng **280.028 câu có đáp án duy nhất**. Kết quả khi dùng dự đoán của từng mô hình khớp với hai báo cáo khôi phục trên tệp gốc.
+
+| Đầu vào khôi phục | Tuyến hành chính Top 1 | Khớp nguyên địa chỉ |
+|---|---:|---:|
+| Nhãn Char-CNN + CRF | 76,56% | 75,86% |
+| Nhãn PhoBERT + Viterbi | 84,51% | 83,39% |
+| Vị trí và loại nhãn chuẩn, bộ chọn vẫn tự chọn đích | 90,08% | 89,42% |
+| Các đoạn đích được chọn theo đáp án, giữ nguyên chữ đầu vào | 99,62% | 98,96% |
+
+Ở lượt nhãn chuẩn, bộ chọn vẫn sai cả **26.712 câu phủ định**. Ví dụ, cả `xã Nam Sơn` và `xã Hồng Kỳ` đều được gán đúng nhãn xã, nhưng bộ chọn giữ cả hai trong câu có `đừng nhầm với xã Hồng Kỳ`. Khi đi thẳng từ các đoạn đích tham chiếu sang tra tuyến và xử lý chi tiết dưới xã, **26.712/26.712** câu phủ định khôi phục đúng.
+
+Ở lượt đã biết đoạn đích, còn **1.063 câu sai tuyến**. Trong đó, **1.017** tuyến đúng còn trong Top 4 nhưng đứng dưới tuyến được chọn, **35** xã đúng rơi ngoài Top 4 dưới đúng cha, và **11** tuyến bị cắt giữa chừng. Có thêm **1.853 câu đúng tuyến nhưng sai chi tiết dưới xã**, như `aaps 13` bị sửa thành `ấp aaps 13` thay vì `ấp 13`. Riêng ca sạch 00 khớp **13.356/13.356** khi cấp đoạn đích chuẩn.
+
+Khi cấp đúng đoạn chữ và đúng node cha, Top 1 của năm bộ chấm đạt **100% ở hai cấp tỉnh**, **99,98% ở huyện cũ**, **99,70% ở xã cũ** và **99,45% ở xã mới**. Hệ thống báo đúng trạng thái mơ hồ ở **0/448** câu, dù lượt cấp đoạn đích chuẩn giữ đủ ứng viên ở **446/448** câu. [Báo cáo đối chứng theo từng bước](reports/khoi_phuc/kiem_thu_chinh_thuc/danh_gia_sau_gan_nhan.json)
+
 ## Việc tiếp theo
 
-1. **Huấn luyện và đánh giá năm bộ chấm.** Chạy kiểm chứng chéo trên ba fold với mã cha đúng. Đo theo từng cây và cấp, ghi riêng các đầu vào mơ hồ và các cách viết chưa gặp trong phần huấn luyện.
-2. **Nối luồng gán nhãn và tra tuyến.** Dùng checkpoint Char-CNN + CRF đã lưu, xác định đoạn thuộc địa chỉ đích, chạy hai beam và kiểm tra cách dừng theo cấu trúc cũ hoặc mới. Đo riêng ca 19 và 20.
-3. **Nối bước chuyển đổi và đánh giá từng phần.** Chấm chuyển đổi bằng sáu bộ ca sạch. Dùng B để chấm toàn module khôi phục sau khi chốt mô hình và luật tra.
+1. **Xử lý chọn địa chỉ đích.** Đo riêng câu phủ định và đính chính với nhãn chuẩn. Kiểm tra cụm phủ định, phạm vi tác động và trường hợp câu chứa cả địa chỉ cũ lẫn mới.
+2. **Rà lỗi gán nhãn ca 10 và lỗi dưới xã.** Tách lỗi nhận nhầm lời dặn khỏi lỗi sửa giá trị như `aaps 13`. Dùng các ca phát triển để thử thay đổi, rồi chấm lại theo bước trên tập kiểm thử chính thức.
+3. **Kiểm tra xếp hạng tuyến và báo mơ hồ.** Rà các câu mà tuyến đúng còn trong beam nhưng thua điểm, đồng thời đo riêng tỷ lệ trả đúng trạng thái và đủ ứng viên. Sau khi chốt thay đổi, chạy lại từ câu gốc qua khôi phục và chuyển đổi sang địa chỉ sau sáp nhập.

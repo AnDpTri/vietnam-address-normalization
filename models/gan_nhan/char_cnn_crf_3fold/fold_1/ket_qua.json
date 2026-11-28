@@ -1,0 +1,780 @@
+{
+  "model": "char_cnn_crf",
+  "epoch_tot_nhat": 6,
+  "sample_counts": {
+    "train": 168273,
+    "dev": 84147
+  },
+  "so_cau_dung_bpe_goc": {
+    "train": 0,
+    "dev": 0
+  },
+  "dev": {
+    "toan_bo": {
+      "so_cau": 84147,
+      "exact_match": 0.9942719288863536,
+      "precision": 0.99823432325549,
+      "recall": 0.9986115838933011,
+      "f1": 0.9984229179367962,
+      "so_doan_dung": 372569,
+      "so_doan_du_doan": 373228,
+      "so_doan_tham_chieu": 373087
+    },
+    "theo_muc_do": {
+      "co_ban": {
+        "so_cau": 40070,
+        "exact_match": 0.9982281008235587,
+        "precision": 0.9991138266365057,
+        "recall": 0.9994867607605272,
+        "f1": 0.9993002589042055,
+        "so_doan_dung": 171372,
+        "so_doan_du_doan": 171524,
+        "so_doan_tham_chieu": 171460
+      },
+      "doi_chung": {
+        "so_cau": 4007,
+        "exact_match": 0.99900174694285,
+        "precision": 0.9994169436184479,
+        "recall": 0.9997083867957541,
+        "f1": 0.9995626439630289,
+        "so_doan_dung": 17141,
+        "so_doan_du_doan": 17151,
+        "so_doan_tham_chieu": 17146
+      },
+      "kho": {
+        "so_cau": 16028,
+        "exact_match": 0.9849014225106064,
+        "precision": 0.9959481125200408,
+        "recall": 0.9963256736265018,
+        "f1": 0.9961368572969663,
+        "so_doan_dung": 68332,
+        "so_doan_du_doan": 68610,
+        "so_doan_tham_chieu": 68584
+      },
+      "rat_kho": {
+        "so_cau": 12021,
+        "exact_match": 0.9878545878046752,
+        "precision": 0.9970238587324946,
+        "recall": 0.9975021504664858,
+        "f1": 0.997262947251784,
+        "so_doan_dung": 60301,
+        "so_doan_du_doan": 60481,
+        "so_doan_tham_chieu": 60452
+      },
+      "vua": {
+        "so_cau": 12021,
+        "exact_match": 0.9984194326595125,
+        "precision": 0.999296815837871,
+        "recall": 0.9996032103886735,
+        "f1": 0.9994499896309521,
+        "so_doan_dung": 55423,
+        "so_doan_du_doan": 55462,
+        "so_doan_tham_chieu": 55445
+      }
+    },
+    "theo_ca": {
+      "00": {
+        "so_cau": 4007,
+        "exact_match": 0.99900174694285,
+        "precision": 0.9994169436184479,
+        "recall": 0.9997083867957541,
+        "f1": 0.9995626439630289,
+        "so_doan_dung": 17141,
+        "so_doan_du_doan": 17151,
+        "so_doan_tham_chieu": 17146
+      },
+      "01": {
+        "so_cau": 4007,
+        "exact_match": 0.9987521836785626,
+        "precision": 0.9993003731343284,
+        "recall": 0.999650064154905,
+        "f1": 0.9994751880576127,
+        "so_doan_dung": 17140,
+        "so_doan_du_doan": 17152,
+        "so_doan_tham_chieu": 17146
+      },
+      "02": {
+        "so_cau": 4007,
+        "exact_match": 0.99900174694285,
+        "precision": 0.9994169436184479,
+        "recall": 0.9997083867957541,
+        "f1": 0.9995626439630289,
+        "so_doan_dung": 17141,
+        "so_doan_du_doan": 17151,
+        "so_doan_tham_chieu": 17146
+      },
+      "03": {
+        "so_cau": 4007,
+        "exact_match": 0.9980034938857,
+        "precision": 0.9991254664179104,
+        "recall": 0.9994750962323574,
+        "f1": 0.9993002507434836,
+        "so_doan_dung": 17137,
+        "so_doan_du_doan": 17152,
+        "so_doan_tham_chieu": 17146
+      },
+      "04": {
+        "so_cau": 4007,
+        "exact_match": 0.9985026204142751,
+        "precision": 0.9992420708955224,
+        "recall": 0.9995917415140557,
+        "f1": 0.9994168756195696,
+        "so_doan_dung": 17139,
+        "so_doan_du_doan": 17152,
+        "so_doan_tham_chieu": 17146
+      },
+      "05": {
+        "so_cau": 4007,
+        "exact_match": 0.99900174694285,
+        "precision": 0.9994169436184479,
+        "recall": 0.9997083867957541,
+        "f1": 0.9995626439630289,
+        "so_doan_dung": 17141,
+        "so_doan_du_doan": 17151,
+        "so_doan_tham_chieu": 17146
+      },
+      "06": {
+        "so_cau": 4007,
+        "exact_match": 0.9972548040928375,
+        "precision": 0.9986012355752418,
+        "recall": 0.9993001283098099,
+        "f1": 0.9989505597014925,
+        "so_doan_dung": 17134,
+        "so_doan_du_doan": 17158,
+        "so_doan_tham_chieu": 17146
+      },
+      "07": {
+        "so_cau": 4007,
+        "exact_match": 0.9982530571499876,
+        "precision": 0.9990672729392561,
+        "recall": 0.9995334188732066,
+        "f1": 0.9993002915451895,
+        "so_doan_dung": 17138,
+        "so_doan_du_doan": 17154,
+        "so_doan_tham_chieu": 17146
+      },
+      "08": {
+        "so_cau": 4007,
+        "exact_match": 0.9957574245071126,
+        "precision": 0.9981926305970149,
+        "recall": 0.9985419339787706,
+        "f1": 0.998367251734795,
+        "so_doan_dung": 17121,
+        "so_doan_du_doan": 17152,
+        "so_doan_tham_chieu": 17146
+      },
+      "09": {
+        "so_cau": 4007,
+        "exact_match": 0.9987521836785626,
+        "precision": 0.9993586379802927,
+        "recall": 0.999650064154905,
+        "f1": 0.999504329824766,
+        "so_doan_dung": 17140,
+        "so_doan_du_doan": 17151,
+        "so_doan_tham_chieu": 17146
+      },
+      "10": {
+        "so_cau": 4007,
+        "exact_match": 0.99900174694285,
+        "precision": 0.9994169436184479,
+        "recall": 0.9997083867957541,
+        "f1": 0.9995626439630289,
+        "so_doan_dung": 17141,
+        "so_doan_du_doan": 17151,
+        "so_doan_tham_chieu": 17146
+      },
+      "11": {
+        "so_cau": 4007,
+        "exact_match": 0.99900174694285,
+        "precision": 0.9994169436184479,
+        "recall": 0.9997083867957541,
+        "f1": 0.9995626439630289,
+        "so_doan_dung": 17141,
+        "so_doan_du_doan": 17151,
+        "so_doan_tham_chieu": 17146
+      },
+      "12": {
+        "so_cau": 4007,
+        "exact_match": 0.99900174694285,
+        "precision": 0.9994169436184479,
+        "recall": 0.9997083867957541,
+        "f1": 0.9995626439630289,
+        "so_doan_dung": 17141,
+        "so_doan_du_doan": 17151,
+        "so_doan_tham_chieu": 17146
+      },
+      "13": {
+        "so_cau": 4007,
+        "exact_match": 0.9985026204142751,
+        "precision": 0.9993003323421374,
+        "recall": 0.9995917415140557,
+        "f1": 0.9994460156865032,
+        "so_doan_dung": 17139,
+        "so_doan_du_doan": 17151,
+        "so_doan_tham_chieu": 17146
+      },
+      "14": {
+        "so_cau": 4007,
+        "exact_match": 0.9977539306214125,
+        "precision": 0.9991254154276719,
+        "recall": 0.9994167735915083,
+        "f1": 0.9992710732717147,
+        "so_doan_dung": 17136,
+        "so_doan_du_doan": 17151,
+        "so_doan_tham_chieu": 17146
+      },
+      "15": {
+        "so_cau": 4007,
+        "exact_match": 0.9473421512353382,
+        "precision": 0.9872901119402985,
+        "recall": 0.9876356001399743,
+        "f1": 0.9874628258207475,
+        "so_doan_dung": 16934,
+        "so_doan_du_doan": 17152,
+        "so_doan_tham_chieu": 17146
+      },
+      "16": {
+        "so_cau": 4007,
+        "exact_match": 0.9947591714499626,
+        "precision": 0.9978431944039639,
+        "recall": 0.998366966056223,
+        "f1": 0.9981050115156993,
+        "so_doan_dung": 17118,
+        "so_doan_du_doan": 17155,
+        "so_doan_tham_chieu": 17146
+      },
+      "17": {
+        "so_cau": 4007,
+        "exact_match": 0.9683054654354879,
+        "precision": 0.9920718199836773,
+        "recall": 0.9925347019713052,
+        "f1": 0.9923032069970845,
+        "so_doan_dung": 17018,
+        "so_doan_du_doan": 17154,
+        "so_doan_tham_chieu": 17146
+      },
+      "18": {
+        "so_cau": 4007,
+        "exact_match": 0.9985026204142751,
+        "precision": 0.9992420708955224,
+        "recall": 0.9995917415140557,
+        "f1": 0.9994168756195696,
+        "so_doan_dung": 17139,
+        "so_doan_du_doan": 17152,
+        "so_doan_tham_chieu": 17146
+      },
+      "19": {
+        "so_cau": 4007,
+        "exact_match": 0.9985026204142751,
+        "precision": 0.9993383742911153,
+        "recall": 0.9996690776721978,
+        "f1": 0.9995036986268996,
+        "so_doan_dung": 21146,
+        "so_doan_du_doan": 21160,
+        "so_doan_tham_chieu": 21153
+      },
+      "20": {
+        "so_cau": 4007,
+        "exact_match": 0.9967556775642625,
+        "precision": 0.9987775061124694,
+        "recall": 0.999388379204893,
+        "f1": 0.9990828492815653,
+        "so_doan_dung": 26144,
+        "so_doan_du_doan": 26176,
+        "so_doan_tham_chieu": 26160
+      }
+    },
+    "theo_nhan": {
+      "ap": {
+        "precision": 0.9996598928662529,
+        "recall": 0.9997448979591836,
+        "f1": 0.999702393605714,
+        "so_doan_dung": 11757,
+        "so_doan_du_doan": 11761,
+        "so_doan_tham_chieu": 11760
+      },
+      "ban": {
+        "precision": 0.9986648865153538,
+        "recall": 0.9986648865153538,
+        "f1": 0.9986648865153538,
+        "so_doan_dung": 2244,
+        "so_doan_du_doan": 2247,
+        "so_doan_tham_chieu": 2247
+      },
+      "buon": {
+        "precision": 0.9991645781119465,
+        "recall": 0.9991645781119465,
+        "f1": 0.9991645781119465,
+        "so_doan_dung": 1196,
+        "so_doan_du_doan": 1197,
+        "so_doan_tham_chieu": 1197
+      },
+      "can_ho": {
+        "precision": 1.0,
+        "recall": 1.0,
+        "f1": 1.0,
+        "so_doan_dung": 2478,
+        "so_doan_du_doan": 2478,
+        "so_doan_tham_chieu": 2478
+      },
+      "dac_khu": {
+        "precision": 0.9852941176470589,
+        "recall": 0.6979166666666666,
+        "f1": 0.8170731707317073,
+        "so_doan_dung": 67,
+        "so_doan_du_doan": 68,
+        "so_doan_tham_chieu": 96
+      },
+      "day_nha": {
+        "precision": 1.0,
+        "recall": 1.0,
+        "f1": 1.0,
+        "so_doan_dung": 2541,
+        "so_doan_du_doan": 2541,
+        "so_doan_tham_chieu": 2541
+      },
+      "duong_pho": {
+        "precision": 0.9985569985569985,
+        "recall": 0.9985569985569985,
+        "f1": 0.9985569985569985,
+        "so_doan_dung": 11072,
+        "so_doan_du_doan": 11088,
+        "so_doan_tham_chieu": 11088
+      },
+      "hem": {
+        "precision": 1.0,
+        "recall": 1.0,
+        "f1": 1.0,
+        "so_doan_dung": 1722,
+        "so_doan_du_doan": 1722,
+        "so_doan_tham_chieu": 1722
+      },
+      "huyen": {
+        "precision": 1.0,
+        "recall": 1.0,
+        "f1": 1.0,
+        "so_doan_dung": 49029,
+        "so_doan_du_doan": 49029,
+        "so_doan_tham_chieu": 49029
+      },
+      "khom": {
+        "precision": 1.0,
+        "recall": 1.0,
+        "f1": 1.0,
+        "so_doan_dung": 84,
+        "so_doan_du_doan": 84,
+        "so_doan_tham_chieu": 84
+      },
+      "khu_pho": {
+        "precision": 1.0,
+        "recall": 1.0,
+        "f1": 1.0,
+        "so_doan_dung": 924,
+        "so_doan_du_doan": 924,
+        "so_doan_tham_chieu": 924
+      },
+      "kiet": {
+        "precision": 1.0,
+        "recall": 1.0,
+        "f1": 1.0,
+        "so_doan_dung": 1596,
+        "so_doan_du_doan": 1596,
+        "so_doan_tham_chieu": 1596
+      },
+      "lang": {
+        "precision": 0.9995566982888554,
+        "recall": 0.9997339718010109,
+        "f1": 0.9996453271856712,
+        "so_doan_dung": 11274,
+        "so_doan_du_doan": 11279,
+        "so_doan_tham_chieu": 11277
+      },
+      "lo": {
+        "precision": 1.0,
+        "recall": 1.0,
+        "f1": 1.0,
+        "so_doan_dung": 2541,
+        "so_doan_du_doan": 2541,
+        "so_doan_tham_chieu": 2541
+      },
+      "ngach": {
+        "precision": 1.0,
+        "recall": 1.0,
+        "f1": 1.0,
+        "so_doan_dung": 2268,
+        "so_doan_du_doan": 2268,
+        "so_doan_tham_chieu": 2268
+      },
+      "ngo": {
+        "precision": 1.0,
+        "recall": 1.0,
+        "f1": 1.0,
+        "so_doan_dung": 2268,
+        "so_doan_du_doan": 2268,
+        "so_doan_tham_chieu": 2268
+      },
+      "phong": {
+        "precision": 1.0,
+        "recall": 1.0,
+        "f1": 1.0,
+        "so_doan_dung": 2541,
+        "so_doan_du_doan": 2541,
+        "so_doan_tham_chieu": 2541
+      },
+      "phum": {
+        "precision": 1.0,
+        "recall": 1.0,
+        "f1": 1.0,
+        "so_doan_dung": 1197,
+        "so_doan_du_doan": 1197,
+        "so_doan_tham_chieu": 1197
+      },
+      "phuong": {
+        "precision": 0.9814201183431953,
+        "recall": 0.9896771883763947,
+        "f1": 0.9855313586262218,
+        "so_doan_dung": 16586,
+        "so_doan_du_doan": 16900,
+        "so_doan_tham_chieu": 16759
+      },
+      "quan": {
+        "precision": 0.992234517569404,
+        "recall": 0.9986322782336851,
+        "f1": 0.9954231181225046,
+        "so_doan_dung": 5111,
+        "so_doan_du_doan": 5151,
+        "so_doan_tham_chieu": 5118
+      },
+      "so_nha": {
+        "precision": 1.0,
+        "recall": 1.0,
+        "f1": 1.0,
+        "so_doan_dung": 15204,
+        "so_doan_du_doan": 15204,
+        "so_doan_tham_chieu": 15204
+      },
+      "soc": {
+        "precision": 0.9991789819376026,
+        "recall": 0.9991789819376026,
+        "f1": 0.9991789819376026,
+        "so_doan_dung": 1217,
+        "so_doan_du_doan": 1218,
+        "so_doan_tham_chieu": 1218
+      },
+      "tang": {
+        "precision": 1.0,
+        "recall": 1.0,
+        "f1": 1.0,
+        "so_doan_dung": 2478,
+        "so_doan_du_doan": 2478,
+        "so_doan_tham_chieu": 2478
+      },
+      "thanh_pho": {
+        "precision": 0.9998225849374612,
+        "recall": 0.9999556403318103,
+        "f1": 0.9998891082082104,
+        "so_doan_dung": 22542,
+        "so_doan_du_doan": 22546,
+        "so_doan_tham_chieu": 22543
+      },
+      "thi_tran": {
+        "precision": 0.9741935483870968,
+        "recall": 0.9458782260085191,
+        "f1": 0.9598271039918638,
+        "so_doan_dung": 3775,
+        "so_doan_du_doan": 3875,
+        "so_doan_tham_chieu": 3991
+      },
+      "thi_xa": {
+        "precision": 1.0,
+        "recall": 1.0,
+        "f1": 1.0,
+        "so_doan_dung": 3243,
+        "so_doan_du_doan": 3243,
+        "so_doan_tham_chieu": 3243
+      },
+      "thon": {
+        "precision": 0.9991145218417946,
+        "recall": 0.9991145218417946,
+        "f1": 0.9991145218417946,
+        "so_doan_dung": 30465,
+        "so_doan_du_doan": 30492,
+        "so_doan_tham_chieu": 30492
+      },
+      "tinh": {
+        "precision": 0.9998480222163887,
+        "recall": 1.0,
+        "f1": 0.9999240053334438,
+        "so_doan_dung": 72368,
+        "so_doan_du_doan": 72379,
+        "so_doan_tham_chieu": 72368
+      },
+      "to_dan_pho": {
+        "precision": 1.0,
+        "recall": 1.0,
+        "f1": 1.0,
+        "so_doan_dung": 1974,
+        "so_doan_du_doan": 1974,
+        "so_doan_tham_chieu": 1974
+      },
+      "toa_nha": {
+        "precision": 1.0,
+        "recall": 1.0,
+        "f1": 1.0,
+        "so_doan_dung": 2478,
+        "so_doan_du_doan": 2478,
+        "so_doan_tham_chieu": 2478
+      },
+      "xa": {
+        "precision": 0.9981514935092215,
+        "recall": 0.9994671527729089,
+        "f1": 0.9988088898853732,
+        "so_doan_dung": 71277,
+        "so_doan_du_doan": 71409,
+        "so_doan_tham_chieu": 71315
+      },
+      "xom": {
+        "precision": 1.0,
+        "recall": 1.0,
+        "f1": 1.0,
+        "so_doan_dung": 17052,
+        "so_doan_du_doan": 17052,
+        "so_doan_tham_chieu": 17052
+      }
+    },
+    "vi_du": [
+      {
+        "id": "A-cu-00001-00",
+        "cau_dau_vao": "251, đường Phúc Xá, phường Phúc Xá, quận Ba Đình, thành phố Hà Nội",
+        "tham_chieu": [
+          [
+            0,
+            3,
+            "so_nha"
+          ],
+          [
+            5,
+            18,
+            "duong_pho"
+          ],
+          [
+            20,
+            34,
+            "phuong"
+          ],
+          [
+            36,
+            48,
+            "quan"
+          ],
+          [
+            50,
+            66,
+            "thanh_pho"
+          ]
+        ],
+        "du_doan": [
+          [
+            0,
+            3,
+            "so_nha"
+          ],
+          [
+            5,
+            18,
+            "duong_pho"
+          ],
+          [
+            20,
+            34,
+            "phuong"
+          ],
+          [
+            36,
+            48,
+            "quan"
+          ],
+          [
+            50,
+            66,
+            "thanh_pho"
+          ]
+        ]
+      },
+      {
+        "id": "A-cu-00001-01",
+        "cau_dau_vao": "251 đường Phúc Xá phường phúc xá quận ba đình thành phố hà nội",
+        "tham_chieu": [
+          [
+            0,
+            3,
+            "so_nha"
+          ],
+          [
+            4,
+            17,
+            "duong_pho"
+          ],
+          [
+            18,
+            32,
+            "phuong"
+          ],
+          [
+            33,
+            45,
+            "quan"
+          ],
+          [
+            46,
+            62,
+            "thanh_pho"
+          ]
+        ],
+        "du_doan": [
+          [
+            0,
+            3,
+            "so_nha"
+          ],
+          [
+            4,
+            17,
+            "duong_pho"
+          ],
+          [
+            18,
+            32,
+            "phuong"
+          ],
+          [
+            33,
+            45,
+            "quan"
+          ],
+          [
+            46,
+            62,
+            "thanh_pho"
+          ]
+        ]
+      },
+      {
+        "id": "A-cu-00001-02",
+        "cau_dau_vao": "251, đường Phúc Xá | PHƯỜNG PHÚC XÁ, QUẬN BA ĐÌNH, THÀNH PHỐ HÀ NỘI",
+        "tham_chieu": [
+          [
+            0,
+            3,
+            "so_nha"
+          ],
+          [
+            5,
+            18,
+            "duong_pho"
+          ],
+          [
+            21,
+            35,
+            "phuong"
+          ],
+          [
+            37,
+            49,
+            "quan"
+          ],
+          [
+            51,
+            67,
+            "thanh_pho"
+          ]
+        ],
+        "du_doan": [
+          [
+            0,
+            3,
+            "so_nha"
+          ],
+          [
+            5,
+            18,
+            "duong_pho"
+          ],
+          [
+            21,
+            35,
+            "phuong"
+          ],
+          [
+            37,
+            49,
+            "quan"
+          ],
+          [
+            51,
+            67,
+            "thanh_pho"
+          ]
+        ]
+      },
+      {
+        "id": "A-cu-00001-03",
+        "cau_dau_vao": "251 đường Phúc Xá/p. Phúc Xá/q. Ba Đình/TP. Hà Nội",
+        "tham_chieu": [
+          [
+            0,
+            3,
+            "so_nha"
+          ],
+          [
+            4,
+            17,
+            "duong_pho"
+          ],
+          [
+            18,
+            28,
+            "phuong"
+          ],
+          [
+            29,
+            39,
+            "quan"
+          ],
+          [
+            40,
+            50,
+            "thanh_pho"
+          ]
+        ],
+        "du_doan": [
+          [
+            0,
+            3,
+            "so_nha"
+          ],
+          [
+            4,
+            17,
+            "duong_pho"
+          ],
+          [
+            18,
+            28,
+            "phuong"
+          ],
+          [
+            29,
+            39,
+            "quan"
+          ],
+          [
+            40,
+            50,
+            "thanh_pho"
+          ]
+        ]
+      }
+    ]
+  }
+}

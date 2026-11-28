@@ -1,0 +1,1232 @@
+{
+  "bo": {
+    "A": {
+      "00": {
+        "cu": [
+          {
+            "khuon": "{{D}}, {{W}}, {{Q}}, {{P}}",
+            "nguon": "cuc_bo"
+          }
+        ],
+        "moi": [
+          {
+            "khuon": "{{D}}, {{W}}, {{P}}",
+            "nguon": "cuc_bo"
+          }
+        ]
+      },
+      "01": {
+        "cu": [
+          {
+            "khuon": "{{D}} {{W}} {{Q}} {{P}}",
+            "nguon": "agy"
+          },
+          {
+            "khuon": "{{D}}, {{W}} {{Q}} {{P}}",
+            "nguon": "agy"
+          },
+          {
+            "khuon": "{{D}} {{W}}, {{Q}} {{P}}",
+            "nguon": "agy"
+          }
+        ],
+        "moi": [
+          {
+            "khuon": "{{D}} {{W}} {{P}}",
+            "nguon": "agy"
+          },
+          {
+            "khuon": "{{D}}, {{W}} {{P}}",
+            "nguon": "agy"
+          },
+          {
+            "khuon": "{{D}} {{W}}, {{P}}",
+            "nguon": "agy"
+          }
+        ]
+      },
+      "02": {
+        "cu": [
+          {
+            "khuon": "{{D}}, {{W}}, {{Q}}, {{P}}",
+            "nguon": "agy"
+          },
+          {
+            "khuon": "{{D}} - {{W}} - {{Q}} - {{P}}",
+            "nguon": "agy"
+          },
+          {
+            "khuon": "{{D}} | {{W}}, {{Q}}, {{P}}",
+            "nguon": "agy"
+          }
+        ],
+        "moi": [
+          {
+            "khuon": "{{D}}, {{W}}, {{P}}",
+            "nguon": "agy"
+          },
+          {
+            "khuon": "{{D}} - {{W}} - {{P}}",
+            "nguon": "agy"
+          },
+          {
+            "khuon": "{{D}} | {{W}}, {{P}}",
+            "nguon": "agy"
+          }
+        ]
+      },
+      "03": {
+        "cu": [
+          {
+            "khuon": "{{D}}, {{W}}, {{Q}}, {{P}}",
+            "nguon": "agy"
+          },
+          {
+            "khuon": "{{D}}/{{W}}/{{Q}}/{{P}}",
+            "nguon": "agy"
+          },
+          {
+            "khuon": "{{D}} - {{W}}, {{Q}} {{P}}",
+            "nguon": "agy"
+          }
+        ],
+        "moi": [
+          {
+            "khuon": "{{D}}, {{W}}, {{P}}",
+            "nguon": "agy"
+          },
+          {
+            "khuon": "{{D}}/{{W}}/{{P}}",
+            "nguon": "agy"
+          },
+          {
+            "khuon": "{{D}} - {{W}}, {{P}}",
+            "nguon": "agy"
+          }
+        ]
+      },
+      "04": {
+        "cu": [
+          {
+            "khuon": "{{D}}, {{W}}, {{Q}}, {{P}}",
+            "nguon": "agy"
+          },
+          {
+            "khuon": "{{D}} ({{W}} - {{Q}} - {{P}})",
+            "nguon": "agy"
+          },
+          {
+            "khuon": "{{D}} - {{W}} - {{Q}} - {{P}}",
+            "nguon": "agy"
+          }
+        ],
+        "moi": [
+          {
+            "khuon": "{{D}}, {{W}}, {{P}}",
+            "nguon": "agy"
+          },
+          {
+            "khuon": "{{D}} ({{W}} - {{P}})",
+            "nguon": "agy"
+          },
+          {
+            "khuon": "{{D}} - {{W}} - {{P}}",
+            "nguon": "agy"
+          }
+        ]
+      },
+      "05": {
+        "cu": [
+          {
+            "khuon": "{{D}} / {{W}} / {{Q}} / {{P}}",
+            "nguon": "agy"
+          },
+          {
+            "khuon": "{{D}} - {{W}}, {{Q}} - {{P}}",
+            "nguon": "agy"
+          },
+          {
+            "khuon": "{{D}}, {{W}} / {{Q}} - {{P}}",
+            "nguon": "agy"
+          }
+        ],
+        "moi": [
+          {
+            "khuon": "{{D}} / {{W}} / {{P}}",
+            "nguon": "agy"
+          },
+          {
+            "khuon": "{{D}} - {{W}} / {{P}}",
+            "nguon": "agy"
+          },
+          {
+            "khuon": "{{D}}, {{W}} - {{P}}",
+            "nguon": "agy"
+          }
+        ]
+      },
+      "06": {
+        "cu": [
+          {
+            "khuon": "{{P}}, {{Q}}, {{W}}, {{D}}",
+            "nguon": "agy"
+          },
+          {
+            "khuon": "{{P}} - {{Q}} - {{W}} - {{D}}",
+            "nguon": "agy"
+          },
+          {
+            "khuon": "{{P}} / {{Q}} / {{W}}: {{D}}",
+            "nguon": "agy"
+          }
+        ],
+        "moi": [
+          {
+            "khuon": "{{P}}, {{W}}, {{D}}",
+            "nguon": "agy"
+          },
+          {
+            "khuon": "{{P}} - {{W}} - {{D}}",
+            "nguon": "agy"
+          },
+          {
+            "khuon": "{{P}} / {{W}}: {{D}}",
+            "nguon": "agy"
+          }
+        ]
+      },
+      "07": {
+        "cu": [
+          {
+            "khuon": "{{W}}, {{D}}, {{Q}}, {{P}}",
+            "nguon": "agy"
+          },
+          {
+            "khuon": "{{W}} ({{D}}) - {{Q}}, {{P}}",
+            "nguon": "agy"
+          },
+          {
+            "khuon": "{{W}} - {{D}} / {{Q}} - {{P}}",
+            "nguon": "agy"
+          }
+        ],
+        "moi": [
+          {
+            "khuon": "{{W}}, {{D}}, {{P}}",
+            "nguon": "agy"
+          },
+          {
+            "khuon": "{{W}} ({{D}}) - {{P}}",
+            "nguon": "agy"
+          },
+          {
+            "khuon": "{{W}} - {{D}} / {{P}}",
+            "nguon": "agy"
+          }
+        ]
+      },
+      "08": {
+        "cu": [
+          {
+            "khuon": "{{D}}, {{W}} - {{Q}} - {{P}}",
+            "nguon": "agy"
+          },
+          {
+            "khuon": "{{D}} {{W}}, {{Q}}, {{P}}",
+            "nguon": "agy"
+          },
+          {
+            "khuon": "{{D}}, {{W}}, {{Q}} {{P}}",
+            "nguon": "agy"
+          }
+        ],
+        "moi": [
+          {
+            "khuon": "{{D}}, {{W}} - {{P}}",
+            "nguon": "agy"
+          },
+          {
+            "khuon": "{{D}} {{W}}, {{P}}",
+            "nguon": "agy"
+          },
+          {
+            "khuon": "{{D}}, {{W}} {{P}}",
+            "nguon": "agy"
+          }
+        ]
+      },
+      "09": {
+        "cu": [
+          {
+            "khuon": "[{{D}}] [{{W}}] [{{Q}}] [{{P}}]",
+            "nguon": "agy"
+          },
+          {
+            "khuon": "{{D}} | {{W}} | {{Q}} | {{P}}",
+            "nguon": "agy"
+          },
+          {
+            "khuon": "[{{D}}] - {{W}} / {{Q}} / {{P}}",
+            "nguon": "agy"
+          }
+        ],
+        "moi": [
+          {
+            "khuon": "[{{D}}] [{{W}}] [{{P}}]",
+            "nguon": "agy"
+          },
+          {
+            "khuon": "{{D}} | {{W}} | {{P}}",
+            "nguon": "agy"
+          },
+          {
+            "khuon": "[{{D}}] - {{W}} / {{P}}",
+            "nguon": "agy"
+          }
+        ]
+      },
+      "10": {
+        "cu": [
+          {
+            "khuon": "{{D}}, {{W}}, {{Q}}, {{P}}. Tới nơi gọi em ra lấy nha.",
+            "nguon": "cuc_bo"
+          },
+          {
+            "khuon": "Gửi tới {{D}}, {{W}}, {{Q}}, {{P}}, đến nơi nhắn em với.",
+            "nguon": "cuc_bo"
+          },
+          {
+            "khuon": "Để giúp em ở cổng chỗ {{D}}, {{W}}, {{Q}}, {{P}} nha.",
+            "nguon": "cuc_bo"
+          }
+        ],
+        "moi": [
+          {
+            "khuon": "{{D}}, {{W}}, {{P}}. Tới nơi gọi em ra lấy nha.",
+            "nguon": "cuc_bo"
+          },
+          {
+            "khuon": "Gửi tới {{D}}, {{W}}, {{P}}, đến nơi nhắn em với.",
+            "nguon": "cuc_bo"
+          },
+          {
+            "khuon": "Để giúp em ở cổng chỗ {{D}}, {{W}}, {{P}} nha.",
+            "nguon": "cuc_bo"
+          }
+        ]
+      },
+      "11": {
+        "cu": [
+          {
+            "khuon": "{{D}}, {{W}}, {{Q}}, {{P}}",
+            "nguon": "cuc_bo"
+          },
+          {
+            "khuon": "Giao về {{D}}, {{W}}, {{Q}}, {{P}} nha.",
+            "nguon": "cuc_bo"
+          }
+        ],
+        "moi": [
+          {
+            "khuon": "{{D}}, {{W}}, {{P}}",
+            "nguon": "cuc_bo"
+          },
+          {
+            "khuon": "Giao về {{D}}, {{W}}, {{P}} nha.",
+            "nguon": "cuc_bo"
+          }
+        ]
+      },
+      "12": {
+        "cu": [
+          {
+            "khuon": "Chỗ nhận: {{D}} / {{W}} / {{Q}} / {{P}}",
+            "nguon": "cuc_bo"
+          },
+          {
+            "khuon": "Đ/c {{D}}, {{W}}, {{Q}}, {{P}}",
+            "nguon": "cuc_bo"
+          }
+        ],
+        "moi": [
+          {
+            "khuon": "Chỗ nhận: {{D}} / {{W}} / {{P}}",
+            "nguon": "cuc_bo"
+          },
+          {
+            "khuon": "Đ/c {{D}}, {{W}}, {{P}}",
+            "nguon": "cuc_bo"
+          }
+        ]
+      },
+      "13": {
+        "cu": [
+          {
+            "khuon": "{{D}}, {{W}}, {{Q}}{{P}}",
+            "nguon": "cuc_bo"
+          },
+          {
+            "khuon": "Đ/c {{D}}, {{W}}, {{Q}}{{P}}",
+            "nguon": "cuc_bo"
+          }
+        ],
+        "moi": [
+          {
+            "khuon": "{{D}}, {{W}}{{P}}",
+            "nguon": "cuc_bo"
+          },
+          {
+            "khuon": "Đ/c {{D}}, {{W}}{{P}}",
+            "nguon": "cuc_bo"
+          }
+        ]
+      },
+      "14": {
+        "cu": [
+          {
+            "khuon": "{{D}}, {{W}}, {{Q}}, {{P}}",
+            "nguon": "agy"
+          },
+          {
+            "khuon": "{{D}} - {{W}} - {{Q}} - {{P}}",
+            "nguon": "agy"
+          },
+          {
+            "khuon": "{{D}} / {{W}} / {{Q}} / {{P}}",
+            "nguon": "agy"
+          }
+        ],
+        "moi": [
+          {
+            "khuon": "{{D}}, {{W}}, {{P}}",
+            "nguon": "agy"
+          },
+          {
+            "khuon": "{{D}} - {{W}} - {{P}}",
+            "nguon": "agy"
+          },
+          {
+            "khuon": "{{D}} / {{W}} / {{P}}",
+            "nguon": "agy"
+          }
+        ]
+      },
+      "15": {
+        "cu": [
+          {
+            "khuon": "{{W}}, {{D}}, {{P}}, {{Q}}",
+            "nguon": "agy"
+          },
+          {
+            "khuon": "{{W}} - {{D}} - {{P}} - {{Q}}",
+            "nguon": "agy"
+          },
+          {
+            "khuon": "{{W}} / {{D}} / {{P}} / {{Q}}",
+            "nguon": "agy"
+          }
+        ],
+        "moi": [
+          {
+            "khuon": "{{W}}, {{D}}, {{P}}",
+            "nguon": "agy"
+          },
+          {
+            "khuon": "{{W}} - {{D}} - {{P}}",
+            "nguon": "agy"
+          },
+          {
+            "khuon": "{{W}} / {{D}} / {{P}}",
+            "nguon": "agy"
+          }
+        ]
+      },
+      "16": {
+        "cu": [
+          {
+            "khuon": "{{D}},{{W}},{{Q}},{{P}}",
+            "nguon": "agy"
+          },
+          {
+            "khuon": "{{D}} {{W}} {{Q}} {{P}}",
+            "nguon": "agy"
+          },
+          {
+            "khuon": "{{D}}. {{W}}. {{Q}}. {{P}}",
+            "nguon": "agy"
+          }
+        ],
+        "moi": [
+          {
+            "khuon": "{{D}},{{W}},{{P}}",
+            "nguon": "agy"
+          },
+          {
+            "khuon": "{{D}} {{W}} {{P}}",
+            "nguon": "agy"
+          },
+          {
+            "khuon": "{{D}}. {{W}}. {{P}}",
+            "nguon": "agy"
+          }
+        ]
+      },
+      "17": {
+        "cu": [
+          {
+            "khuon": "{{W}}, {{D}}, {{Q}}, {{P}}",
+            "nguon": "agy"
+          },
+          {
+            "khuon": "{{W}} ; {{D}} ; {{Q}} ; {{P}}",
+            "nguon": "agy"
+          },
+          {
+            "khuon": "{{D}} | {{W}} | {{Q}} | {{P}}",
+            "nguon": "agy"
+          }
+        ],
+        "moi": [
+          {
+            "khuon": "{{W}}, {{D}}, {{P}}",
+            "nguon": "agy"
+          },
+          {
+            "khuon": "{{W}} ; {{D}} ; {{P}}",
+            "nguon": "agy"
+          },
+          {
+            "khuon": "{{D}} | {{W}} | {{P}}",
+            "nguon": "agy"
+          }
+        ]
+      },
+      "18": {
+        "cu": [
+          {
+            "khuon": "{{P}}, {{Q}}, {{D}}, {{W}}",
+            "nguon": "agy"
+          },
+          {
+            "khuon": "{{P}} - {{Q}} : {{D}}, {{W}}",
+            "nguon": "agy"
+          },
+          {
+            "khuon": "{{P}} / {{Q}} // {{D}} - {{W}}",
+            "nguon": "agy"
+          }
+        ],
+        "moi": [
+          {
+            "khuon": "{{P}}, {{D}}, {{W}}",
+            "nguon": "agy"
+          },
+          {
+            "khuon": "{{P}} : {{D}}, {{W}}",
+            "nguon": "agy"
+          },
+          {
+            "khuon": "{{P}} // {{D}} - {{W}}",
+            "nguon": "agy"
+          }
+        ]
+      },
+      "19": {
+        "cu": [
+          {
+            "khuon": "giao {{D}}, {{W}}, {{Q}}, {{P}}, đừng gửi qua {{X}}",
+            "nguon": "agy"
+          },
+          {
+            "khuon": "không phải ở {{X}} đâu, ship đến {{D}} - {{W}} - {{Q}} - {{P}} nhé",
+            "nguon": "agy"
+          },
+          {
+            "khuon": "nhận tại {{D}}, {{W}}, {{Q}}, {{P}} (không giao về {{X}})",
+            "nguon": "agy"
+          }
+        ],
+        "moi": [
+          {
+            "khuon": "giao {{D}}, {{W}}, {{P}}, đừng gửi qua {{X}}",
+            "nguon": "agy"
+          },
+          {
+            "khuon": "không phải ở {{X}} đâu, ship đến {{D}} - {{W}} - {{P}} nhé",
+            "nguon": "agy"
+          },
+          {
+            "khuon": "nhận tại {{D}}, {{W}}, {{P}} (không giao về {{X}})",
+            "nguon": "agy"
+          }
+        ]
+      },
+      "20": {
+        "cu": [
+          {
+            "khuon": "{{X}} là dòng địa chỉ mới trên app. Đừng lấy dòng đó. Ghi theo địa chỉ cũ: {{D}}, {{W}}, {{Q}}, {{P}}.",
+            "nguon": "cuc_bo"
+          },
+          {
+            "khuon": "{{X}} là địa chỉ mới. Đừng dùng dòng đó, điền địa chỉ cũ giùm em: {{D}} / {{W}} / {{Q}} / {{P}}.",
+            "nguon": "cuc_bo"
+          }
+        ],
+        "moi": [
+          {
+            "khuon": "{{X}} là dòng địa chỉ cũ trên app. Đừng lấy dòng đó. Ghi theo địa chỉ mới: {{D}}, {{W}}, {{P}}.",
+            "nguon": "cuc_bo"
+          },
+          {
+            "khuon": "{{X}} là địa chỉ cũ. Đừng dùng dòng đó, điền địa chỉ mới giùm em: {{D}} / {{W}} / {{P}}.",
+            "nguon": "cuc_bo"
+          }
+        ]
+      }
+    },
+    "B": {
+      "00": {
+        "cu": [
+          {
+            "khuon": "{{D}}, {{W}}, {{Q}}, {{P}}",
+            "nguon": "cuc_bo"
+          }
+        ],
+        "moi": [
+          {
+            "khuon": "{{D}}, {{W}}, {{P}}",
+            "nguon": "cuc_bo"
+          }
+        ]
+      },
+      "01": {
+        "cu": [
+          {
+            "khuon": "{{D}} - {{W}} {{Q}} {{P}}",
+            "nguon": "agy"
+          },
+          {
+            "khuon": "{{D}} - {{W}} - {{Q}} - {{P}}",
+            "nguon": "cuc_bo"
+          },
+          {
+            "khuon": "{{D}} / {{W}} / {{Q}} / {{P}}",
+            "nguon": "cuc_bo"
+          }
+        ],
+        "moi": [
+          {
+            "khuon": "{{D}} - {{W}} {{P}}",
+            "nguon": "agy"
+          },
+          {
+            "khuon": "{{D}} - {{W}} - {{P}}",
+            "nguon": "cuc_bo"
+          },
+          {
+            "khuon": "{{D}} / {{W}} / {{P}}",
+            "nguon": "cuc_bo"
+          }
+        ]
+      },
+      "02": {
+        "cu": [
+          {
+            "khuon": "{{D}} / {{W}} / {{Q}} / {{P}}",
+            "nguon": "agy"
+          },
+          {
+            "khuon": "{{D}}, {{W}} - {{Q}} - {{P}}",
+            "nguon": "agy"
+          },
+          {
+            "khuon": "{{D}} | {{W}} | {{Q}} | {{P}}",
+            "nguon": "cuc_bo"
+          }
+        ],
+        "moi": [
+          {
+            "khuon": "{{D}} / {{W}} / {{P}}",
+            "nguon": "agy"
+          },
+          {
+            "khuon": "{{D}}, {{W}} - {{P}}",
+            "nguon": "agy"
+          },
+          {
+            "khuon": "{{D}} | {{W}} | {{P}}",
+            "nguon": "cuc_bo"
+          }
+        ]
+      },
+      "03": {
+        "cu": [
+          {
+            "khuon": "{{D}} {{W}}/{{Q}}/{{P}}",
+            "nguon": "agy"
+          },
+          {
+            "khuon": "{{D}} - {{W}} {{Q}} {{P}}",
+            "nguon": "agy"
+          },
+          {
+            "khuon": "{{D}} - {{W}} - {{Q}} - {{P}}",
+            "nguon": "cuc_bo"
+          }
+        ],
+        "moi": [
+          {
+            "khuon": "{{D}} {{W}}/{{P}}",
+            "nguon": "agy"
+          },
+          {
+            "khuon": "{{D}} - {{W}} {{P}}",
+            "nguon": "agy"
+          },
+          {
+            "khuon": "{{D}} - {{W}} - {{P}}",
+            "nguon": "cuc_bo"
+          }
+        ]
+      },
+      "04": {
+        "cu": [
+          {
+            "khuon": "{{D}} / {{W}} / {{Q}} / {{P}}",
+            "nguon": "agy"
+          },
+          {
+            "khuon": "{{D}} | {{W}} | {{Q}} | {{P}}",
+            "nguon": "cuc_bo"
+          },
+          {
+            "khuon": "{{D}} · {{W}} · {{Q}} · {{P}}",
+            "nguon": "cuc_bo"
+          }
+        ],
+        "moi": [
+          {
+            "khuon": "{{D}} / {{W}} / {{P}}",
+            "nguon": "agy"
+          },
+          {
+            "khuon": "{{D}} | {{W}} | {{P}}",
+            "nguon": "cuc_bo"
+          },
+          {
+            "khuon": "{{D}} · {{W}} · {{P}}",
+            "nguon": "cuc_bo"
+          }
+        ]
+      },
+      "05": {
+        "cu": [
+          {
+            "khuon": "{{D}} / {{W}}, {{Q}}, {{P}}",
+            "nguon": "agy"
+          },
+          {
+            "khuon": "{{D}} - {{W}} / {{Q}} - {{P}}",
+            "nguon": "agy"
+          },
+          {
+            "khuon": "{{D}}, {{W}} - {{Q}} / {{P}}",
+            "nguon": "agy"
+          }
+        ],
+        "moi": [
+          {
+            "khuon": "{{D}} / {{W}}, {{P}}",
+            "nguon": "agy"
+          },
+          {
+            "khuon": "{{D}} - {{W}} - {{P}}",
+            "nguon": "cuc_bo"
+          },
+          {
+            "khuon": "{{D}} | {{W}} | {{P}}",
+            "nguon": "cuc_bo"
+          }
+        ]
+      },
+      "06": {
+        "cu": [
+          {
+            "khuon": "{{P}} / {{Q}} / {{W}} / {{D}}",
+            "nguon": "agy"
+          },
+          {
+            "khuon": "{{P}} | {{Q}} | {{W}} | {{D}}",
+            "nguon": "cuc_bo"
+          },
+          {
+            "khuon": "{{P}} · {{Q}} · {{W}} · {{D}}",
+            "nguon": "cuc_bo"
+          }
+        ],
+        "moi": [
+          {
+            "khuon": "{{P}} / {{W}} / {{D}}",
+            "nguon": "agy"
+          },
+          {
+            "khuon": "{{P}} | {{W}} | {{D}}",
+            "nguon": "cuc_bo"
+          },
+          {
+            "khuon": "{{P}} · {{W}} · {{D}}",
+            "nguon": "cuc_bo"
+          }
+        ]
+      },
+      "07": {
+        "cu": [
+          {
+            "khuon": "{{W}} - {{D}}, {{Q}} - {{P}}",
+            "nguon": "agy"
+          },
+          {
+            "khuon": "{{W}} ({{D}}), {{Q}}, {{P}}",
+            "nguon": "agy"
+          },
+          {
+            "khuon": "{{W}} - {{D}} - {{Q}} - {{P}}",
+            "nguon": "cuc_bo"
+          }
+        ],
+        "moi": [
+          {
+            "khuon": "{{W}} - {{D}}, {{P}}",
+            "nguon": "agy"
+          },
+          {
+            "khuon": "{{W}} ({{D}}), {{P}}",
+            "nguon": "agy"
+          },
+          {
+            "khuon": "{{W}} - {{D}} - {{P}}",
+            "nguon": "cuc_bo"
+          }
+        ]
+      },
+      "08": {
+        "cu": [
+          {
+            "khuon": "{{D}} {{W}} {{Q}}, {{P}}",
+            "nguon": "agy"
+          },
+          {
+            "khuon": "{{D}}, {{W}} - {{Q}}, {{P}}",
+            "nguon": "agy"
+          },
+          {
+            "khuon": "{{D}} ({{W}}, {{Q}}, {{P}})",
+            "nguon": "agy"
+          }
+        ],
+        "moi": [
+          {
+            "khuon": "{{D}} ({{W}}, {{P}})",
+            "nguon": "agy"
+          },
+          {
+            "khuon": "{{D}} - {{W}} - {{P}}",
+            "nguon": "cuc_bo"
+          },
+          {
+            "khuon": "{{D}} / {{W}} / {{P}}",
+            "nguon": "cuc_bo"
+          }
+        ]
+      },
+      "09": {
+        "cu": [
+          {
+            "khuon": "{{D}} ; {{W}} ; {{Q}} ; {{P}}",
+            "nguon": "agy"
+          },
+          {
+            "khuon": "{{D}} - {{W}} - {{Q}} - {{P}}",
+            "nguon": "cuc_bo"
+          },
+          {
+            "khuon": "{{D}} / {{W}} / {{Q}} / {{P}}",
+            "nguon": "cuc_bo"
+          }
+        ],
+        "moi": [
+          {
+            "khuon": "{{D}} ; {{W}} ; {{P}}",
+            "nguon": "agy"
+          },
+          {
+            "khuon": "{{D}} - {{W}} - {{P}}",
+            "nguon": "cuc_bo"
+          },
+          {
+            "khuon": "{{D}} / {{W}} / {{P}}",
+            "nguon": "cuc_bo"
+          }
+        ]
+      },
+      "10": {
+        "cu": [
+          {
+            "khuon": "{{D}}, {{W}}, {{Q}}, {{P}} (alo trc khi toi)",
+            "nguon": "agy"
+          },
+          {
+            "khuon": "den noi alo m ra lay {{D}}, {{W}}, {{Q}}, {{P}}",
+            "nguon": "agy"
+          },
+          {
+            "khuon": "{{D}}, {{W}}, {{Q}}, {{P}} gui bao ve toa nha giup m",
+            "nguon": "agy"
+          }
+        ],
+        "moi": [
+          {
+            "khuon": "{{D}}, {{W}}, {{P}} (nho goi truoc nhe)",
+            "nguon": "agy"
+          },
+          {
+            "khuon": "cu de ngoai cong giup e {{D}}, {{W}}, {{P}}",
+            "nguon": "agy"
+          },
+          {
+            "khuon": "{{D}}, {{W}}, {{P}} - toi alo minh xuong",
+            "nguon": "agy"
+          }
+        ]
+      },
+      "11": {
+        "cu": [
+          {
+            "khuon": "{{D}} / {{W}} / {{Q}} / {{P}}",
+            "nguon": "cuc_bo"
+          },
+          {
+            "khuon": "{{D}}, {{W}}, {{Q}}, {{P}}, tới nơi nhắn mình.",
+            "nguon": "cuc_bo"
+          }
+        ],
+        "moi": [
+          {
+            "khuon": "{{D}} / {{W}} / {{P}}",
+            "nguon": "cuc_bo"
+          },
+          {
+            "khuon": "{{D}}, {{W}}, {{P}}, tới nơi nhắn mình.",
+            "nguon": "cuc_bo"
+          }
+        ]
+      },
+      "12": {
+        "cu": [
+          {
+            "khuon": "Gửi tới {{D}} / {{W}} / {{Q}} / {{P}}",
+            "nguon": "cuc_bo"
+          },
+          {
+            "khuon": "{{D}}, {{W}}, {{Q}}, {{P}} nhé",
+            "nguon": "cuc_bo"
+          }
+        ],
+        "moi": [
+          {
+            "khuon": "Gửi tới {{D}} / {{W}} / {{P}}",
+            "nguon": "cuc_bo"
+          },
+          {
+            "khuon": "{{D}}, {{W}}, {{P}} nhé",
+            "nguon": "cuc_bo"
+          }
+        ]
+      },
+      "13": {
+        "cu": [
+          {
+            "khuon": "{{D}} / {{W}}, {{Q}}{{P}}",
+            "nguon": "cuc_bo"
+          },
+          {
+            "khuon": "{{D}}, {{W}}, {{Q}}{{P}} nha",
+            "nguon": "cuc_bo"
+          }
+        ],
+        "moi": [
+          {
+            "khuon": "{{D}} / {{W}}{{P}}",
+            "nguon": "cuc_bo"
+          },
+          {
+            "khuon": "{{D}}, {{W}}{{P}} nha",
+            "nguon": "cuc_bo"
+          }
+        ]
+      },
+      "14": {
+        "cu": [
+          {
+            "khuon": "{{D}} / {{W}} / {{Q}}, {{P}}",
+            "nguon": "agy"
+          },
+          {
+            "khuon": "{{D}} | {{W}} | {{Q}} | {{P}}",
+            "nguon": "cuc_bo"
+          },
+          {
+            "khuon": "{{D}} · {{W}} · {{Q}} · {{P}}",
+            "nguon": "cuc_bo"
+          }
+        ],
+        "moi": [
+          {
+            "khuon": "{{D}} / {{W}}, {{P}}",
+            "nguon": "agy"
+          },
+          {
+            "khuon": "{{D}} | {{W}} | {{P}}",
+            "nguon": "cuc_bo"
+          },
+          {
+            "khuon": "{{D}} · {{W}} · {{P}}",
+            "nguon": "cuc_bo"
+          }
+        ]
+      },
+      "15": {
+        "cu": [
+          {
+            "khuon": "{{W}} {{D}} {{P}} {{Q}}",
+            "nguon": "agy"
+          },
+          {
+            "khuon": "{{W}} | {{D}} | {{P}} | {{Q}}",
+            "nguon": "cuc_bo"
+          },
+          {
+            "khuon": "{{W}} · {{D}} · {{P}} · {{Q}}",
+            "nguon": "cuc_bo"
+          }
+        ],
+        "moi": [
+          {
+            "khuon": "{{W}} {{D}} {{P}}",
+            "nguon": "agy"
+          },
+          {
+            "khuon": "{{W}} | {{D}} | {{P}}",
+            "nguon": "cuc_bo"
+          },
+          {
+            "khuon": "{{W}} · {{D}} · {{P}}",
+            "nguon": "cuc_bo"
+          }
+        ]
+      },
+      "16": {
+        "cu": [
+          {
+            "khuon": "{{D}}, {{W}}, {{Q}}, {{P}}",
+            "nguon": "agy"
+          },
+          {
+            "khuon": "{{D}} - {{W}} / {{Q}} / {{P}}",
+            "nguon": "agy"
+          },
+          {
+            "khuon": "{{D}} - {{W}} - {{Q}} - {{P}}",
+            "nguon": "cuc_bo"
+          }
+        ],
+        "moi": [
+          {
+            "khuon": "{{D}}, {{W}}, {{P}}",
+            "nguon": "agy"
+          },
+          {
+            "khuon": "{{D}} - {{W}} / {{P}}",
+            "nguon": "agy"
+          },
+          {
+            "khuon": "{{D}} - {{W}} - {{P}}",
+            "nguon": "cuc_bo"
+          }
+        ]
+      },
+      "17": {
+        "cu": [
+          {
+            "khuon": "{{W}} | {{D}} | {{Q}}, {{P}}",
+            "nguon": "agy"
+          },
+          {
+            "khuon": "{{D}}, {{W}}; {{Q}}, {{P}}",
+            "nguon": "agy"
+          },
+          {
+            "khuon": "{{W}}: {{D}} - {{Q}} - {{P}}",
+            "nguon": "agy"
+          }
+        ],
+        "moi": [
+          {
+            "khuon": "{{W}} | {{D}} | {{P}}",
+            "nguon": "agy"
+          },
+          {
+            "khuon": "{{D}}, {{W}}; {{P}}",
+            "nguon": "agy"
+          },
+          {
+            "khuon": "{{W}}: {{D}} - {{P}}",
+            "nguon": "agy"
+          }
+        ]
+      },
+      "18": {
+        "cu": [
+          {
+            "khuon": "{{P}}, {{Q}} - {{D}}, {{W}}",
+            "nguon": "agy"
+          },
+          {
+            "khuon": "{{P}} / {{Q}}: {{W}}, {{D}}",
+            "nguon": "agy"
+          },
+          {
+            "khuon": "{{P}} - {{Q}} | {{D}} - {{W}}",
+            "nguon": "agy"
+          }
+        ],
+        "moi": [
+          {
+            "khuon": "{{P}} - {{D}}, {{W}}",
+            "nguon": "agy"
+          },
+          {
+            "khuon": "{{P}}: {{W}}, {{D}}",
+            "nguon": "agy"
+          },
+          {
+            "khuon": "{{P}} | {{D}} - {{W}}",
+            "nguon": "agy"
+          }
+        ]
+      },
+      "19": {
+        "cu": [
+          {
+            "khuon": "Đừng qua {{X}} nhé shipper, giao giúp mình tới {{D}}, {{W}}, {{Q}}, {{P}}",
+            "nguon": "agy"
+          },
+          {
+            "khuon": "Giao về {{D}}, {{W}}, {{Q}}, {{P}}, chỗ này không thuộc bên {{X}} đâu ạ",
+            "nguon": "agy"
+          },
+          {
+            "khuon": "Đơn này gửi {{D}}, {{W}}, {{Q}}, {{P}} nha, đừng nhầm với {{X}}",
+            "nguon": "agy"
+          }
+        ],
+        "moi": [
+          {
+            "khuon": "Đừng qua {{X}} nhé shipper, giao giúp mình tới {{D}}, {{W}}, {{P}}",
+            "nguon": "agy"
+          },
+          {
+            "khuon": "Giao về {{D}}, {{W}}, {{P}}, chỗ này không thuộc bên {{X}} đâu ạ",
+            "nguon": "agy"
+          },
+          {
+            "khuon": "Đơn này gửi {{D}}, {{W}}, {{P}} nha, đừng nhầm với {{X}}",
+            "nguon": "agy"
+          }
+        ]
+      },
+      "20": {
+        "cu": [
+          {
+            "khuon": "{{X}} là cách ghi mới đang hiện. Không dùng địa chỉ đó nha. Gửi theo địa chỉ cũ: {{D}}, {{W}}, {{Q}}, {{P}}.",
+            "nguon": "cuc_bo"
+          },
+          {
+            "khuon": "{{X}} là dòng mới em gửi trước. Đừng chép dòng đó. Chỗ cần lấy là địa chỉ cũ: {{D}} / {{W}} / {{Q}} / {{P}}.",
+            "nguon": "cuc_bo"
+          }
+        ],
+        "moi": [
+          {
+            "khuon": "{{X}} là cách ghi cũ đang hiện. Không dùng địa chỉ đó nha. Gửi theo địa chỉ mới: {{D}}, {{W}}, {{P}}.",
+            "nguon": "cuc_bo"
+          },
+          {
+            "khuon": "{{X}} là dòng cũ em gửi trước. Đừng chép dòng đó. Chỗ cần lấy là địa chỉ mới: {{D}} / {{W}} / {{P}}.",
+            "nguon": "cuc_bo"
+          }
+        ]
+      }
+    }
+  },
+  "luot_agy": [
+    {
+      "bo": "A",
+      "nhom": "co_ban",
+      "model": "gemini-3.8-flash-medium",
+      "giay": 144.48,
+      "usage": {
+        "input_tokens": 12073,
+        "output_tokens": 18902,
+        "thinking_tokens": 17874,
+        "cache_read_tokens": 0,
+        "total_tokens": 30975
+      }
+    },
+    {
+      "bo": "A",
+      "nhom": "kho",
+      "model": "gemini-3.8-flash-medium",
+      "giay": 53.7,
+      "usage": {
+        "input_tokens": 12110,
+        "output_tokens": 7177,
+        "thinking_tokens": 6187,
+        "cache_read_tokens": 0,
+        "total_tokens": 19287
+      }
+    },
+    {
+      "bo": "B",
+      "nhom": "co_ban",
+      "model": "gemini-3.8-flash-medium",
+      "giay": 64.16,
+      "usage": {
+        "input_tokens": 12084,
+        "output_tokens": 8775,
+        "thinking_tokens": 7564,
+        "cache_read_tokens": 0,
+        "total_tokens": 20859
+      }
+    },
+    {
+      "bo": "B",
+      "nhom": "kho",
+      "model": "gemini-3.8-flash-medium",
+      "giay": 57.58,
+      "usage": {
+        "input_tokens": 12117,
+        "output_tokens": 8536,
+        "thinking_tokens": 7531,
+        "cache_read_tokens": 0,
+        "total_tokens": 20653
+      }
+    }
+  ],
+  "thong_ke": {
+    "cuc_bo": 78,
+    "agy": 150,
+    "khuon_khong_hop_le": 18,
+    "khuon_trung": 36
+  }
+}

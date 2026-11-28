@@ -1,0 +1,668 @@
+{
+  "cv": {
+    "dem": {
+      "so_cau": 252420,
+      "xac_dinh": 252240,
+      "nhan_dich_khop": 251138,
+      "tham_chieu_xac_dinh": 252059,
+      "hanh_chinh_top_1": 250978,
+      "hanh_chinh_top_3": 251782,
+      "chi_tiet_duoi_xa_khop": 250235,
+      "dia_chi_sach_khop": 249271,
+      "khong_khop": 180,
+      "tham_chieu_mo_ho": 361,
+      "mo_ho_bao_dung": 0,
+      "mo_ho_co_ung_vien_dung": 361,
+      "mo_ho_du_ung_vien": 359
+    },
+    "ty_le": {
+      "nhan_dich_khop": 0.994921163140797,
+      "hanh_chinh_top_1": 0.9957113215556676,
+      "hanh_chinh_top_3": 0.9989010509444217,
+      "chi_tiet_duoi_xa_khop": 0.9927635989986472,
+      "dia_chi_sach_khop": 0.9889390975922304,
+      "mo_ho_bao_dung": 0.0,
+      "mo_ho_co_ung_vien_dung": 1.0,
+      "mo_ho_du_ung_vien": 0.9944598337950139,
+      "khong_khop": 0.0007130972189208462
+    }
+  },
+  "test": {
+    "dem": {
+      "so_cau": 28056,
+      "xac_dinh": 28037,
+      "nhan_dich_khop": 27923,
+      "tham_chieu_xac_dinh": 28005,
+      "hanh_chinh_top_1": 27880,
+      "hanh_chinh_top_3": 27977,
+      "chi_tiet_duoi_xa_khop": 27803,
+      "dia_chi_sach_khop": 27693,
+      "khong_khop": 19,
+      "tham_chieu_mo_ho": 51,
+      "mo_ho_bao_dung": 0,
+      "mo_ho_co_ung_vien_dung": 51,
+      "mo_ho_du_ung_vien": 51
+    },
+    "ty_le": {
+      "nhan_dich_khop": 0.9952594810379242,
+      "hanh_chinh_top_1": 0.9955365113372612,
+      "hanh_chinh_top_3": 0.9990001785395465,
+      "chi_tiet_duoi_xa_khop": 0.9927870023210141,
+      "dia_chi_sach_khop": 0.988859132297804,
+      "mo_ho_bao_dung": 0.0,
+      "mo_ho_co_ung_vien_dung": 1.0,
+      "mo_ho_du_ung_vien": 1.0,
+      "khong_khop": 0.000677216994582264
+    }
+  },
+  "cv_theo_ca": {
+    "00": {
+      "dem": {
+        "so_cau": 12020,
+        "xac_dinh": 12014,
+        "nhan_dich_khop": 12013,
+        "tham_chieu_xac_dinh": 12020,
+        "hanh_chinh_top_1": 12013,
+        "hanh_chinh_top_3": 12013,
+        "chi_tiet_duoi_xa_khop": 12017,
+        "dia_chi_sach_khop": 12013,
+        "khong_khop": 6
+      },
+      "ty_le": {
+        "nhan_dich_khop": 0.9994176372712147,
+        "hanh_chinh_top_1": 0.9994176372712147,
+        "hanh_chinh_top_3": 0.9994176372712147,
+        "chi_tiet_duoi_xa_khop": 0.9997504159733777,
+        "dia_chi_sach_khop": 0.9994176372712147,
+        "mo_ho_bao_dung": null,
+        "mo_ho_co_ung_vien_dung": null,
+        "mo_ho_du_ung_vien": null,
+        "khong_khop": 0.0004991680532445924
+      }
+    },
+    "01": {
+      "dem": {
+        "so_cau": 12020,
+        "xac_dinh": 12015,
+        "nhan_dich_khop": 12013,
+        "tham_chieu_xac_dinh": 12020,
+        "hanh_chinh_top_1": 12013,
+        "hanh_chinh_top_3": 12013,
+        "chi_tiet_duoi_xa_khop": 12018,
+        "dia_chi_sach_khop": 12013,
+        "khong_khop": 5
+      },
+      "ty_le": {
+        "nhan_dich_khop": 0.9994176372712147,
+        "hanh_chinh_top_1": 0.9994176372712147,
+        "hanh_chinh_top_3": 0.9994176372712147,
+        "chi_tiet_duoi_xa_khop": 0.9998336106489185,
+        "dia_chi_sach_khop": 0.9994176372712147,
+        "mo_ho_bao_dung": null,
+        "mo_ho_co_ung_vien_dung": null,
+        "mo_ho_du_ung_vien": null,
+        "khong_khop": 0.00041597337770382697
+      }
+    },
+    "02": {
+      "dem": {
+        "so_cau": 12020,
+        "xac_dinh": 12014,
+        "nhan_dich_khop": 12013,
+        "tham_chieu_xac_dinh": 12020,
+        "hanh_chinh_top_1": 12013,
+        "hanh_chinh_top_3": 12013,
+        "chi_tiet_duoi_xa_khop": 12017,
+        "dia_chi_sach_khop": 12013,
+        "khong_khop": 6
+      },
+      "ty_le": {
+        "nhan_dich_khop": 0.9994176372712147,
+        "hanh_chinh_top_1": 0.9994176372712147,
+        "hanh_chinh_top_3": 0.9994176372712147,
+        "chi_tiet_duoi_xa_khop": 0.9997504159733777,
+        "dia_chi_sach_khop": 0.9994176372712147,
+        "mo_ho_bao_dung": null,
+        "mo_ho_co_ung_vien_dung": null,
+        "mo_ho_du_ung_vien": null,
+        "khong_khop": 0.0004991680532445924
+      }
+    },
+    "03": {
+      "dem": {
+        "so_cau": 12020,
+        "xac_dinh": 12009,
+        "nhan_dich_khop": 12003,
+        "tham_chieu_xac_dinh": 12020,
+        "hanh_chinh_top_1": 12006,
+        "hanh_chinh_top_3": 12008,
+        "chi_tiet_duoi_xa_khop": 12013,
+        "dia_chi_sach_khop": 12006,
+        "khong_khop": 11
+      },
+      "ty_le": {
+        "nhan_dich_khop": 0.998585690515807,
+        "hanh_chinh_top_1": 0.9988352745424293,
+        "hanh_chinh_top_3": 0.9990016638935109,
+        "chi_tiet_duoi_xa_khop": 0.9994176372712147,
+        "dia_chi_sach_khop": 0.9988352745424293,
+        "mo_ho_bao_dung": null,
+        "mo_ho_co_ung_vien_dung": null,
+        "mo_ho_du_ung_vien": null,
+        "khong_khop": 0.0009151414309484193
+      }
+    },
+    "04": {
+      "dem": {
+        "so_cau": 12020,
+        "xac_dinh": 12012,
+        "nhan_dich_khop": 12010,
+        "tham_chieu_xac_dinh": 11968,
+        "hanh_chinh_top_1": 11932,
+        "hanh_chinh_top_3": 11958,
+        "chi_tiet_duoi_xa_khop": 11963,
+        "dia_chi_sach_khop": 11932,
+        "khong_khop": 8,
+        "tham_chieu_mo_ho": 52,
+        "mo_ho_bao_dung": 0,
+        "mo_ho_co_ung_vien_dung": 52,
+        "mo_ho_du_ung_vien": 52
+      },
+      "ty_le": {
+        "nhan_dich_khop": 0.9991680532445923,
+        "hanh_chinh_top_1": 0.9969919786096256,
+        "hanh_chinh_top_3": 0.9991644385026738,
+        "chi_tiet_duoi_xa_khop": 0.999582219251337,
+        "dia_chi_sach_khop": 0.9969919786096256,
+        "mo_ho_bao_dung": 0.0,
+        "mo_ho_co_ung_vien_dung": 1.0,
+        "mo_ho_du_ung_vien": 1.0,
+        "khong_khop": 0.0006655574043261231
+      }
+    },
+    "05": {
+      "dem": {
+        "so_cau": 12020,
+        "xac_dinh": 12014,
+        "nhan_dich_khop": 12013,
+        "tham_chieu_xac_dinh": 12020,
+        "hanh_chinh_top_1": 12013,
+        "hanh_chinh_top_3": 12013,
+        "chi_tiet_duoi_xa_khop": 12017,
+        "dia_chi_sach_khop": 12013,
+        "khong_khop": 6
+      },
+      "ty_le": {
+        "nhan_dich_khop": 0.9994176372712147,
+        "hanh_chinh_top_1": 0.9994176372712147,
+        "hanh_chinh_top_3": 0.9994176372712147,
+        "chi_tiet_duoi_xa_khop": 0.9997504159733777,
+        "dia_chi_sach_khop": 0.9994176372712147,
+        "mo_ho_bao_dung": null,
+        "mo_ho_co_ung_vien_dung": null,
+        "mo_ho_du_ung_vien": null,
+        "khong_khop": 0.0004991680532445924
+      }
+    },
+    "06": {
+      "dem": {
+        "so_cau": 12020,
+        "xac_dinh": 12004,
+        "nhan_dich_khop": 12000,
+        "tham_chieu_xac_dinh": 12020,
+        "hanh_chinh_top_1": 12000,
+        "hanh_chinh_top_3": 12000,
+        "chi_tiet_duoi_xa_khop": 12005,
+        "dia_chi_sach_khop": 12000,
+        "khong_khop": 16
+      },
+      "ty_le": {
+        "nhan_dich_khop": 0.9983361064891847,
+        "hanh_chinh_top_1": 0.9983361064891847,
+        "hanh_chinh_top_3": 0.9983361064891847,
+        "chi_tiet_duoi_xa_khop": 0.9987520798668885,
+        "dia_chi_sach_khop": 0.9983361064891847,
+        "mo_ho_bao_dung": null,
+        "mo_ho_co_ung_vien_dung": null,
+        "mo_ho_du_ung_vien": null,
+        "khong_khop": 0.0013311148086522463
+      }
+    },
+    "07": {
+      "dem": {
+        "so_cau": 12020,
+        "xac_dinh": 12007,
+        "nhan_dich_khop": 12006,
+        "tham_chieu_xac_dinh": 12020,
+        "hanh_chinh_top_1": 12006,
+        "hanh_chinh_top_3": 12006,
+        "chi_tiet_duoi_xa_khop": 12010,
+        "dia_chi_sach_khop": 12006,
+        "khong_khop": 13
+      },
+      "ty_le": {
+        "nhan_dich_khop": 0.9988352745424293,
+        "hanh_chinh_top_1": 0.9988352745424293,
+        "hanh_chinh_top_3": 0.9988352745424293,
+        "chi_tiet_duoi_xa_khop": 0.9991680532445923,
+        "dia_chi_sach_khop": 0.9988352745424293,
+        "mo_ho_bao_dung": null,
+        "mo_ho_co_ung_vien_dung": null,
+        "mo_ho_du_ung_vien": null,
+        "khong_khop": 0.0010815307820299502
+      }
+    },
+    "08": {
+      "dem": {
+        "so_cau": 12020,
+        "xac_dinh": 12004,
+        "nhan_dich_khop": 11970,
+        "tham_chieu_xac_dinh": 11987,
+        "hanh_chinh_top_1": 11962,
+        "hanh_chinh_top_3": 11969,
+        "chi_tiet_duoi_xa_khop": 11953,
+        "dia_chi_sach_khop": 11942,
+        "khong_khop": 16,
+        "tham_chieu_mo_ho": 33,
+        "mo_ho_bao_dung": 0,
+        "mo_ho_co_ung_vien_dung": 33,
+        "mo_ho_du_ung_vien": 33
+      },
+      "ty_le": {
+        "nhan_dich_khop": 0.9958402662229617,
+        "hanh_chinh_top_1": 0.9979144072745474,
+        "hanh_chinh_top_3": 0.9984983732376741,
+        "chi_tiet_duoi_xa_khop": 0.9971635938933845,
+        "dia_chi_sach_khop": 0.9962459330941854,
+        "mo_ho_bao_dung": 0.0,
+        "mo_ho_co_ung_vien_dung": 1.0,
+        "mo_ho_du_ung_vien": 1.0,
+        "khong_khop": 0.0013311148086522463
+      }
+    },
+    "09": {
+      "dem": {
+        "so_cau": 12020,
+        "xac_dinh": 12015,
+        "nhan_dich_khop": 12013,
+        "tham_chieu_xac_dinh": 12020,
+        "hanh_chinh_top_1": 12014,
+        "hanh_chinh_top_3": 12014,
+        "chi_tiet_duoi_xa_khop": 12018,
+        "dia_chi_sach_khop": 12014,
+        "khong_khop": 5
+      },
+      "ty_le": {
+        "nhan_dich_khop": 0.9994176372712147,
+        "hanh_chinh_top_1": 0.9995008319467554,
+        "hanh_chinh_top_3": 0.9995008319467554,
+        "chi_tiet_duoi_xa_khop": 0.9998336106489185,
+        "dia_chi_sach_khop": 0.9995008319467554,
+        "mo_ho_bao_dung": null,
+        "mo_ho_co_ung_vien_dung": null,
+        "mo_ho_du_ung_vien": null,
+        "khong_khop": 0.00041597337770382697
+      }
+    },
+    "10": {
+      "dem": {
+        "so_cau": 12020,
+        "xac_dinh": 12014,
+        "nhan_dich_khop": 12013,
+        "tham_chieu_xac_dinh": 12020,
+        "hanh_chinh_top_1": 12013,
+        "hanh_chinh_top_3": 12013,
+        "chi_tiet_duoi_xa_khop": 12017,
+        "dia_chi_sach_khop": 12013,
+        "khong_khop": 6
+      },
+      "ty_le": {
+        "nhan_dich_khop": 0.9994176372712147,
+        "hanh_chinh_top_1": 0.9994176372712147,
+        "hanh_chinh_top_3": 0.9994176372712147,
+        "chi_tiet_duoi_xa_khop": 0.9997504159733777,
+        "dia_chi_sach_khop": 0.9994176372712147,
+        "mo_ho_bao_dung": null,
+        "mo_ho_co_ung_vien_dung": null,
+        "mo_ho_du_ung_vien": null,
+        "khong_khop": 0.0004991680532445924
+      }
+    },
+    "11": {
+      "dem": {
+        "so_cau": 12020,
+        "xac_dinh": 12015,
+        "nhan_dich_khop": 12014,
+        "tham_chieu_xac_dinh": 12020,
+        "hanh_chinh_top_1": 11976,
+        "hanh_chinh_top_3": 12014,
+        "chi_tiet_duoi_xa_khop": 12018,
+        "dia_chi_sach_khop": 11976,
+        "khong_khop": 5
+      },
+      "ty_le": {
+        "nhan_dich_khop": 0.9995008319467554,
+        "hanh_chinh_top_1": 0.9963394342762063,
+        "hanh_chinh_top_3": 0.9995008319467554,
+        "chi_tiet_duoi_xa_khop": 0.9998336106489185,
+        "dia_chi_sach_khop": 0.9963394342762063,
+        "mo_ho_bao_dung": null,
+        "mo_ho_co_ung_vien_dung": null,
+        "mo_ho_du_ung_vien": null,
+        "khong_khop": 0.00041597337770382697
+      }
+    },
+    "12": {
+      "dem": {
+        "so_cau": 12020,
+        "xac_dinh": 12015,
+        "nhan_dich_khop": 12014,
+        "tham_chieu_xac_dinh": 12020,
+        "hanh_chinh_top_1": 11982,
+        "hanh_chinh_top_3": 12014,
+        "chi_tiet_duoi_xa_khop": 12018,
+        "dia_chi_sach_khop": 11982,
+        "khong_khop": 5
+      },
+      "ty_le": {
+        "nhan_dich_khop": 0.9995008319467554,
+        "hanh_chinh_top_1": 0.9968386023294509,
+        "hanh_chinh_top_3": 0.9995008319467554,
+        "chi_tiet_duoi_xa_khop": 0.9998336106489185,
+        "dia_chi_sach_khop": 0.9968386023294509,
+        "mo_ho_bao_dung": null,
+        "mo_ho_co_ung_vien_dung": null,
+        "mo_ho_du_ung_vien": null,
+        "khong_khop": 0.00041597337770382697
+      }
+    },
+    "13": {
+      "dem": {
+        "so_cau": 12020,
+        "xac_dinh": 12014,
+        "nhan_dich_khop": 12009,
+        "tham_chieu_xac_dinh": 12020,
+        "hanh_chinh_top_1": 12013,
+        "hanh_chinh_top_3": 12013,
+        "chi_tiet_duoi_xa_khop": 12018,
+        "dia_chi_sach_khop": 12013,
+        "khong_khop": 6
+      },
+      "ty_le": {
+        "nhan_dich_khop": 0.9990848585690516,
+        "hanh_chinh_top_1": 0.9994176372712147,
+        "hanh_chinh_top_3": 0.9994176372712147,
+        "chi_tiet_duoi_xa_khop": 0.9998336106489185,
+        "dia_chi_sach_khop": 0.9994176372712147,
+        "mo_ho_bao_dung": null,
+        "mo_ho_co_ung_vien_dung": null,
+        "mo_ho_du_ung_vien": null,
+        "khong_khop": 0.0004991680532445924
+      }
+    },
+    "14": {
+      "dem": {
+        "so_cau": 12020,
+        "xac_dinh": 12011,
+        "nhan_dich_khop": 11998,
+        "tham_chieu_xac_dinh": 11926,
+        "hanh_chinh_top_1": 11792,
+        "hanh_chinh_top_3": 11911,
+        "chi_tiet_duoi_xa_khop": 11920,
+        "dia_chi_sach_khop": 11792,
+        "khong_khop": 9,
+        "tham_chieu_mo_ho": 94,
+        "mo_ho_bao_dung": 0,
+        "mo_ho_co_ung_vien_dung": 94,
+        "mo_ho_du_ung_vien": 93
+      },
+      "ty_le": {
+        "nhan_dich_khop": 0.9981697171381032,
+        "hanh_chinh_top_1": 0.9887640449438202,
+        "hanh_chinh_top_3": 0.9987422438369948,
+        "chi_tiet_duoi_xa_khop": 0.9994968975347979,
+        "dia_chi_sach_khop": 0.9887640449438202,
+        "mo_ho_bao_dung": 0.0,
+        "mo_ho_co_ung_vien_dung": 1.0,
+        "mo_ho_du_ung_vien": 0.9893617021276596,
+        "khong_khop": 0.0007487520798668885
+      }
+    },
+    "15": {
+      "dem": {
+        "so_cau": 12020,
+        "xac_dinh": 12011,
+        "nhan_dich_khop": 11395,
+        "tham_chieu_xac_dinh": 11987,
+        "hanh_chinh_top_1": 11902,
+        "hanh_chinh_top_3": 11976,
+        "chi_tiet_duoi_xa_khop": 10305,
+        "dia_chi_sach_khop": 10232,
+        "khong_khop": 9,
+        "tham_chieu_mo_ho": 33,
+        "mo_ho_bao_dung": 0,
+        "mo_ho_co_ung_vien_dung": 33,
+        "mo_ho_du_ung_vien": 33
+      },
+      "ty_le": {
+        "nhan_dich_khop": 0.9480033277870217,
+        "hanh_chinh_top_1": 0.9929089847334612,
+        "hanh_chinh_top_3": 0.9990823392008009,
+        "chi_tiet_duoi_xa_khop": 0.8596813214315508,
+        "dia_chi_sach_khop": 0.8535913906732293,
+        "mo_ho_bao_dung": 0.0,
+        "mo_ho_co_ung_vien_dung": 1.0,
+        "mo_ho_du_ung_vien": 1.0,
+        "khong_khop": 0.0007487520798668885
+      }
+    },
+    "16": {
+      "dem": {
+        "so_cau": 12020,
+        "xac_dinh": 12004,
+        "nhan_dich_khop": 11966,
+        "tham_chieu_xac_dinh": 11968,
+        "hanh_chinh_top_1": 11493,
+        "hanh_chinh_top_3": 11891,
+        "chi_tiet_duoi_xa_khop": 11940,
+        "dia_chi_sach_khop": 11476,
+        "khong_khop": 16,
+        "tham_chieu_mo_ho": 52,
+        "mo_ho_bao_dung": 0,
+        "mo_ho_co_ung_vien_dung": 52,
+        "mo_ho_du_ung_vien": 52
+      },
+      "ty_le": {
+        "nhan_dich_khop": 0.9955074875207987,
+        "hanh_chinh_top_1": 0.9603108288770054,
+        "hanh_chinh_top_3": 0.9935661764705882,
+        "chi_tiet_duoi_xa_khop": 0.9976604278074866,
+        "dia_chi_sach_khop": 0.9588903743315508,
+        "mo_ho_bao_dung": 0.0,
+        "mo_ho_co_ung_vien_dung": 1.0,
+        "mo_ho_du_ung_vien": 1.0,
+        "khong_khop": 0.0013311148086522463
+      }
+    },
+    "17": {
+      "dem": {
+        "so_cau": 12020,
+        "xac_dinh": 12007,
+        "nhan_dich_khop": 11640,
+        "tham_chieu_xac_dinh": 11975,
+        "hanh_chinh_top_1": 11930,
+        "hanh_chinh_top_3": 11959,
+        "chi_tiet_duoi_xa_khop": 11965,
+        "dia_chi_sach_khop": 11930,
+        "khong_khop": 13,
+        "tham_chieu_mo_ho": 45,
+        "mo_ho_bao_dung": 0,
+        "mo_ho_co_ung_vien_dung": 45,
+        "mo_ho_du_ung_vien": 45
+      },
+      "ty_le": {
+        "nhan_dich_khop": 0.9683860232945092,
+        "hanh_chinh_top_1": 0.9962421711899792,
+        "hanh_chinh_top_3": 0.9986638830897704,
+        "chi_tiet_duoi_xa_khop": 0.9991649269311065,
+        "dia_chi_sach_khop": 0.9962421711899792,
+        "mo_ho_bao_dung": 0.0,
+        "mo_ho_co_ung_vien_dung": 1.0,
+        "mo_ho_du_ung_vien": 1.0,
+        "khong_khop": 0.0010815307820299502
+      }
+    },
+    "18": {
+      "dem": {
+        "so_cau": 12020,
+        "xac_dinh": 12010,
+        "nhan_dich_khop": 12006,
+        "tham_chieu_xac_dinh": 11968,
+        "hanh_chinh_top_1": 11876,
+        "hanh_chinh_top_3": 11955,
+        "chi_tiet_duoi_xa_khop": 11966,
+        "dia_chi_sach_khop": 11876,
+        "khong_khop": 10,
+        "tham_chieu_mo_ho": 52,
+        "mo_ho_bao_dung": 0,
+        "mo_ho_co_ung_vien_dung": 52,
+        "mo_ho_du_ung_vien": 51
+      },
+      "ty_le": {
+        "nhan_dich_khop": 0.9988352745424293,
+        "hanh_chinh_top_1": 0.9923128342245989,
+        "hanh_chinh_top_3": 0.9989137700534759,
+        "chi_tiet_duoi_xa_khop": 0.9998328877005348,
+        "dia_chi_sach_khop": 0.9923128342245989,
+        "mo_ho_bao_dung": 0.0,
+        "mo_ho_co_ung_vien_dung": 1.0,
+        "mo_ho_du_ung_vien": 0.9807692307692307,
+        "khong_khop": 0.0008319467554076539
+      }
+    },
+    "19": {
+      "dem": {
+        "so_cau": 12020,
+        "xac_dinh": 12015,
+        "nhan_dich_khop": 12014,
+        "tham_chieu_xac_dinh": 12020,
+        "hanh_chinh_top_1": 12014,
+        "hanh_chinh_top_3": 12014,
+        "chi_tiet_duoi_xa_khop": 12018,
+        "dia_chi_sach_khop": 12014,
+        "khong_khop": 5
+      },
+      "ty_le": {
+        "nhan_dich_khop": 0.9995008319467554,
+        "hanh_chinh_top_1": 0.9995008319467554,
+        "hanh_chinh_top_3": 0.9995008319467554,
+        "chi_tiet_duoi_xa_khop": 0.9998336106489185,
+        "dia_chi_sach_khop": 0.9995008319467554,
+        "mo_ho_bao_dung": null,
+        "mo_ho_co_ung_vien_dung": null,
+        "mo_ho_du_ung_vien": null,
+        "khong_khop": 0.00041597337770382697
+      }
+    },
+    "20": {
+      "dem": {
+        "so_cau": 12020,
+        "xac_dinh": 12016,
+        "nhan_dich_khop": 12015,
+        "tham_chieu_xac_dinh": 12020,
+        "hanh_chinh_top_1": 12015,
+        "hanh_chinh_top_3": 12015,
+        "chi_tiet_duoi_xa_khop": 12019,
+        "dia_chi_sach_khop": 12015,
+        "khong_khop": 4
+      },
+      "ty_le": {
+        "nhan_dich_khop": 0.9995840266222962,
+        "hanh_chinh_top_1": 0.9995840266222962,
+        "hanh_chinh_top_3": 0.9995840266222962,
+        "chi_tiet_duoi_xa_khop": 0.9999168053244593,
+        "dia_chi_sach_khop": 0.9995840266222962,
+        "mo_ho_bao_dung": null,
+        "mo_ho_co_ung_vien_dung": null,
+        "mo_ho_du_ung_vien": null,
+        "khong_khop": 0.00033277870216306157
+      }
+    }
+  },
+  "cv_theo_moc": {
+    "cu": {
+      "dem": {
+        "so_cau": 189609,
+        "xac_dinh": 189507,
+        "nhan_dich_khop": 188605,
+        "tham_chieu_xac_dinh": 189314,
+        "hanh_chinh_top_1": 188692,
+        "hanh_chinh_top_3": 189190,
+        "chi_tiet_duoi_xa_khop": 187998,
+        "dia_chi_sach_khop": 187428,
+        "khong_khop": 102,
+        "tham_chieu_mo_ho": 295,
+        "mo_ho_bao_dung": 0,
+        "mo_ho_co_ung_vien_dung": 295,
+        "mo_ho_du_ung_vien": 295
+      },
+      "ty_le": {
+        "nhan_dich_khop": 0.994704892700241,
+        "hanh_chinh_top_1": 0.996714453236422,
+        "hanh_chinh_top_3": 0.9993450035390938,
+        "chi_tiet_duoi_xa_khop": 0.9930485859471566,
+        "dia_chi_sach_khop": 0.9900377151187973,
+        "mo_ho_bao_dung": 0.0,
+        "mo_ho_co_ung_vien_dung": 1.0,
+        "mo_ho_du_ung_vien": 1.0,
+        "khong_khop": 0.0005379491479834818
+      }
+    },
+    "moi": {
+      "dem": {
+        "so_cau": 62811,
+        "xac_dinh": 62733,
+        "nhan_dich_khop": 62533,
+        "tham_chieu_xac_dinh": 62745,
+        "hanh_chinh_top_1": 62286,
+        "hanh_chinh_top_3": 62592,
+        "chi_tiet_duoi_xa_khop": 62237,
+        "dia_chi_sach_khop": 61843,
+        "khong_khop": 78,
+        "tham_chieu_mo_ho": 66,
+        "mo_ho_bao_dung": 0,
+        "mo_ho_co_ung_vien_dung": 66,
+        "mo_ho_du_ung_vien": 64
+      },
+      "ty_le": {
+        "nhan_dich_khop": 0.9955740236582764,
+        "hanh_chinh_top_1": 0.9926846760698064,
+        "hanh_chinh_top_3": 0.9975615586899355,
+        "chi_tiet_duoi_xa_khop": 0.9919037373495896,
+        "dia_chi_sach_khop": 0.9856243525380508,
+        "mo_ho_bao_dung": 0.0,
+        "mo_ho_co_ung_vien_dung": 1.0,
+        "mo_ho_du_ung_vien": 0.9696969696969697,
+        "khong_khop": 0.0012418207001958256
+      }
+    }
+  },
+  "phan_vung": {
+    "fold_1": {
+      "so_cau": 84147,
+      "tep": "fold_1.json"
+    },
+    "fold_2": {
+      "so_cau": 84126,
+      "tep": "fold_2.json"
+    },
+    "fold_3": {
+      "so_cau": 84147,
+      "tep": "fold_3.json"
+    },
+    "test": {
+      "so_cau": 28056,
+      "tep": "test.json"
+    }
+  }
+}

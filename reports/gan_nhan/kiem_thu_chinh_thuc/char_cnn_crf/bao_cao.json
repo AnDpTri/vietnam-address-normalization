@@ -1,0 +1,4822 @@
+{
+  "mo_hinh": "char_cnn_crf",
+  "thiet_bi": "cpu",
+  "fp16": false,
+  "gioi_han": 0,
+  "sha256_du_lieu": "9db9145ebe187e88e87ba0157a99c00ccc33d205656028f9fe32e51c43508ff4",
+  "sha256_checkpoint": "1b159e5c984be11ca2485f17e9a18696312bef7f137f26ea4215d3a8005938e5",
+  "sha256_du_doan": "5a91488417b20c466eaa5947f0e498a4320e41b37062dac3f350ffa9832138b8",
+  "giay": 123.55,
+  "toan_bo": {
+    "so_cau": 280476,
+    "exact_match": 0.7831828748270797,
+    "precision": 0.9471098712197401,
+    "recall": 0.9717654666225929,
+    "f1": 0.9592792692657327,
+    "so_doan_dung": 1208265,
+    "so_doan_du_doan": 1275739,
+    "so_doan_tham_chieu": 1243371,
+    "so_cau_khop": 219664,
+    "so_doan_thua": 67474,
+    "so_doan_thieu": 35106
+  },
+  "theo_ca": {
+    "00": {
+      "so_cau": 13356,
+      "exact_match": 0.9996256364180892,
+      "precision": 0.9998250126865802,
+      "recall": 0.9999124986874803,
+      "f1": 0.9998687537733291,
+      "so_doan_dung": 57137,
+      "so_doan_du_doan": 57147,
+      "so_doan_tham_chieu": 57142,
+      "so_cau_khop": 13351,
+      "so_doan_thua": 10,
+      "so_doan_thieu": 5
+    },
+    "01": {
+      "so_cau": 13356,
+      "exact_match": 0.9997753818508536,
+      "precision": 0.9998950039373523,
+      "recall": 0.9999474992124882,
+      "f1": 0.9999212508859275,
+      "so_doan_dung": 57139,
+      "so_doan_du_doan": 57145,
+      "so_doan_tham_chieu": 57142,
+      "so_cau_khop": 13353,
+      "so_doan_thua": 6,
+      "so_doan_thieu": 3
+    },
+    "02": {
+      "so_cau": 13356,
+      "exact_match": 0.9995507637017071,
+      "precision": 0.9998075139552383,
+      "recall": 0.9998949984249764,
+      "f1": 0.9998512542764395,
+      "so_doan_dung": 57136,
+      "so_doan_du_doan": 57147,
+      "so_doan_tham_chieu": 57142,
+      "so_cau_khop": 13350,
+      "so_doan_thua": 11,
+      "so_doan_thieu": 6
+    },
+    "03": {
+      "so_cau": 13356,
+      "exact_match": 0.5855046421084157,
+      "precision": 0.8939871045134203,
+      "recall": 0.8346925203878058,
+      "f1": 0.8633228953608341,
+      "so_doan_dung": 47696,
+      "so_doan_du_doan": 53352,
+      "so_doan_tham_chieu": 57142,
+      "so_cau_khop": 7820,
+      "so_doan_thua": 5656,
+      "so_doan_thieu": 9446
+    },
+    "04": {
+      "so_cau": 13356,
+      "exact_match": 0.9414495357891585,
+      "precision": 0.9857950072599408,
+      "recall": 0.9861572923593854,
+      "f1": 0.9859761165303355,
+      "so_doan_dung": 56351,
+      "so_doan_du_doan": 57163,
+      "so_doan_tham_chieu": 57142,
+      "so_cau_khop": 12574,
+      "so_doan_thua": 812,
+      "so_doan_thieu": 791
+    },
+    "05": {
+      "so_cau": 13356,
+      "exact_match": 0.9996256364180892,
+      "precision": 0.9998250126865802,
+      "recall": 0.9999124986874803,
+      "f1": 0.9998687537733291,
+      "so_doan_dung": 57137,
+      "so_doan_du_doan": 57147,
+      "so_doan_tham_chieu": 57142,
+      "so_cau_khop": 13351,
+      "so_doan_thua": 10,
+      "so_doan_thieu": 5
+    },
+    "06": {
+      "so_cau": 13356,
+      "exact_match": 0.9968553459119497,
+      "precision": 0.9991249256186776,
+      "recall": 0.9990549858247874,
+      "f1": 0.9990899544977249,
+      "so_doan_dung": 57088,
+      "so_doan_du_doan": 57138,
+      "so_doan_tham_chieu": 57142,
+      "so_cau_khop": 13314,
+      "so_doan_thua": 50,
+      "so_doan_thieu": 54
+    },
+    "07": {
+      "so_cau": 13356,
+      "exact_match": 0.9985774183887391,
+      "precision": 0.9993352110704852,
+      "recall": 0.9996674950124251,
+      "f1": 0.9995013254245295,
+      "so_doan_dung": 57123,
+      "so_doan_du_doan": 57161,
+      "so_doan_tham_chieu": 57142,
+      "so_cau_khop": 13337,
+      "so_doan_thua": 38,
+      "so_doan_thieu": 19
+    },
+    "08": {
+      "so_cau": 13356,
+      "exact_match": 0.9963312368972747,
+      "precision": 0.9986000034999912,
+      "recall": 0.9986174792621889,
+      "f1": 0.9986087413046332,
+      "so_doan_dung": 57063,
+      "so_doan_du_doan": 57143,
+      "so_doan_tham_chieu": 57142,
+      "so_cau_khop": 13307,
+      "so_doan_thua": 80,
+      "so_doan_thieu": 79
+    },
+    "09": {
+      "so_cau": 13356,
+      "exact_match": 0.9997005091344714,
+      "precision": 0.9998600076995765,
+      "recall": 0.9999299989499842,
+      "f1": 0.999895002099958,
+      "so_doan_dung": 57138,
+      "so_doan_du_doan": 57146,
+      "so_doan_tham_chieu": 57142,
+      "so_cau_khop": 13352,
+      "so_doan_thua": 8,
+      "so_doan_thieu": 4
+    },
+    "10": {
+      "so_cau": 13356,
+      "exact_match": 0.0,
+      "precision": 0.7952046816851794,
+      "recall": 0.9797346960204403,
+      "f1": 0.8778774383742081,
+      "so_doan_dung": 55984,
+      "so_doan_du_doan": 70402,
+      "so_doan_tham_chieu": 57142,
+      "so_cau_khop": 0,
+      "so_doan_thua": 14418,
+      "so_doan_thieu": 1158
+    },
+    "11": {
+      "so_cau": 13356,
+      "exact_match": 0.5047918538484576,
+      "precision": 0.8961558368230368,
+      "recall": 0.9999299989499842,
+      "f1": 0.9452031000570715,
+      "so_doan_dung": 57138,
+      "so_doan_du_doan": 63759,
+      "so_doan_tham_chieu": 57142,
+      "so_cau_khop": 6742,
+      "so_doan_thua": 6621,
+      "so_doan_thieu": 4
+    },
+    "12": {
+      "so_cau": 13356,
+      "exact_match": 0.9997753818508536,
+      "precision": 0.9998950039373523,
+      "recall": 0.9999474992124882,
+      "f1": 0.9999212508859275,
+      "so_doan_dung": 57139,
+      "so_doan_du_doan": 57145,
+      "so_doan_tham_chieu": 57142,
+      "so_cau_khop": 13353,
+      "so_doan_thua": 6,
+      "so_doan_thieu": 3
+    },
+    "13": {
+      "so_cau": 13356,
+      "exact_match": 0.718628331835879,
+      "precision": 0.9191748214758001,
+      "recall": 0.9123061845927689,
+      "f1": 0.9157276232467042,
+      "so_doan_dung": 52131,
+      "so_doan_du_doan": 56715,
+      "so_doan_tham_chieu": 57142,
+      "so_cau_khop": 9598,
+      "so_doan_thua": 4584,
+      "so_doan_thieu": 5011
+    },
+    "14": {
+      "so_cau": 13356,
+      "exact_match": 0.7195268044324649,
+      "precision": 0.9290575266721015,
+      "recall": 0.9174162612439186,
+      "f1": 0.9232001972386588,
+      "so_doan_dung": 52423,
+      "so_doan_du_doan": 56426,
+      "so_doan_tham_chieu": 57142,
+      "so_cau_khop": 9610,
+      "so_doan_thua": 4003,
+      "so_doan_thieu": 4719
+    },
+    "15": {
+      "so_cau": 13356,
+      "exact_match": 0.929769392033543,
+      "precision": 0.9825946873522562,
+      "recall": 0.9820272304084561,
+      "f1": 0.9823108769288671,
+      "so_doan_dung": 56115,
+      "so_doan_du_doan": 57109,
+      "so_doan_tham_chieu": 57142,
+      "so_cau_khop": 12418,
+      "so_doan_thua": 994,
+      "so_doan_thieu": 1027
+    },
+    "16": {
+      "so_cau": 13356,
+      "exact_match": 0.7581611260856543,
+      "precision": 0.9382014565668648,
+      "recall": 0.9333415001225018,
+      "f1": 0.935765168263326,
+      "so_doan_dung": 53333,
+      "so_doan_du_doan": 56846,
+      "so_doan_tham_chieu": 57142,
+      "so_cau_khop": 10126,
+      "so_doan_thua": 3513,
+      "so_doan_thieu": 3809
+    },
+    "17": {
+      "so_cau": 13356,
+      "exact_match": 0.9330637915543576,
+      "precision": 0.9840603292915507,
+      "recall": 0.9842497637464562,
+      "f1": 0.984155037403211,
+      "so_doan_dung": 56242,
+      "so_doan_du_doan": 57153,
+      "so_doan_tham_chieu": 57142,
+      "so_cau_khop": 12462,
+      "so_doan_thua": 911,
+      "so_doan_thieu": 900
+    },
+    "18": {
+      "so_cau": 13356,
+      "exact_match": 0.5429769392033543,
+      "precision": 0.8846092938961518,
+      "recall": 0.8798256973854608,
+      "f1": 0.8822110111866638,
+      "so_doan_dung": 50275,
+      "so_doan_du_doan": 56833,
+      "so_doan_tham_chieu": 57142,
+      "so_cau_khop": 7252,
+      "so_doan_thua": 6558,
+      "so_doan_thieu": 6867
+    },
+    "19": {
+      "so_cau": 13356,
+      "exact_match": 0.31461515423779574,
+      "precision": 0.8460261465034239,
+      "recall": 0.9831342733127181,
+      "f1": 0.9094416123762473,
+      "so_doan_dung": 69309,
+      "so_doan_du_doan": 81923,
+      "so_doan_tham_chieu": 70498,
+      "so_cau_khop": 4202,
+      "so_doan_thua": 12614,
+      "so_doan_thieu": 1189
+    },
+    "20": {
+      "so_cau": 13356,
+      "exact_match": 0.5085354896675651,
+      "precision": 0.9299011083967186,
+      "recall": 0.9999197017493547,
+      "f1": 0.96364018262821,
+      "so_doan_dung": 87168,
+      "so_doan_du_doan": 93739,
+      "so_doan_tham_chieu": 87175,
+      "so_cau_khop": 6792,
+      "so_doan_thua": 6571,
+      "so_doan_thieu": 7
+    }
+  },
+  "theo_moc": {
+    "cu": {
+      "so_cau": 210735,
+      "exact_match": 0.7602676347070966,
+      "precision": 0.9446920932665276,
+      "recall": 0.96662146054296,
+      "f1": 0.9555309741163457,
+      "so_doan_dung": 953661,
+      "so_doan_du_doan": 1009494,
+      "so_doan_tham_chieu": 986592,
+      "so_cau_khop": 160215,
+      "so_doan_thua": 55833,
+      "so_doan_thieu": 32931
+    },
+    "moi": {
+      "so_cau": 69741,
+      "exact_match": 0.8524254025609039,
+      "precision": 0.9562771131852241,
+      "recall": 0.9915296811655159,
+      "f1": 0.9735843861849551,
+      "so_doan_dung": 254604,
+      "so_doan_du_doan": 266245,
+      "so_doan_tham_chieu": 256779,
+      "so_cau_khop": 59449,
+      "so_doan_thua": 11641,
+      "so_doan_thieu": 2175
+    }
+  },
+  "theo_muc_do": {
+    "co_ban": {
+      "so_cau": 133560,
+      "exact_match": 0.8517370470200659,
+      "precision": 0.9636987386047536,
+      "recall": 0.9797609464141962,
+      "f1": 0.97166346744605,
+      "so_doan_dung": 559855,
+      "so_doan_du_doan": 580944,
+      "so_doan_tham_chieu": 571420,
+      "so_cau_khop": 113758,
+      "so_doan_thua": 21089,
+      "so_doan_thieu": 11565
+    },
+    "doi_chung": {
+      "so_cau": 13356,
+      "exact_match": 0.9996256364180892,
+      "precision": 0.9998250126865802,
+      "recall": 0.9999124986874803,
+      "f1": 0.9998687537733291,
+      "so_doan_dung": 57137,
+      "so_doan_du_doan": 57147,
+      "so_doan_tham_chieu": 57142,
+      "so_cau_khop": 13351,
+      "so_doan_thua": 10,
+      "so_doan_thieu": 5
+    },
+    "kho": {
+      "so_cau": 53424,
+      "exact_match": 0.8076707097933513,
+      "precision": 0.9514287093137018,
+      "recall": 0.9487854817822268,
+      "f1": 0.9501052571626349,
+      "so_doan_dung": 216862,
+      "so_doan_du_doan": 227933,
+      "so_doan_tham_chieu": 228568,
+      "so_cau_khop": 43149,
+      "so_doan_thua": 11071,
+      "so_doan_thieu": 11706
+    },
+    "rat_kho": {
+      "so_cau": 40068,
+      "exact_match": 0.7200758710192673,
+      "precision": 0.941880572427712,
+      "recall": 0.9706242957624132,
+      "f1": 0.9560364342184391,
+      "so_doan_dung": 195541,
+      "so_doan_du_doan": 207607,
+      "so_doan_tham_chieu": 201459,
+      "so_cau_khop": 28852,
+      "so_doan_thua": 12066,
+      "so_doan_thieu": 5918
+    },
+    "vua": {
+      "so_cau": 40068,
+      "exact_match": 0.5129779375062394,
+      "precision": 0.8850218694955172,
+      "recall": 0.9680055416653137,
+      "f1": 0.924655586859314,
+      "so_doan_dung": 178870,
+      "so_doan_du_doan": 202108,
+      "so_doan_tham_chieu": 184782,
+      "so_cau_khop": 20554,
+      "so_doan_thua": 23238,
+      "so_doan_thieu": 5912
+    }
+  },
+  "theo_nhom_nhan": {
+    "duoi_xa": {
+      "so_cau": 280476,
+      "exact_match": 0.9781122092442848,
+      "precision": 0.9810754572838498,
+      "recall": 0.9984706802554314,
+      "f1": 0.9896966386787999,
+      "so_doan_dung": 427640,
+      "so_doan_du_doan": 435889,
+      "so_doan_tham_chieu": 428295,
+      "so_cau_khop": 274337,
+      "so_doan_thua": 8249,
+      "so_doan_thieu": 655
+    },
+    "hanh_chinh": {
+      "so_cau": 280476,
+      "exact_match": 0.7953871275973702,
+      "precision": 0.9294814550217301,
+      "recall": 0.9577327758393083,
+      "f1": 0.9433956563616742,
+      "so_doan_dung": 780625,
+      "so_doan_du_doan": 839850,
+      "so_doan_tham_chieu": 815076,
+      "so_cau_khop": 223087,
+      "so_doan_thua": 59225,
+      "so_doan_thieu": 34451
+    }
+  },
+  "theo_nhan": {
+    "ap": {
+      "precision": 0.8386646928836541,
+      "recall": 0.9938474054864872,
+      "f1": 0.9096853765242483,
+      "so_doan_dung": 39091,
+      "so_doan_du_doan": 46611,
+      "so_doan_tham_chieu": 39333
+    },
+    "ban": {
+      "precision": 0.9993387992594551,
+      "recall": 0.9996031746031746,
+      "f1": 0.9994709694484857,
+      "so_doan_dung": 7557,
+      "so_doan_du_doan": 7562,
+      "so_doan_tham_chieu": 7560
+    },
+    "buon": {
+      "precision": 0.9923267326732673,
+      "recall": 0.9942956349206349,
+      "f1": 0.9933102081268583,
+      "so_doan_dung": 4009,
+      "so_doan_du_doan": 4040,
+      "so_doan_tham_chieu": 4032
+    },
+    "can_ho": {
+      "precision": 1.0,
+      "recall": 1.0,
+      "f1": 1.0,
+      "so_doan_dung": 8232,
+      "so_doan_du_doan": 8232,
+      "so_doan_tham_chieu": 8232
+    },
+    "dac_khu": {
+      "precision": 0.6713483146067416,
+      "recall": 0.7331288343558282,
+      "f1": 0.7008797653958945,
+      "so_doan_dung": 239,
+      "so_doan_du_doan": 356,
+      "so_doan_tham_chieu": 326
+    },
+    "day_nha": {
+      "precision": 1.0,
+      "recall": 1.0,
+      "f1": 1.0,
+      "so_doan_dung": 8442,
+      "so_doan_du_doan": 8442,
+      "so_doan_tham_chieu": 8442
+    },
+    "duong_pho": {
+      "precision": 0.9956833756002805,
+      "recall": 0.9957102387697289,
+      "f1": 0.9956968070038176,
+      "so_doan_dung": 36906,
+      "so_doan_du_doan": 37066,
+      "so_doan_tham_chieu": 37065
+    },
+    "hem": {
+      "precision": 1.0,
+      "recall": 1.0,
+      "f1": 1.0,
+      "so_doan_dung": 5691,
+      "so_doan_du_doan": 5691,
+      "so_doan_tham_chieu": 5691
+    },
+    "huyen": {
+      "precision": 0.9983891349932649,
+      "recall": 0.8864762891174077,
+      "f1": 0.9391103302789443,
+      "so_doan_dung": 143790,
+      "so_doan_du_doan": 144022,
+      "so_doan_tham_chieu": 162204
+    },
+    "khom": {
+      "precision": 1.0,
+      "recall": 1.0,
+      "f1": 1.0,
+      "so_doan_dung": 252,
+      "so_doan_du_doan": 252,
+      "so_doan_tham_chieu": 252
+    },
+    "khu_pho": {
+      "precision": 1.0,
+      "recall": 1.0,
+      "f1": 1.0,
+      "so_doan_dung": 3045,
+      "so_doan_du_doan": 3045,
+      "so_doan_tham_chieu": 3045
+    },
+    "kiet": {
+      "precision": 1.0,
+      "recall": 1.0,
+      "f1": 1.0,
+      "so_doan_dung": 5271,
+      "so_doan_du_doan": 5271,
+      "so_doan_tham_chieu": 5271
+    },
+    "lang": {
+      "precision": 0.9989635377910067,
+      "recall": 0.999415064741698,
+      "f1": 0.9991892502558514,
+      "so_doan_dung": 37589,
+      "so_doan_du_doan": 37628,
+      "so_doan_tham_chieu": 37611
+    },
+    "lo": {
+      "precision": 0.9997631454287068,
+      "recall": 1.0,
+      "f1": 0.9998815586876703,
+      "so_doan_dung": 8442,
+      "so_doan_du_doan": 8444,
+      "so_doan_tham_chieu": 8442
+    },
+    "ngach": {
+      "precision": 0.9997325488098422,
+      "recall": 1.0,
+      "f1": 0.9998662565199946,
+      "so_doan_dung": 7476,
+      "so_doan_du_doan": 7478,
+      "so_doan_tham_chieu": 7476
+    },
+    "ngo": {
+      "precision": 1.0,
+      "recall": 1.0,
+      "f1": 1.0,
+      "so_doan_dung": 7476,
+      "so_doan_du_doan": 7476,
+      "so_doan_tham_chieu": 7476
+    },
+    "phong": {
+      "precision": 1.0,
+      "recall": 1.0,
+      "f1": 1.0,
+      "so_doan_dung": 8442,
+      "so_doan_du_doan": 8442,
+      "so_doan_tham_chieu": 8442
+    },
+    "phum": {
+      "precision": 0.9279849870982876,
+      "recall": 0.9967246157722348,
+      "f1": 0.9611273080660836,
+      "so_doan_dung": 3956,
+      "so_doan_du_doan": 4263,
+      "so_doan_tham_chieu": 3969
+    },
+    "phuong": {
+      "precision": 0.7397512858549029,
+      "recall": 0.9531967344897193,
+      "f1": 0.8330184997267973,
+      "so_doan_dung": 53359,
+      "so_doan_du_doan": 72131,
+      "so_doan_tham_chieu": 55979
+    },
+    "quan": {
+      "precision": 0.8628268283440698,
+      "recall": 0.8576271186440678,
+      "f1": 0.8602191159803552,
+      "so_doan_dung": 9108,
+      "so_doan_du_doan": 10556,
+      "so_doan_tham_chieu": 10620
+    },
+    "so_nha": {
+      "precision": 0.9992235715707745,
+      "recall": 0.997099549039474,
+      "f1": 0.9981604303598596,
+      "so_doan_dung": 50191,
+      "so_doan_du_doan": 50230,
+      "so_doan_tham_chieu": 50337
+    },
+    "soc": {
+      "precision": 0.9856377799415774,
+      "recall": 0.999013076733284,
+      "f1": 0.9922803577992892,
+      "so_doan_dung": 4049,
+      "so_doan_du_doan": 4108,
+      "so_doan_tham_chieu": 4053
+    },
+    "tang": {
+      "precision": 1.0,
+      "recall": 1.0,
+      "f1": 1.0,
+      "so_doan_dung": 8232,
+      "so_doan_du_doan": 8232,
+      "so_doan_tham_chieu": 8232
+    },
+    "thanh_pho": {
+      "precision": 0.891646505197671,
+      "recall": 0.9699927693420102,
+      "f1": 0.9291710533606694,
+      "so_doan_dung": 67075,
+      "so_doan_du_doan": 75226,
+      "so_doan_tham_chieu": 69150
+    },
+    "thi_tran": {
+      "precision": 0.7059231691162556,
+      "recall": 0.832973576479345,
+      "f1": 0.7642037694618956,
+      "so_doan_dung": 11191,
+      "so_doan_du_doan": 15853,
+      "so_doan_tham_chieu": 13435
+    },
+    "thi_xa": {
+      "precision": 0.7313875701337937,
+      "recall": 0.9854619466453441,
+      "f1": 0.8396246864645589,
+      "so_doan_dung": 13557,
+      "so_doan_du_doan": 18536,
+      "so_doan_tham_chieu": 13757
+    },
+    "thon": {
+      "precision": 0.9995673932493683,
+      "recall": 0.9996263630374719,
+      "f1": 0.9995968772737105,
+      "so_doan_dung": 101665,
+      "so_doan_du_doan": 101709,
+      "so_doan_tham_chieu": 101703
+    },
+    "tinh": {
+      "precision": 0.9667882466674627,
+      "recall": 0.9954671097768454,
+      "f1": 0.980918103768313,
+      "so_doan_dung": 251014,
+      "so_doan_du_doan": 259637,
+      "so_doan_tham_chieu": 252157
+    },
+    "to_dan_pho": {
+      "precision": 0.9990909090909091,
+      "recall": 1.0,
+      "f1": 0.9995452478399273,
+      "so_doan_dung": 6594,
+      "so_doan_du_doan": 6600,
+      "so_doan_tham_chieu": 6594
+    },
+    "toa_nha": {
+      "precision": 1.0,
+      "recall": 1.0,
+      "f1": 1.0,
+      "so_doan_dung": 8232,
+      "so_doan_du_doan": 8232,
+      "so_doan_tham_chieu": 8232
+    },
+    "xa": {
+      "precision": 0.9497357647628863,
+      "recall": 0.9740743236413868,
+      "f1": 0.9617510878808102,
+      "so_doan_dung": 231292,
+      "so_doan_du_doan": 243533,
+      "so_doan_tham_chieu": 237448
+    },
+    "xom": {
+      "precision": 0.9993841822820445,
+      "recall": 0.9999119795792624,
+      "f1": 0.9996480112636396,
+      "so_doan_dung": 56800,
+      "so_doan_du_doan": 56835,
+      "so_doan_tham_chieu": 56805
+    }
+  },
+  "vi_du_sai": {
+    "00": [
+      {
+        "id": "B-cu-00181-00",
+        "cau_dau_vao": "191/14, ngõ 18, ngách 17, đường Văn Miếu - Quốc Tử Giám, phường Văn Miếu - Quốc Tử Giám, quận Đống Đa, thành phố Hà Nội",
+        "tham_chieu": [
+          [
+            0,
+            6,
+            "so_nha"
+          ],
+          [
+            8,
+            14,
+            "ngo"
+          ],
+          [
+            16,
+            24,
+            "ngach"
+          ],
+          [
+            26,
+            55,
+            "duong_pho"
+          ],
+          [
+            57,
+            87,
+            "phuong"
+          ],
+          [
+            89,
+            101,
+            "quan"
+          ],
+          [
+            103,
+            119,
+            "thanh_pho"
+          ]
+        ],
+        "du_doan": [
+          [
+            0,
+            6,
+            "so_nha"
+          ],
+          [
+            8,
+            14,
+            "ngo"
+          ],
+          [
+            16,
+            24,
+            "ngach"
+          ],
+          [
+            26,
+            40,
+            "duong_pho"
+          ],
+          [
+            41,
+            55,
+            "phuong"
+          ],
+          [
+            57,
+            87,
+            "phuong"
+          ],
+          [
+            89,
+            101,
+            "quan"
+          ],
+          [
+            103,
+            119,
+            "thanh_pho"
+          ]
+        ]
+      },
+      {
+        "id": "B-cu-22261-00",
+        "cau_dau_vao": "77/23, đường Hoà Hiệp Trung, phường Hoà Hiệp Trung, thị xã Đông Hòa, tỉnh Phú Yên",
+        "tham_chieu": [
+          [
+            0,
+            5,
+            "so_nha"
+          ],
+          [
+            7,
+            27,
+            "duong_pho"
+          ],
+          [
+            29,
+            50,
+            "phuong"
+          ],
+          [
+            52,
+            67,
+            "thi_xa"
+          ],
+          [
+            69,
+            81,
+            "tinh"
+          ]
+        ],
+        "du_doan": [
+          [
+            0,
+            5,
+            "so_nha"
+          ],
+          [
+            7,
+            21,
+            "duong_pho"
+          ],
+          [
+            22,
+            27,
+            "phuong"
+          ],
+          [
+            29,
+            50,
+            "phuong"
+          ],
+          [
+            52,
+            67,
+            "thi_xa"
+          ],
+          [
+            69,
+            81,
+            "tinh"
+          ]
+        ]
+      },
+      {
+        "id": "B-cu-25552-00",
+        "cau_dau_vao": "241, đường Dương Minh Châu, thị trấn Dương Minh Châu, huyện Dương Minh Châu, tỉnh Tây Ninh",
+        "tham_chieu": [
+          [
+            0,
+            3,
+            "so_nha"
+          ],
+          [
+            5,
+            26,
+            "duong_pho"
+          ],
+          [
+            28,
+            52,
+            "thi_tran"
+          ],
+          [
+            54,
+            75,
+            "huyen"
+          ],
+          [
+            77,
+            90,
+            "tinh"
+          ]
+        ],
+        "du_doan": [
+          [
+            0,
+            3,
+            "so_nha"
+          ],
+          [
+            5,
+            21,
+            "duong_pho"
+          ],
+          [
+            22,
+            26,
+            "phuong"
+          ],
+          [
+            28,
+            52,
+            "thi_tran"
+          ],
+          [
+            54,
+            75,
+            "huyen"
+          ],
+          [
+            77,
+            90,
+            "tinh"
+          ]
+        ]
+      }
+    ],
+    "01": [
+      {
+        "id": "B-cu-00181-01",
+        "cau_dau_vao": "191/14 ngõ 18 ngách 17 đường Văn Miếu - Quốc Tử Giám / phường văn miếu - quốc tử giám / quận đống đa / thành phố hà nội",
+        "tham_chieu": [
+          [
+            0,
+            6,
+            "so_nha"
+          ],
+          [
+            7,
+            13,
+            "ngo"
+          ],
+          [
+            14,
+            22,
+            "ngach"
+          ],
+          [
+            23,
+            52,
+            "duong_pho"
+          ],
+          [
+            55,
+            85,
+            "phuong"
+          ],
+          [
+            88,
+            100,
+            "quan"
+          ],
+          [
+            103,
+            119,
+            "thanh_pho"
+          ]
+        ],
+        "du_doan": [
+          [
+            0,
+            6,
+            "so_nha"
+          ],
+          [
+            7,
+            13,
+            "ngo"
+          ],
+          [
+            14,
+            22,
+            "ngach"
+          ],
+          [
+            23,
+            37,
+            "duong_pho"
+          ],
+          [
+            38,
+            52,
+            "phuong"
+          ],
+          [
+            55,
+            85,
+            "phuong"
+          ],
+          [
+            88,
+            100,
+            "quan"
+          ],
+          [
+            103,
+            119,
+            "thanh_pho"
+          ]
+        ]
+      },
+      {
+        "id": "B-cu-22261-01",
+        "cau_dau_vao": "77/23 đường Hoà Hiệp Trung - phường hoà hiệp trung thị xã đông hòa tỉnh phú yên",
+        "tham_chieu": [
+          [
+            0,
+            5,
+            "so_nha"
+          ],
+          [
+            6,
+            26,
+            "duong_pho"
+          ],
+          [
+            29,
+            50,
+            "phuong"
+          ],
+          [
+            51,
+            66,
+            "thi_xa"
+          ],
+          [
+            67,
+            79,
+            "tinh"
+          ]
+        ],
+        "du_doan": [
+          [
+            0,
+            5,
+            "so_nha"
+          ],
+          [
+            6,
+            20,
+            "duong_pho"
+          ],
+          [
+            21,
+            26,
+            "phuong"
+          ],
+          [
+            29,
+            50,
+            "phuong"
+          ],
+          [
+            51,
+            66,
+            "thi_xa"
+          ],
+          [
+            67,
+            79,
+            "tinh"
+          ]
+        ]
+      },
+      {
+        "id": "B-moi-11948-01",
+        "cau_dau_vao": "thôn Đồi Chè / đặc khu bạch long vĩ / thành phố hải phòng",
+        "tham_chieu": [
+          [
+            0,
+            12,
+            "thon"
+          ],
+          [
+            15,
+            35,
+            "dac_khu"
+          ],
+          [
+            38,
+            57,
+            "thanh_pho"
+          ]
+        ],
+        "du_doan": [
+          [
+            0,
+            12,
+            "thon"
+          ],
+          [
+            15,
+            27,
+            "dac_khu"
+          ],
+          [
+            28,
+            35,
+            "phuong"
+          ],
+          [
+            38,
+            57,
+            "thanh_pho"
+          ]
+        ]
+      }
+    ],
+    "02": [
+      {
+        "id": "B-cu-00181-02",
+        "cau_dau_vao": "191/14, ngõ 18, ngách 17, đường Văn Miếu - Quốc Tử Giám, PHƯỜNG VĂN MIẾU - QUỐC TỬ GIÁM - QUẬN ĐỐNG ĐA - THÀNH PHỐ HÀ NỘI",
+        "tham_chieu": [
+          [
+            0,
+            6,
+            "so_nha"
+          ],
+          [
+            8,
+            14,
+            "ngo"
+          ],
+          [
+            16,
+            24,
+            "ngach"
+          ],
+          [
+            26,
+            55,
+            "duong_pho"
+          ],
+          [
+            57,
+            87,
+            "phuong"
+          ],
+          [
+            90,
+            102,
+            "quan"
+          ],
+          [
+            105,
+            121,
+            "thanh_pho"
+          ]
+        ],
+        "du_doan": [
+          [
+            0,
+            6,
+            "so_nha"
+          ],
+          [
+            8,
+            14,
+            "ngo"
+          ],
+          [
+            16,
+            24,
+            "ngach"
+          ],
+          [
+            26,
+            40,
+            "duong_pho"
+          ],
+          [
+            41,
+            55,
+            "phuong"
+          ],
+          [
+            57,
+            87,
+            "phuong"
+          ],
+          [
+            90,
+            102,
+            "quan"
+          ],
+          [
+            105,
+            121,
+            "thanh_pho"
+          ]
+        ]
+      },
+      {
+        "id": "B-cu-21688-02",
+        "cau_dau_vao": "57/10, kiệt 9, đường Tăng Bạt Hổ | THỊ TRẤN TĂNG BẠT HỔ | HUYỆN HOÀI ÂN | TỈNH BÌNH ĐỊNH",
+        "tham_chieu": [
+          [
+            0,
+            5,
+            "so_nha"
+          ],
+          [
+            7,
+            13,
+            "kiet"
+          ],
+          [
+            15,
+            32,
+            "duong_pho"
+          ],
+          [
+            35,
+            55,
+            "thi_tran"
+          ],
+          [
+            58,
+            71,
+            "huyen"
+          ],
+          [
+            74,
+            88,
+            "tinh"
+          ]
+        ],
+        "du_doan": [
+          [
+            0,
+            5,
+            "so_nha"
+          ],
+          [
+            7,
+            13,
+            "kiet"
+          ],
+          [
+            15,
+            29,
+            "duong_pho"
+          ],
+          [
+            30,
+            32,
+            "phuong"
+          ],
+          [
+            35,
+            55,
+            "thi_tran"
+          ],
+          [
+            58,
+            71,
+            "huyen"
+          ],
+          [
+            74,
+            88,
+            "tinh"
+          ]
+        ]
+      },
+      {
+        "id": "B-cu-22261-02",
+        "cau_dau_vao": "77/23, đường Hoà Hiệp Trung, PHƯỜNG HOÀ HIỆP TRUNG - THỊ XÃ ĐÔNG HÒA - TỈNH PHÚ YÊN",
+        "tham_chieu": [
+          [
+            0,
+            5,
+            "so_nha"
+          ],
+          [
+            7,
+            27,
+            "duong_pho"
+          ],
+          [
+            29,
+            50,
+            "phuong"
+          ],
+          [
+            53,
+            68,
+            "thi_xa"
+          ],
+          [
+            71,
+            83,
+            "tinh"
+          ]
+        ],
+        "du_doan": [
+          [
+            0,
+            5,
+            "so_nha"
+          ],
+          [
+            7,
+            21,
+            "duong_pho"
+          ],
+          [
+            22,
+            27,
+            "phuong"
+          ],
+          [
+            29,
+            50,
+            "phuong"
+          ],
+          [
+            53,
+            68,
+            "thi_xa"
+          ],
+          [
+            71,
+            83,
+            "tinh"
+          ]
+        ]
+      }
+    ],
+    "03": [
+      {
+        "id": "B-cu-00001-03",
+        "cau_dau_vao": "242B đường Sông Xanh - P.Phúc Xá - QBa Đình - tp Hà Nội",
+        "tham_chieu": [
+          [
+            0,
+            4,
+            "so_nha"
+          ],
+          [
+            5,
+            20,
+            "duong_pho"
+          ],
+          [
+            23,
+            32,
+            "phuong"
+          ],
+          [
+            35,
+            43,
+            "quan"
+          ],
+          [
+            46,
+            55,
+            "thanh_pho"
+          ]
+        ],
+        "du_doan": [
+          [
+            0,
+            4,
+            "so_nha"
+          ],
+          [
+            5,
+            20,
+            "duong_pho"
+          ],
+          [
+            23,
+            32,
+            "phuong"
+          ],
+          [
+            35,
+            43,
+            "phuong"
+          ],
+          [
+            46,
+            55,
+            "thanh_pho"
+          ]
+        ]
+      },
+      {
+        "id": "B-cu-00004-03",
+        "cau_dau_vao": "264/24 đường Trúc Bạch P.Trúc Bạch/QBa Đình/tp Hà Nội",
+        "tham_chieu": [
+          [
+            0,
+            6,
+            "so_nha"
+          ],
+          [
+            7,
+            22,
+            "duong_pho"
+          ],
+          [
+            23,
+            34,
+            "phuong"
+          ],
+          [
+            35,
+            43,
+            "quan"
+          ],
+          [
+            44,
+            53,
+            "thanh_pho"
+          ]
+        ],
+        "du_doan": [
+          [
+            0,
+            6,
+            "so_nha"
+          ],
+          [
+            7,
+            22,
+            "duong_pho"
+          ],
+          [
+            23,
+            43,
+            "phuong"
+          ],
+          [
+            44,
+            53,
+            "thanh_pho"
+          ]
+        ]
+      },
+      {
+        "id": "B-cu-00006-03",
+        "cau_dau_vao": "tổ dân phố 6 - P.Vĩnh Phúc - QBa Đình - tp Hà Nội",
+        "tham_chieu": [
+          [
+            0,
+            12,
+            "to_dan_pho"
+          ],
+          [
+            15,
+            26,
+            "phuong"
+          ],
+          [
+            29,
+            37,
+            "quan"
+          ],
+          [
+            40,
+            49,
+            "thanh_pho"
+          ]
+        ],
+        "du_doan": [
+          [
+            0,
+            12,
+            "to_dan_pho"
+          ],
+          [
+            15,
+            26,
+            "phuong"
+          ],
+          [
+            29,
+            37,
+            "phuong"
+          ],
+          [
+            40,
+            49,
+            "thanh_pho"
+          ]
+        ]
+      }
+    ],
+    "04": [
+      {
+        "id": "B-cu-00037-04",
+        "cau_dau_vao": "45, ngõ 28, ngách 14, đường Thành Công · phuong phuc tan · quan hoan kiem · thanh pho ha noi",
+        "tham_chieu": [
+          [
+            0,
+            2,
+            "so_nha"
+          ],
+          [
+            4,
+            10,
+            "ngo"
+          ],
+          [
+            12,
+            20,
+            "ngach"
+          ],
+          [
+            22,
+            38,
+            "duong_pho"
+          ],
+          [
+            41,
+            56,
+            "phuong"
+          ],
+          [
+            59,
+            73,
+            "quan"
+          ],
+          [
+            76,
+            92,
+            "thanh_pho"
+          ]
+        ],
+        "du_doan": [
+          [
+            0,
+            2,
+            "so_nha"
+          ],
+          [
+            4,
+            10,
+            "ngo"
+          ],
+          [
+            12,
+            20,
+            "ngach"
+          ],
+          [
+            22,
+            38,
+            "duong_pho"
+          ],
+          [
+            41,
+            58,
+            "phuong"
+          ],
+          [
+            59,
+            73,
+            "quan"
+          ],
+          [
+            76,
+            92,
+            "thanh_pho"
+          ]
+        ]
+      },
+      {
+        "id": "B-cu-00100-04",
+        "cau_dau_vao": "213C, đường Tân Hòa · phuong quang an · quan tay ho · thanh pho ha noi",
+        "tham_chieu": [
+          [
+            0,
+            4,
+            "so_nha"
+          ],
+          [
+            6,
+            19,
+            "duong_pho"
+          ],
+          [
+            22,
+            37,
+            "phuong"
+          ],
+          [
+            40,
+            51,
+            "quan"
+          ],
+          [
+            54,
+            70,
+            "thanh_pho"
+          ]
+        ],
+        "du_doan": [
+          [
+            0,
+            4,
+            "so_nha"
+          ],
+          [
+            6,
+            19,
+            "duong_pho"
+          ],
+          [
+            22,
+            39,
+            "phuong"
+          ],
+          [
+            40,
+            53,
+            "quan"
+          ],
+          [
+            54,
+            70,
+            "thanh_pho"
+          ]
+        ]
+      },
+      {
+        "id": "B-cu-00103-04",
+        "cau_dau_vao": "tổ dân phố 5 · phuong xuan la · quan tay ho · thanh pho ha noi",
+        "tham_chieu": [
+          [
+            0,
+            12,
+            "to_dan_pho"
+          ],
+          [
+            15,
+            29,
+            "phuong"
+          ],
+          [
+            32,
+            43,
+            "quan"
+          ],
+          [
+            46,
+            62,
+            "thanh_pho"
+          ]
+        ],
+        "du_doan": [
+          [
+            0,
+            12,
+            "to_dan_pho"
+          ],
+          [
+            15,
+            31,
+            "phuong"
+          ],
+          [
+            32,
+            45,
+            "quan"
+          ],
+          [
+            46,
+            62,
+            "thanh_pho"
+          ]
+        ]
+      }
+    ],
+    "05": [
+      {
+        "id": "B-cu-00181-05",
+        "cau_dau_vao": "191/14 ngõ 18 ngách 17 đường Văn Miếu - Quốc Tử Giám / phường Văn Miếu - Quốc Tử Giám, quận Đống Đa, thành phố Hà Nội",
+        "tham_chieu": [
+          [
+            0,
+            6,
+            "so_nha"
+          ],
+          [
+            7,
+            13,
+            "ngo"
+          ],
+          [
+            14,
+            22,
+            "ngach"
+          ],
+          [
+            23,
+            52,
+            "duong_pho"
+          ],
+          [
+            55,
+            85,
+            "phuong"
+          ],
+          [
+            87,
+            99,
+            "quan"
+          ],
+          [
+            101,
+            117,
+            "thanh_pho"
+          ]
+        ],
+        "du_doan": [
+          [
+            0,
+            6,
+            "so_nha"
+          ],
+          [
+            7,
+            13,
+            "ngo"
+          ],
+          [
+            14,
+            22,
+            "ngach"
+          ],
+          [
+            23,
+            37,
+            "duong_pho"
+          ],
+          [
+            38,
+            52,
+            "phuong"
+          ],
+          [
+            55,
+            85,
+            "phuong"
+          ],
+          [
+            87,
+            99,
+            "quan"
+          ],
+          [
+            101,
+            117,
+            "thanh_pho"
+          ]
+        ]
+      },
+      {
+        "id": "B-cu-21688-05",
+        "cau_dau_vao": "57/10 kiệt 9 đường Tăng Bạt Hổ - thị trấn Tăng Bạt Hổ / huyện Hoài Ân - tỉnh Bình Định",
+        "tham_chieu": [
+          [
+            0,
+            5,
+            "so_nha"
+          ],
+          [
+            6,
+            12,
+            "kiet"
+          ],
+          [
+            13,
+            30,
+            "duong_pho"
+          ],
+          [
+            33,
+            53,
+            "thi_tran"
+          ],
+          [
+            56,
+            69,
+            "huyen"
+          ],
+          [
+            72,
+            86,
+            "tinh"
+          ]
+        ],
+        "du_doan": [
+          [
+            0,
+            5,
+            "so_nha"
+          ],
+          [
+            6,
+            12,
+            "kiet"
+          ],
+          [
+            13,
+            27,
+            "duong_pho"
+          ],
+          [
+            28,
+            30,
+            "phuong"
+          ],
+          [
+            33,
+            53,
+            "thi_tran"
+          ],
+          [
+            56,
+            69,
+            "huyen"
+          ],
+          [
+            72,
+            86,
+            "tinh"
+          ]
+        ]
+      },
+      {
+        "id": "B-cu-22261-05",
+        "cau_dau_vao": "77/23 đường Hoà Hiệp Trung / phường Hoà Hiệp Trung, thị xã Đông Hòa, tỉnh Phú Yên",
+        "tham_chieu": [
+          [
+            0,
+            5,
+            "so_nha"
+          ],
+          [
+            6,
+            26,
+            "duong_pho"
+          ],
+          [
+            29,
+            50,
+            "phuong"
+          ],
+          [
+            52,
+            67,
+            "thi_xa"
+          ],
+          [
+            69,
+            81,
+            "tinh"
+          ]
+        ],
+        "du_doan": [
+          [
+            0,
+            5,
+            "so_nha"
+          ],
+          [
+            6,
+            20,
+            "duong_pho"
+          ],
+          [
+            21,
+            26,
+            "phuong"
+          ],
+          [
+            29,
+            50,
+            "phuong"
+          ],
+          [
+            52,
+            67,
+            "thi_xa"
+          ],
+          [
+            69,
+            81,
+            "tinh"
+          ]
+        ]
+      }
+    ],
+    "06": [
+      {
+        "id": "B-cu-00181-06",
+        "cau_dau_vao": "thành phố Hà Nội / quận Đống Đa / phường Văn Miếu - Quốc Tử Giám / 191/14 ngõ 18 ngách 17 đường Văn Miếu - Quốc Tử Giám",
+        "tham_chieu": [
+          [
+            0,
+            16,
+            "thanh_pho"
+          ],
+          [
+            19,
+            31,
+            "quan"
+          ],
+          [
+            34,
+            64,
+            "phuong"
+          ],
+          [
+            67,
+            73,
+            "so_nha"
+          ],
+          [
+            74,
+            80,
+            "ngo"
+          ],
+          [
+            81,
+            89,
+            "ngach"
+          ],
+          [
+            90,
+            119,
+            "duong_pho"
+          ]
+        ],
+        "du_doan": [
+          [
+            0,
+            16,
+            "thanh_pho"
+          ],
+          [
+            19,
+            31,
+            "quan"
+          ],
+          [
+            34,
+            64,
+            "phuong"
+          ],
+          [
+            67,
+            73,
+            "so_nha"
+          ],
+          [
+            74,
+            80,
+            "ngo"
+          ],
+          [
+            81,
+            89,
+            "ngach"
+          ],
+          [
+            90,
+            104,
+            "duong_pho"
+          ],
+          [
+            105,
+            119,
+            "phuong"
+          ]
+        ]
+      },
+      {
+        "id": "B-cu-03046-06",
+        "cau_dau_vao": "tỉnh Lào Cai · thị xã Sa Pa · xã Bản Hồ · làng Đồng Bưng",
+        "tham_chieu": [
+          [
+            0,
+            12,
+            "tinh"
+          ],
+          [
+            15,
+            27,
+            "thi_xa"
+          ],
+          [
+            30,
+            39,
+            "xa"
+          ],
+          [
+            42,
+            56,
+            "lang"
+          ]
+        ],
+        "du_doan": [
+          [
+            0,
+            12,
+            "tinh"
+          ],
+          [
+            15,
+            39,
+            "thi_xa"
+          ],
+          [
+            42,
+            56,
+            "lang"
+          ]
+        ]
+      },
+      {
+        "id": "B-cu-07549-06",
+        "cau_dau_vao": "tỉnh Bắc Giang · thị xã Chũ · phường Thanh Hải · phòng 308, dãy nhà A, lô 15",
+        "tham_chieu": [
+          [
+            0,
+            14,
+            "tinh"
+          ],
+          [
+            17,
+            27,
+            "thi_xa"
+          ],
+          [
+            30,
+            46,
+            "phuong"
+          ],
+          [
+            49,
+            58,
+            "phong"
+          ],
+          [
+            60,
+            69,
+            "day_nha"
+          ],
+          [
+            71,
+            76,
+            "lo"
+          ]
+        ],
+        "du_doan": [
+          [
+            0,
+            14,
+            "tinh"
+          ],
+          [
+            17,
+            29,
+            "thi_xa"
+          ],
+          [
+            30,
+            46,
+            "phuong"
+          ],
+          [
+            49,
+            58,
+            "phong"
+          ],
+          [
+            60,
+            69,
+            "day_nha"
+          ],
+          [
+            71,
+            76,
+            "lo"
+          ]
+        ]
+      }
+    ],
+    "07": [
+      {
+        "id": "B-cu-00181-07",
+        "cau_dau_vao": "phường Văn Miếu - Quốc Tử Giám (191/14 ngõ 18 ngách 17 đường Văn Miếu - Quốc Tử Giám), quận Đống Đa, thành phố Hà Nội",
+        "tham_chieu": [
+          [
+            0,
+            30,
+            "phuong"
+          ],
+          [
+            32,
+            38,
+            "so_nha"
+          ],
+          [
+            39,
+            45,
+            "ngo"
+          ],
+          [
+            46,
+            54,
+            "ngach"
+          ],
+          [
+            55,
+            84,
+            "duong_pho"
+          ],
+          [
+            87,
+            99,
+            "quan"
+          ],
+          [
+            101,
+            117,
+            "thanh_pho"
+          ]
+        ],
+        "du_doan": [
+          [
+            0,
+            30,
+            "phuong"
+          ],
+          [
+            32,
+            38,
+            "so_nha"
+          ],
+          [
+            39,
+            45,
+            "ngo"
+          ],
+          [
+            46,
+            54,
+            "ngach"
+          ],
+          [
+            55,
+            69,
+            "duong_pho"
+          ],
+          [
+            70,
+            84,
+            "phuong"
+          ],
+          [
+            87,
+            99,
+            "quan"
+          ],
+          [
+            101,
+            117,
+            "thanh_pho"
+          ]
+        ]
+      },
+      {
+        "id": "B-cu-12055-07",
+        "cau_dau_vao": "xã Nguyễn Văn Linh - làng Nguyễn Văn Linh - huyện Yên Mỹ - tỉnh Hưng Yên",
+        "tham_chieu": [
+          [
+            0,
+            18,
+            "xa"
+          ],
+          [
+            21,
+            41,
+            "lang"
+          ],
+          [
+            44,
+            56,
+            "huyen"
+          ],
+          [
+            59,
+            72,
+            "tinh"
+          ]
+        ],
+        "du_doan": [
+          [
+            0,
+            18,
+            "xa"
+          ],
+          [
+            21,
+            36,
+            "lang"
+          ],
+          [
+            37,
+            41,
+            "xa"
+          ],
+          [
+            44,
+            56,
+            "huyen"
+          ],
+          [
+            59,
+            72,
+            "tinh"
+          ]
+        ]
+      },
+      {
+        "id": "B-cu-12103-07",
+        "cau_dau_vao": "phường Bần Yên Nhân - 247 đường Bần Yên Nhân, thị xã Mỹ Hào - tỉnh Hưng Yên",
+        "tham_chieu": [
+          [
+            0,
+            19,
+            "phuong"
+          ],
+          [
+            22,
+            25,
+            "so_nha"
+          ],
+          [
+            26,
+            44,
+            "duong_pho"
+          ],
+          [
+            46,
+            59,
+            "thi_xa"
+          ],
+          [
+            62,
+            75,
+            "tinh"
+          ]
+        ],
+        "du_doan": [
+          [
+            0,
+            19,
+            "phuong"
+          ],
+          [
+            22,
+            25,
+            "so_nha"
+          ],
+          [
+            26,
+            39,
+            "duong_pho"
+          ],
+          [
+            40,
+            44,
+            "phuong"
+          ],
+          [
+            46,
+            59,
+            "thi_xa"
+          ],
+          [
+            62,
+            75,
+            "tinh"
+          ]
+        ]
+      }
+    ],
+    "08": [
+      {
+        "id": "B-cu-00181-08",
+        "cau_dau_vao": "191/14, ngõ 18, ngách 17, đường Văn Miếu - Quốc Tử Giám, Văn Miếu - Quốc Tử Giám - quận Đống Đa, Hà Nội",
+        "tham_chieu": [
+          [
+            0,
+            6,
+            "so_nha"
+          ],
+          [
+            8,
+            14,
+            "ngo"
+          ],
+          [
+            16,
+            24,
+            "ngach"
+          ],
+          [
+            26,
+            55,
+            "duong_pho"
+          ],
+          [
+            57,
+            80,
+            "phuong"
+          ],
+          [
+            83,
+            95,
+            "quan"
+          ],
+          [
+            97,
+            103,
+            "thanh_pho"
+          ]
+        ],
+        "du_doan": [
+          [
+            0,
+            6,
+            "so_nha"
+          ],
+          [
+            8,
+            14,
+            "ngo"
+          ],
+          [
+            16,
+            24,
+            "ngach"
+          ],
+          [
+            26,
+            40,
+            "duong_pho"
+          ],
+          [
+            41,
+            55,
+            "phuong"
+          ],
+          [
+            57,
+            80,
+            "phuong"
+          ],
+          [
+            83,
+            95,
+            "quan"
+          ],
+          [
+            97,
+            103,
+            "thanh_pho"
+          ]
+        ]
+      },
+      {
+        "id": "B-cu-02215-08",
+        "cau_dau_vao": "tổ dân phố 1 Ỷ La thành phố Tuyên Quang, Tuyên Quang",
+        "tham_chieu": [
+          [
+            0,
+            12,
+            "to_dan_pho"
+          ],
+          [
+            13,
+            17,
+            "phuong"
+          ],
+          [
+            18,
+            39,
+            "thanh_pho"
+          ],
+          [
+            41,
+            52,
+            "tinh"
+          ]
+        ],
+        "du_doan": [
+          [
+            0,
+            12,
+            "to_dan_pho"
+          ],
+          [
+            15,
+            17,
+            "phuong"
+          ],
+          [
+            18,
+            39,
+            "thanh_pho"
+          ],
+          [
+            41,
+            52,
+            "tinh"
+          ]
+        ]
+      },
+      {
+        "id": "B-cu-03158-08",
+        "cau_dau_vao": "xóm 30 Leng Su Sìn huyện Mường Nhé, Điện Biên",
+        "tham_chieu": [
+          [
+            0,
+            6,
+            "xom"
+          ],
+          [
+            7,
+            18,
+            "xa"
+          ],
+          [
+            19,
+            34,
+            "huyen"
+          ],
+          [
+            36,
+            45,
+            "tinh"
+          ]
+        ],
+        "du_doan": [
+          [
+            0,
+            11,
+            "xom"
+          ],
+          [
+            12,
+            18,
+            "xa"
+          ],
+          [
+            19,
+            34,
+            "huyen"
+          ],
+          [
+            36,
+            45,
+            "tinh"
+          ]
+        ]
+      }
+    ],
+    "09": [
+      {
+        "id": "B-cu-00181-09",
+        "cau_dau_vao": "191/14, ngõ 18, ngách 17, đường Văn Miếu - Quốc Tử Giám / Phường: Văn Miếu - Quốc Tử Giám / Quận: Đống Đa / Thành phố: Hà Nội",
+        "tham_chieu": [
+          [
+            0,
+            6,
+            "so_nha"
+          ],
+          [
+            8,
+            14,
+            "ngo"
+          ],
+          [
+            16,
+            24,
+            "ngach"
+          ],
+          [
+            26,
+            55,
+            "duong_pho"
+          ],
+          [
+            58,
+            89,
+            "phuong"
+          ],
+          [
+            92,
+            105,
+            "quan"
+          ],
+          [
+            108,
+            125,
+            "thanh_pho"
+          ]
+        ],
+        "du_doan": [
+          [
+            0,
+            6,
+            "so_nha"
+          ],
+          [
+            8,
+            14,
+            "ngo"
+          ],
+          [
+            16,
+            24,
+            "ngach"
+          ],
+          [
+            26,
+            40,
+            "duong_pho"
+          ],
+          [
+            41,
+            55,
+            "phuong"
+          ],
+          [
+            58,
+            89,
+            "phuong"
+          ],
+          [
+            92,
+            105,
+            "quan"
+          ],
+          [
+            108,
+            125,
+            "thanh_pho"
+          ]
+        ]
+      },
+      {
+        "id": "B-cu-22261-09",
+        "cau_dau_vao": "77/23, đường Hoà Hiệp Trung - Phường: Hoà Hiệp Trung - Thị xã: Đông Hòa - Tỉnh: Phú Yên",
+        "tham_chieu": [
+          [
+            0,
+            5,
+            "so_nha"
+          ],
+          [
+            7,
+            27,
+            "duong_pho"
+          ],
+          [
+            30,
+            52,
+            "phuong"
+          ],
+          [
+            55,
+            71,
+            "thi_xa"
+          ],
+          [
+            74,
+            87,
+            "tinh"
+          ]
+        ],
+        "du_doan": [
+          [
+            0,
+            5,
+            "so_nha"
+          ],
+          [
+            7,
+            21,
+            "duong_pho"
+          ],
+          [
+            22,
+            27,
+            "phuong"
+          ],
+          [
+            30,
+            52,
+            "phuong"
+          ],
+          [
+            55,
+            71,
+            "thi_xa"
+          ],
+          [
+            74,
+            87,
+            "tinh"
+          ]
+        ]
+      },
+      {
+        "id": "B-cu-27439-09",
+        "cau_dau_vao": "156C, hẻm 19, đường Bình Hưng Hoà A / Phường: Bình Hưng Hoà A / Quận: Bình Tân / Thành phố: Hồ Chí Minh",
+        "tham_chieu": [
+          [
+            0,
+            4,
+            "so_nha"
+          ],
+          [
+            6,
+            12,
+            "hem"
+          ],
+          [
+            14,
+            35,
+            "duong_pho"
+          ],
+          [
+            38,
+            61,
+            "phuong"
+          ],
+          [
+            64,
+            78,
+            "quan"
+          ],
+          [
+            81,
+            103,
+            "thanh_pho"
+          ]
+        ],
+        "du_doan": [
+          [
+            0,
+            4,
+            "so_nha"
+          ],
+          [
+            6,
+            12,
+            "hem"
+          ],
+          [
+            14,
+            29,
+            "duong_pho"
+          ],
+          [
+            30,
+            35,
+            "phuong"
+          ],
+          [
+            38,
+            61,
+            "phuong"
+          ],
+          [
+            64,
+            78,
+            "quan"
+          ],
+          [
+            81,
+            103,
+            "thanh_pho"
+          ]
+        ]
+      }
+    ],
+    "10": [
+      {
+        "id": "B-cu-00001-10",
+        "cau_dau_vao": "den noi alo m ra lay 242B đường Sông Xanh, phường Phúc Xá, quận Ba Đình, thành phố Hà Nội",
+        "tham_chieu": [
+          [
+            21,
+            25,
+            "so_nha"
+          ],
+          [
+            26,
+            41,
+            "duong_pho"
+          ],
+          [
+            43,
+            57,
+            "phuong"
+          ],
+          [
+            59,
+            71,
+            "quan"
+          ],
+          [
+            73,
+            89,
+            "thanh_pho"
+          ]
+        ],
+        "du_doan": [
+          [
+            0,
+            20,
+            "phuong"
+          ],
+          [
+            21,
+            25,
+            "so_nha"
+          ],
+          [
+            26,
+            41,
+            "duong_pho"
+          ],
+          [
+            43,
+            57,
+            "phuong"
+          ],
+          [
+            59,
+            71,
+            "quan"
+          ],
+          [
+            73,
+            89,
+            "thanh_pho"
+          ]
+        ]
+      },
+      {
+        "id": "B-cu-00004-10",
+        "cau_dau_vao": "264/24 đường Trúc Bạch, phường Trúc Bạch, quận Ba Đình, thành phố Hà Nội gui bao ve toa nha giup m",
+        "tham_chieu": [
+          [
+            0,
+            6,
+            "so_nha"
+          ],
+          [
+            7,
+            22,
+            "duong_pho"
+          ],
+          [
+            24,
+            40,
+            "phuong"
+          ],
+          [
+            42,
+            54,
+            "quan"
+          ],
+          [
+            56,
+            72,
+            "thanh_pho"
+          ]
+        ],
+        "du_doan": [
+          [
+            0,
+            6,
+            "so_nha"
+          ],
+          [
+            7,
+            22,
+            "duong_pho"
+          ],
+          [
+            24,
+            40,
+            "phuong"
+          ],
+          [
+            42,
+            54,
+            "quan"
+          ],
+          [
+            56,
+            72,
+            "thanh_pho"
+          ],
+          [
+            77,
+            98,
+            "phuong"
+          ]
+        ]
+      },
+      {
+        "id": "B-cu-00006-10",
+        "cau_dau_vao": "tổ dân phố 6, phường Vĩnh Phúc, quận Ba Đình, thành phố Hà Nội (alo trc khi toi)",
+        "tham_chieu": [
+          [
+            0,
+            12,
+            "to_dan_pho"
+          ],
+          [
+            14,
+            30,
+            "phuong"
+          ],
+          [
+            32,
+            44,
+            "quan"
+          ],
+          [
+            46,
+            62,
+            "thanh_pho"
+          ]
+        ],
+        "du_doan": [
+          [
+            0,
+            12,
+            "to_dan_pho"
+          ],
+          [
+            14,
+            30,
+            "phuong"
+          ],
+          [
+            32,
+            44,
+            "quan"
+          ],
+          [
+            46,
+            62,
+            "thanh_pho"
+          ],
+          [
+            64,
+            79,
+            "thi_tran"
+          ]
+        ]
+      }
+    ],
+    "11": [
+      {
+        "id": "B-cu-00001-11",
+        "cau_dau_vao": "242B đường Sông Xanh, phường Púhc Xá, quận Ba Đình, thành phố Hà Nội, tới nơi nhắn mình.",
+        "tham_chieu": [
+          [
+            0,
+            4,
+            "so_nha"
+          ],
+          [
+            5,
+            20,
+            "duong_pho"
+          ],
+          [
+            22,
+            36,
+            "phuong"
+          ],
+          [
+            38,
+            50,
+            "quan"
+          ],
+          [
+            52,
+            68,
+            "thanh_pho"
+          ]
+        ],
+        "du_doan": [
+          [
+            0,
+            4,
+            "so_nha"
+          ],
+          [
+            5,
+            20,
+            "duong_pho"
+          ],
+          [
+            22,
+            36,
+            "phuong"
+          ],
+          [
+            38,
+            50,
+            "quan"
+          ],
+          [
+            52,
+            68,
+            "thanh_pho"
+          ],
+          [
+            83,
+            87,
+            "tinh"
+          ]
+        ]
+      },
+      {
+        "id": "B-cu-00006-11",
+        "cau_dau_vao": "tổ dân phố 6, phường Vnĩh Phúc, quận Ba Đình, thành phố Hà Nội, tới nơi nhắn mình.",
+        "tham_chieu": [
+          [
+            0,
+            12,
+            "to_dan_pho"
+          ],
+          [
+            14,
+            30,
+            "phuong"
+          ],
+          [
+            32,
+            44,
+            "quan"
+          ],
+          [
+            46,
+            62,
+            "thanh_pho"
+          ]
+        ],
+        "du_doan": [
+          [
+            0,
+            12,
+            "to_dan_pho"
+          ],
+          [
+            14,
+            30,
+            "phuong"
+          ],
+          [
+            32,
+            44,
+            "quan"
+          ],
+          [
+            46,
+            62,
+            "thanh_pho"
+          ],
+          [
+            77,
+            81,
+            "tinh"
+          ]
+        ]
+      },
+      {
+        "id": "B-cu-00007-11",
+        "cau_dau_vao": "tổ dân phố 13, phường Cnốg Vị, quận Ba Đình, thành phố Hà Nội, tới nơi nhắn mình.",
+        "tham_chieu": [
+          [
+            0,
+            13,
+            "to_dan_pho"
+          ],
+          [
+            15,
+            29,
+            "phuong"
+          ],
+          [
+            31,
+            43,
+            "quan"
+          ],
+          [
+            45,
+            61,
+            "thanh_pho"
+          ]
+        ],
+        "du_doan": [
+          [
+            0,
+            13,
+            "to_dan_pho"
+          ],
+          [
+            15,
+            29,
+            "phuong"
+          ],
+          [
+            31,
+            43,
+            "quan"
+          ],
+          [
+            45,
+            61,
+            "thanh_pho"
+          ],
+          [
+            76,
+            80,
+            "tinh"
+          ]
+        ]
+      }
+    ],
+    "12": [
+      {
+        "id": "B-cu-00181-12",
+        "cau_dau_vao": "191/14 ngõ 18 ngách 17 đường Văn Miếu - Quốc Tử Giám, phường Văn Miếu - Quốc Tử Giams, quận Đống Đa, thành phố Hà Nội nhé",
+        "tham_chieu": [
+          [
+            0,
+            6,
+            "so_nha"
+          ],
+          [
+            7,
+            13,
+            "ngo"
+          ],
+          [
+            14,
+            22,
+            "ngach"
+          ],
+          [
+            23,
+            52,
+            "duong_pho"
+          ],
+          [
+            54,
+            85,
+            "phuong"
+          ],
+          [
+            87,
+            99,
+            "quan"
+          ],
+          [
+            101,
+            117,
+            "thanh_pho"
+          ]
+        ],
+        "du_doan": [
+          [
+            0,
+            6,
+            "so_nha"
+          ],
+          [
+            7,
+            13,
+            "ngo"
+          ],
+          [
+            14,
+            22,
+            "ngach"
+          ],
+          [
+            23,
+            37,
+            "duong_pho"
+          ],
+          [
+            38,
+            52,
+            "phuong"
+          ],
+          [
+            54,
+            85,
+            "phuong"
+          ],
+          [
+            87,
+            99,
+            "quan"
+          ],
+          [
+            101,
+            117,
+            "thanh_pho"
+          ]
+        ]
+      },
+      {
+        "id": "B-cu-22261-12",
+        "cau_dau_vao": "Gửi tới 77/23 đường Hoà Hiệp Trung / phường Hoà Hieepj Trung / thị xã Đông Hòa / tỉnh Phú Yên",
+        "tham_chieu": [
+          [
+            8,
+            13,
+            "so_nha"
+          ],
+          [
+            14,
+            34,
+            "duong_pho"
+          ],
+          [
+            37,
+            60,
+            "phuong"
+          ],
+          [
+            63,
+            78,
+            "thi_xa"
+          ],
+          [
+            81,
+            93,
+            "tinh"
+          ]
+        ],
+        "du_doan": [
+          [
+            8,
+            13,
+            "so_nha"
+          ],
+          [
+            14,
+            28,
+            "duong_pho"
+          ],
+          [
+            29,
+            34,
+            "phuong"
+          ],
+          [
+            37,
+            60,
+            "phuong"
+          ],
+          [
+            63,
+            78,
+            "thi_xa"
+          ],
+          [
+            81,
+            93,
+            "tinh"
+          ]
+        ]
+      },
+      {
+        "id": "B-moi-11948-12",
+        "cau_dau_vao": "thôn Đồi Chè, đặc khu Bạch Long Vix, thành phố Hải Phòng nhé",
+        "tham_chieu": [
+          [
+            0,
+            12,
+            "thon"
+          ],
+          [
+            14,
+            35,
+            "dac_khu"
+          ],
+          [
+            37,
+            56,
+            "thanh_pho"
+          ]
+        ],
+        "du_doan": [
+          [
+            0,
+            12,
+            "thon"
+          ],
+          [
+            14,
+            26,
+            "dac_khu"
+          ],
+          [
+            27,
+            35,
+            "phuong"
+          ],
+          [
+            37,
+            56,
+            "thanh_pho"
+          ]
+        ]
+      }
+    ],
+    "13": [
+      {
+        "id": "B-cu-00001-13",
+        "cau_dau_vao": "242B đường Sông Xanh / phường Phúc Xá, QBa Đìnhtp Hà Nội",
+        "tham_chieu": [
+          [
+            0,
+            4,
+            "so_nha"
+          ],
+          [
+            5,
+            20,
+            "duong_pho"
+          ],
+          [
+            23,
+            37,
+            "phuong"
+          ],
+          [
+            39,
+            47,
+            "quan"
+          ],
+          [
+            47,
+            56,
+            "thanh_pho"
+          ]
+        ],
+        "du_doan": [
+          [
+            0,
+            4,
+            "so_nha"
+          ],
+          [
+            5,
+            20,
+            "duong_pho"
+          ],
+          [
+            23,
+            37,
+            "phuong"
+          ],
+          [
+            39,
+            47,
+            "phuong"
+          ],
+          [
+            47,
+            56,
+            "thanh_pho"
+          ]
+        ]
+      },
+      {
+        "id": "B-cu-00004-13",
+        "cau_dau_vao": "264/24 đường Trúc Bạch / phường Trúc Bạch, QBa Đìnhtp Hà Nội",
+        "tham_chieu": [
+          [
+            0,
+            6,
+            "so_nha"
+          ],
+          [
+            7,
+            22,
+            "duong_pho"
+          ],
+          [
+            25,
+            41,
+            "phuong"
+          ],
+          [
+            43,
+            51,
+            "quan"
+          ],
+          [
+            51,
+            60,
+            "thanh_pho"
+          ]
+        ],
+        "du_doan": [
+          [
+            0,
+            6,
+            "so_nha"
+          ],
+          [
+            7,
+            22,
+            "duong_pho"
+          ],
+          [
+            25,
+            41,
+            "phuong"
+          ],
+          [
+            43,
+            51,
+            "phuong"
+          ],
+          [
+            51,
+            60,
+            "thanh_pho"
+          ]
+        ]
+      },
+      {
+        "id": "B-cu-00006-13",
+        "cau_dau_vao": "tổ dân phố 6 / phường Vĩnh Phúc, QBa Đìnhtp Hà Nội",
+        "tham_chieu": [
+          [
+            0,
+            12,
+            "to_dan_pho"
+          ],
+          [
+            15,
+            31,
+            "phuong"
+          ],
+          [
+            33,
+            41,
+            "quan"
+          ],
+          [
+            41,
+            50,
+            "thanh_pho"
+          ]
+        ],
+        "du_doan": [
+          [
+            0,
+            12,
+            "to_dan_pho"
+          ],
+          [
+            15,
+            31,
+            "phuong"
+          ],
+          [
+            33,
+            43,
+            "phuong"
+          ],
+          [
+            44,
+            50,
+            "thanh_pho"
+          ]
+        ]
+      }
+    ],
+    "14": [
+      {
+        "id": "B-cu-00004-14",
+        "cau_dau_vao": "so264/24 đường Trúc Bạch · Turc Bach · qba dinh · Hà Nội",
+        "tham_chieu": [
+          [
+            0,
+            8,
+            "so_nha"
+          ],
+          [
+            9,
+            24,
+            "duong_pho"
+          ],
+          [
+            27,
+            36,
+            "phuong"
+          ],
+          [
+            39,
+            47,
+            "quan"
+          ],
+          [
+            50,
+            56,
+            "thanh_pho"
+          ]
+        ],
+        "du_doan": [
+          [
+            0,
+            8,
+            "so_nha"
+          ],
+          [
+            9,
+            24,
+            "duong_pho"
+          ],
+          [
+            25,
+            36,
+            "phuong"
+          ],
+          [
+            39,
+            47,
+            "quan"
+          ],
+          [
+            50,
+            56,
+            "thanh_pho"
+          ]
+        ]
+      },
+      {
+        "id": "B-cu-00013-14",
+        "cau_dau_vao": "so126 ngo 2 ngach 7 đường Hưng Phú · Qaun Thanh · qba dinh · Hà Nội",
+        "tham_chieu": [
+          [
+            0,
+            5,
+            "so_nha"
+          ],
+          [
+            6,
+            11,
+            "ngo"
+          ],
+          [
+            12,
+            19,
+            "ngach"
+          ],
+          [
+            20,
+            34,
+            "duong_pho"
+          ],
+          [
+            37,
+            47,
+            "phuong"
+          ],
+          [
+            50,
+            58,
+            "quan"
+          ],
+          [
+            61,
+            67,
+            "thanh_pho"
+          ]
+        ],
+        "du_doan": [
+          [
+            0,
+            5,
+            "so_nha"
+          ],
+          [
+            6,
+            11,
+            "ngo"
+          ],
+          [
+            12,
+            19,
+            "ngach"
+          ],
+          [
+            20,
+            34,
+            "duong_pho"
+          ],
+          [
+            35,
+            47,
+            "phuong"
+          ],
+          [
+            50,
+            58,
+            "quan"
+          ],
+          [
+            61,
+            67,
+            "thanh_pho"
+          ]
+        ]
+      },
+      {
+        "id": "B-cu-00049-14",
+        "cau_dau_vao": "to dan pho 2 · Hnag Dao · qhoan kiem · Hà Nội",
+        "tham_chieu": [
+          [
+            0,
+            12,
+            "to_dan_pho"
+          ],
+          [
+            15,
+            23,
+            "phuong"
+          ],
+          [
+            26,
+            36,
+            "quan"
+          ],
+          [
+            39,
+            45,
+            "thanh_pho"
+          ]
+        ],
+        "du_doan": [
+          [
+            0,
+            12,
+            "to_dan_pho"
+          ],
+          [
+            15,
+            23,
+            "phuong"
+          ],
+          [
+            24,
+            25,
+            "phuong"
+          ],
+          [
+            26,
+            36,
+            "quan"
+          ],
+          [
+            39,
+            45,
+            "thanh_pho"
+          ]
+        ]
+      }
+    ],
+    "15": [
+      {
+        "id": "B-cu-00094-15",
+        "cau_dau_vao": "Nhật Taan số 260 đường Hương Giang Hà Nội quan tay ho",
+        "tham_chieu": [
+          [
+            0,
+            9,
+            "phuong"
+          ],
+          [
+            10,
+            16,
+            "so_nha"
+          ],
+          [
+            17,
+            34,
+            "duong_pho"
+          ],
+          [
+            35,
+            41,
+            "thanh_pho"
+          ],
+          [
+            42,
+            53,
+            "quan"
+          ]
+        ],
+        "du_doan": [
+          [
+            0,
+            9,
+            "thi_tran"
+          ],
+          [
+            10,
+            16,
+            "so_nha"
+          ],
+          [
+            17,
+            34,
+            "duong_pho"
+          ],
+          [
+            35,
+            41,
+            "thanh_pho"
+          ],
+          [
+            42,
+            53,
+            "quan"
+          ]
+        ]
+      },
+      {
+        "id": "B-cu-00148-15",
+        "cau_dau_vao": "Thạch Banf · số 57/27 ngox 22 ngachs 24 đường Bằng Lăng · Hà Nội · quan long bien",
+        "tham_chieu": [
+          [
+            0,
+            10,
+            "phuong"
+          ],
+          [
+            13,
+            21,
+            "so_nha"
+          ],
+          [
+            22,
+            29,
+            "ngo"
+          ],
+          [
+            30,
+            39,
+            "ngach"
+          ],
+          [
+            40,
+            55,
+            "duong_pho"
+          ],
+          [
+            58,
+            64,
+            "thanh_pho"
+          ],
+          [
+            67,
+            81,
+            "quan"
+          ]
+        ],
+        "du_doan": [
+          [
+            0,
+            10,
+            "thi_tran"
+          ],
+          [
+            13,
+            21,
+            "so_nha"
+          ],
+          [
+            22,
+            29,
+            "ngo"
+          ],
+          [
+            30,
+            39,
+            "ngach"
+          ],
+          [
+            40,
+            55,
+            "duong_pho"
+          ],
+          [
+            58,
+            64,
+            "thanh_pho"
+          ],
+          [
+            67,
+            81,
+            "quan"
+          ]
+        ]
+      },
+      {
+        "id": "B-cu-00181-15",
+        "cau_dau_vao": "Văn Miếu - Quốc Tử Giams · số 191/14 ngox 18 ngachs 17 đường Văn Miếu - Quốc Tử Giám · Hà Nội · quan dong da",
+        "tham_chieu": [
+          [
+            0,
+            24,
+            "phuong"
+          ],
+          [
+            27,
+            36,
+            "so_nha"
+          ],
+          [
+            37,
+            44,
+            "ngo"
+          ],
+          [
+            45,
+            54,
+            "ngach"
+          ],
+          [
+            55,
+            84,
+            "duong_pho"
+          ],
+          [
+            87,
+            93,
+            "thanh_pho"
+          ],
+          [
+            96,
+            108,
+            "quan"
+          ]
+        ],
+        "du_doan": [
+          [
+            0,
+            24,
+            "phuong"
+          ],
+          [
+            27,
+            36,
+            "so_nha"
+          ],
+          [
+            37,
+            44,
+            "ngo"
+          ],
+          [
+            45,
+            54,
+            "ngach"
+          ],
+          [
+            55,
+            69,
+            "duong_pho"
+          ],
+          [
+            70,
+            84,
+            "phuong"
+          ],
+          [
+            87,
+            93,
+            "thanh_pho"
+          ],
+          [
+            96,
+            108,
+            "quan"
+          ]
+        ]
+      }
+    ],
+    "16": [
+      {
+        "id": "B-cu-00001-16",
+        "cau_dau_vao": "242B đường Sông Xanh, PX, QBa Đình, Hà Nội",
+        "tham_chieu": [
+          [
+            0,
+            4,
+            "so_nha"
+          ],
+          [
+            5,
+            20,
+            "duong_pho"
+          ],
+          [
+            22,
+            24,
+            "phuong"
+          ],
+          [
+            26,
+            34,
+            "quan"
+          ],
+          [
+            36,
+            42,
+            "thanh_pho"
+          ]
+        ],
+        "du_doan": [
+          [
+            0,
+            4,
+            "so_nha"
+          ],
+          [
+            5,
+            20,
+            "duong_pho"
+          ],
+          [
+            22,
+            24,
+            "phuong"
+          ],
+          [
+            26,
+            34,
+            "phuong"
+          ],
+          [
+            36,
+            42,
+            "thanh_pho"
+          ]
+        ]
+      },
+      {
+        "id": "B-cu-00004-16",
+        "cau_dau_vao": "264/24 đường Trúc Bạch, TB, QBa Đình, Hà Nội",
+        "tham_chieu": [
+          [
+            0,
+            6,
+            "so_nha"
+          ],
+          [
+            7,
+            22,
+            "duong_pho"
+          ],
+          [
+            24,
+            26,
+            "phuong"
+          ],
+          [
+            28,
+            36,
+            "quan"
+          ],
+          [
+            38,
+            44,
+            "thanh_pho"
+          ]
+        ],
+        "du_doan": [
+          [
+            0,
+            6,
+            "so_nha"
+          ],
+          [
+            7,
+            22,
+            "duong_pho"
+          ],
+          [
+            24,
+            26,
+            "phuong"
+          ],
+          [
+            28,
+            36,
+            "phuong"
+          ],
+          [
+            38,
+            44,
+            "thanh_pho"
+          ]
+        ]
+      },
+      {
+        "id": "B-cu-00006-16",
+        "cau_dau_vao": "to dan pho 6 - VP - QBa Đình - Hà Nội",
+        "tham_chieu": [
+          [
+            0,
+            12,
+            "to_dan_pho"
+          ],
+          [
+            15,
+            17,
+            "phuong"
+          ],
+          [
+            20,
+            28,
+            "quan"
+          ],
+          [
+            31,
+            37,
+            "thanh_pho"
+          ]
+        ],
+        "du_doan": [
+          [
+            0,
+            12,
+            "to_dan_pho"
+          ],
+          [
+            15,
+            17,
+            "phuong"
+          ],
+          [
+            20,
+            28,
+            "phuong"
+          ],
+          [
+            31,
+            37,
+            "thanh_pho"
+          ]
+        ]
+      }
+    ],
+    "17": [
+      {
+        "id": "B-cu-00052-17",
+        "cau_dau_vao": "Hàng B0: phòng 506, dãy nhà C, lô 11 - quán Hoàn Kiếm - HN",
+        "tham_chieu": [
+          [
+            0,
+            7,
+            "phuong"
+          ],
+          [
+            9,
+            18,
+            "phong"
+          ],
+          [
+            20,
+            29,
+            "day_nha"
+          ],
+          [
+            31,
+            36,
+            "lo"
+          ],
+          [
+            39,
+            53,
+            "quan"
+          ],
+          [
+            56,
+            58,
+            "thanh_pho"
+          ]
+        ],
+        "du_doan": [
+          [
+            0,
+            7,
+            "tinh"
+          ],
+          [
+            9,
+            18,
+            "phong"
+          ],
+          [
+            20,
+            29,
+            "day_nha"
+          ],
+          [
+            31,
+            36,
+            "lo"
+          ],
+          [
+            39,
+            53,
+            "quan"
+          ],
+          [
+            56,
+            58,
+            "thanh_pho"
+          ]
+        ]
+      },
+      {
+        "id": "B-cu-00112-17",
+        "cau_dau_vao": "căn hộ 1805, tầng 18, tòa nhà A6, Tuhy Khue; quán Tây Hồ, HN",
+        "tham_chieu": [
+          [
+            0,
+            11,
+            "can_ho"
+          ],
+          [
+            13,
+            20,
+            "tang"
+          ],
+          [
+            22,
+            32,
+            "toa_nha"
+          ],
+          [
+            34,
+            43,
+            "phuong"
+          ],
+          [
+            45,
+            56,
+            "quan"
+          ],
+          [
+            58,
+            60,
+            "thanh_pho"
+          ]
+        ],
+        "du_doan": [
+          [
+            0,
+            11,
+            "can_ho"
+          ],
+          [
+            13,
+            20,
+            "tang"
+          ],
+          [
+            22,
+            32,
+            "toa_nha"
+          ],
+          [
+            34,
+            44,
+            "phuong"
+          ],
+          [
+            45,
+            56,
+            "quan"
+          ],
+          [
+            58,
+            60,
+            "thanh_pho"
+          ]
+        ]
+      },
+      {
+        "id": "B-cu-00181-17",
+        "cau_dau_vao": "Văn Miếu - Quốc Tử G1ám | sô 191/14 ng0 18 ng4ch 17 đường Văn Miếu - Quốc Tử Giám | quán Đống Đa, HN",
+        "tham_chieu": [
+          [
+            0,
+            23,
+            "phuong"
+          ],
+          [
+            26,
+            35,
+            "so_nha"
+          ],
+          [
+            36,
+            42,
+            "ngo"
+          ],
+          [
+            43,
+            51,
+            "ngach"
+          ],
+          [
+            52,
+            81,
+            "duong_pho"
+          ],
+          [
+            84,
+            96,
+            "quan"
+          ],
+          [
+            98,
+            100,
+            "thanh_pho"
+          ]
+        ],
+        "du_doan": [
+          [
+            0,
+            23,
+            "phuong"
+          ],
+          [
+            26,
+            35,
+            "so_nha"
+          ],
+          [
+            36,
+            42,
+            "ngo"
+          ],
+          [
+            43,
+            51,
+            "ngach"
+          ],
+          [
+            52,
+            66,
+            "duong_pho"
+          ],
+          [
+            67,
+            81,
+            "phuong"
+          ],
+          [
+            84,
+            96,
+            "quan"
+          ],
+          [
+            98,
+            100,
+            "thanh_pho"
+          ]
+        ]
+      }
+    ],
+    "18": [
+      {
+        "id": "B-cu-00004-18",
+        "cau_dau_vao": "Hà Nội / qba dinh: P.Turc Bach, số 264/24 đường Trúc Bạch",
+        "tham_chieu": [
+          [
+            0,
+            6,
+            "thanh_pho"
+          ],
+          [
+            9,
+            17,
+            "quan"
+          ],
+          [
+            19,
+            30,
+            "phuong"
+          ],
+          [
+            32,
+            41,
+            "so_nha"
+          ],
+          [
+            42,
+            57,
+            "duong_pho"
+          ]
+        ],
+        "du_doan": [
+          [
+            0,
+            6,
+            "thanh_pho"
+          ],
+          [
+            9,
+            30,
+            "phuong"
+          ],
+          [
+            32,
+            41,
+            "so_nha"
+          ],
+          [
+            42,
+            57,
+            "duong_pho"
+          ]
+        ]
+      },
+      {
+        "id": "B-cu-00008-18",
+        "cau_dau_vao": "Hà Nội, qba dinh - số 30A đường Hương Giang, P.Leiu Giai",
+        "tham_chieu": [
+          [
+            0,
+            6,
+            "thanh_pho"
+          ],
+          [
+            8,
+            16,
+            "quan"
+          ],
+          [
+            19,
+            25,
+            "so_nha"
+          ],
+          [
+            26,
+            43,
+            "duong_pho"
+          ],
+          [
+            45,
+            56,
+            "phuong"
+          ]
+        ],
+        "du_doan": [
+          [
+            0,
+            6,
+            "thanh_pho"
+          ],
+          [
+            8,
+            16,
+            "phuong"
+          ],
+          [
+            19,
+            25,
+            "so_nha"
+          ],
+          [
+            26,
+            43,
+            "duong_pho"
+          ],
+          [
+            45,
+            56,
+            "phuong"
+          ]
+        ]
+      },
+      {
+        "id": "B-cu-00013-18",
+        "cau_dau_vao": "Hà Nội / qba dinh: P.Qaun Thanh, số 126 ngo 2 ngach 7 đường Hưng Phú",
+        "tham_chieu": [
+          [
+            0,
+            6,
+            "thanh_pho"
+          ],
+          [
+            9,
+            17,
+            "quan"
+          ],
+          [
+            19,
+            31,
+            "phuong"
+          ],
+          [
+            33,
+            39,
+            "so_nha"
+          ],
+          [
+            40,
+            45,
+            "ngo"
+          ],
+          [
+            46,
+            53,
+            "ngach"
+          ],
+          [
+            54,
+            68,
+            "duong_pho"
+          ]
+        ],
+        "du_doan": [
+          [
+            0,
+            6,
+            "thanh_pho"
+          ],
+          [
+            13,
+            31,
+            "phuong"
+          ],
+          [
+            33,
+            39,
+            "so_nha"
+          ],
+          [
+            40,
+            45,
+            "ngo"
+          ],
+          [
+            46,
+            53,
+            "ngach"
+          ],
+          [
+            54,
+            68,
+            "duong_pho"
+          ]
+        ]
+      }
+    ],
+    "19": [
+      {
+        "id": "B-cu-00001-19",
+        "cau_dau_vao": "Đừng qua phường Liễu Giai nhé shipper, giao giúp mình tới 242B đường Sông Xanh, phường Phúc Xá, quận Ba Đình, thành phố Hà Nội",
+        "tham_chieu": [
+          [
+            9,
+            25,
+            "phuong"
+          ],
+          [
+            58,
+            62,
+            "so_nha"
+          ],
+          [
+            63,
+            78,
+            "duong_pho"
+          ],
+          [
+            80,
+            94,
+            "phuong"
+          ],
+          [
+            96,
+            108,
+            "quan"
+          ],
+          [
+            110,
+            126,
+            "thanh_pho"
+          ]
+        ],
+        "du_doan": [
+          [
+            9,
+            53,
+            "phuong"
+          ],
+          [
+            58,
+            62,
+            "so_nha"
+          ],
+          [
+            63,
+            78,
+            "duong_pho"
+          ],
+          [
+            80,
+            94,
+            "phuong"
+          ],
+          [
+            96,
+            108,
+            "quan"
+          ],
+          [
+            110,
+            126,
+            "thanh_pho"
+          ]
+        ]
+      },
+      {
+        "id": "B-cu-00006-19",
+        "cau_dau_vao": "Đơn này gửi tổ dân phố 6, phường Vĩnh Phúc, quận Ba Đình, thành phố Hà Nội nha, đừng nhầm với phường Đội Cấn",
+        "tham_chieu": [
+          [
+            12,
+            24,
+            "to_dan_pho"
+          ],
+          [
+            26,
+            42,
+            "phuong"
+          ],
+          [
+            44,
+            56,
+            "quan"
+          ],
+          [
+            58,
+            74,
+            "thanh_pho"
+          ],
+          [
+            94,
+            108,
+            "phuong"
+          ]
+        ],
+        "du_doan": [
+          [
+            0,
+            11,
+            "phuong"
+          ],
+          [
+            12,
+            24,
+            "to_dan_pho"
+          ],
+          [
+            26,
+            42,
+            "phuong"
+          ],
+          [
+            44,
+            56,
+            "quan"
+          ],
+          [
+            58,
+            74,
+            "thanh_pho"
+          ],
+          [
+            94,
+            108,
+            "phuong"
+          ]
+        ]
+      },
+      {
+        "id": "B-cu-00007-19",
+        "cau_dau_vao": "Giao về tổ dân phố 13, phường Cống Vị, quận Ba Đình, thành phố Hà Nội, chỗ này không thuộc bên phường Trúc Bạch đâu ạ",
+        "tham_chieu": [
+          [
+            8,
+            21,
+            "to_dan_pho"
+          ],
+          [
+            23,
+            37,
+            "phuong"
+          ],
+          [
+            39,
+            51,
+            "quan"
+          ],
+          [
+            53,
+            69,
+            "thanh_pho"
+          ],
+          [
+            95,
+            111,
+            "phuong"
+          ]
+        ],
+        "du_doan": [
+          [
+            8,
+            21,
+            "to_dan_pho"
+          ],
+          [
+            23,
+            37,
+            "phuong"
+          ],
+          [
+            39,
+            51,
+            "quan"
+          ],
+          [
+            53,
+            69,
+            "thanh_pho"
+          ],
+          [
+            75,
+            94,
+            "thanh_pho"
+          ],
+          [
+            95,
+            117,
+            "phuong"
+          ]
+        ]
+      }
+    ],
+    "20": [
+      {
+        "id": "B-cu-00004-20",
+        "cau_dau_vao": "phường Ba Đình, thành phố Hà Nội là cách ghi mới đang hiện. Không dùng địa chỉ đó nha. Gửi theo địa chỉ cũ: 264/24 đường Trúc Bạch, phường Trúc Bạch, quận Ba Đình, thành phố Hà Nội.",
+        "tham_chieu": [
+          [
+            0,
+            14,
+            "phuong"
+          ],
+          [
+            16,
+            32,
+            "thanh_pho"
+          ],
+          [
+            108,
+            114,
+            "so_nha"
+          ],
+          [
+            115,
+            130,
+            "duong_pho"
+          ],
+          [
+            132,
+            148,
+            "phuong"
+          ],
+          [
+            150,
+            162,
+            "quan"
+          ],
+          [
+            164,
+            180,
+            "thanh_pho"
+          ]
+        ],
+        "du_doan": [
+          [
+            0,
+            14,
+            "phuong"
+          ],
+          [
+            16,
+            32,
+            "thanh_pho"
+          ],
+          [
+            33,
+            58,
+            "thi_xa"
+          ],
+          [
+            108,
+            114,
+            "so_nha"
+          ],
+          [
+            115,
+            130,
+            "duong_pho"
+          ],
+          [
+            132,
+            148,
+            "phuong"
+          ],
+          [
+            150,
+            162,
+            "quan"
+          ],
+          [
+            164,
+            180,
+            "thanh_pho"
+          ]
+        ]
+      },
+      {
+        "id": "B-cu-00007-20",
+        "cau_dau_vao": "phường Giảng Võ, thành phố Hà Nội là cách ghi mới đang hiện. Không dùng địa chỉ đó nha. Gửi theo địa chỉ cũ: tổ dân phố 13, phường Cống Vị, quận Ba Đình, thành phố Hà Nội.",
+        "tham_chieu": [
+          [
+            0,
+            15,
+            "phuong"
+          ],
+          [
+            17,
+            33,
+            "thanh_pho"
+          ],
+          [
+            109,
+            122,
+            "to_dan_pho"
+          ],
+          [
+            124,
+            138,
+            "phuong"
+          ],
+          [
+            140,
+            152,
+            "quan"
+          ],
+          [
+            154,
+            170,
+            "thanh_pho"
+          ]
+        ],
+        "du_doan": [
+          [
+            0,
+            15,
+            "phuong"
+          ],
+          [
+            17,
+            33,
+            "thanh_pho"
+          ],
+          [
+            34,
+            59,
+            "thi_xa"
+          ],
+          [
+            109,
+            122,
+            "to_dan_pho"
+          ],
+          [
+            124,
+            138,
+            "phuong"
+          ],
+          [
+            140,
+            152,
+            "quan"
+          ],
+          [
+            154,
+            170,
+            "thanh_pho"
+          ]
+        ]
+      },
+      {
+        "id": "B-cu-00013-20",
+        "cau_dau_vao": "phường Ba Đình, thành phố Hà Nội là cách ghi mới đang hiện. Không dùng địa chỉ đó nha. Gửi theo địa chỉ cũ: 126 ngõ 2 ngách 7 đường Hưng Phú, phường Quán Thánh, quận Ba Đình, thành phố Hà Nội.",
+        "tham_chieu": [
+          [
+            0,
+            14,
+            "phuong"
+          ],
+          [
+            16,
+            32,
+            "thanh_pho"
+          ],
+          [
+            108,
+            111,
+            "so_nha"
+          ],
+          [
+            112,
+            117,
+            "ngo"
+          ],
+          [
+            118,
+            125,
+            "ngach"
+          ],
+          [
+            126,
+            140,
+            "duong_pho"
+          ],
+          [
+            142,
+            159,
+            "phuong"
+          ],
+          [
+            161,
+            173,
+            "quan"
+          ],
+          [
+            175,
+            191,
+            "thanh_pho"
+          ]
+        ],
+        "du_doan": [
+          [
+            0,
+            14,
+            "phuong"
+          ],
+          [
+            16,
+            32,
+            "thanh_pho"
+          ],
+          [
+            33,
+            58,
+            "thi_xa"
+          ],
+          [
+            108,
+            111,
+            "so_nha"
+          ],
+          [
+            112,
+            117,
+            "ngo"
+          ],
+          [
+            118,
+            125,
+            "ngach"
+          ],
+          [
+            126,
+            140,
+            "duong_pho"
+          ],
+          [
+            142,
+            159,
+            "phuong"
+          ],
+          [
+            161,
+            173,
+            "quan"
+          ],
+          [
+            175,
+            191,
+            "thanh_pho"
+          ]
+        ]
+      }
+    ]
+  }
+}

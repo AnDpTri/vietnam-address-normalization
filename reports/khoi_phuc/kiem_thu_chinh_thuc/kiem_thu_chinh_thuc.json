@@ -1,0 +1,1440 @@
+{
+  "tap": "danh_gia",
+  "sha256_du_lieu": "1804e8b00439c8a22b8dea7ee8191738844a8b6e0038220fe9409134f4656850",
+  "thiet_bi": "cpu",
+  "checkpoint_gan_nhan": "dang_dung.pt",
+  "checkpoint_cham_hanh_chinh": "fold_3",
+  "beam_width": 4,
+  "mau_gioi_han": 0,
+  "giay": 291.34,
+  "toan_bo": {
+    "dem": {
+      "so_cau": 280476,
+      "xac_dinh": 228180,
+      "nhan_dich_khop": 208670,
+      "tham_chieu_xac_dinh": 280028,
+      "hanh_chinh_top_1": 214376,
+      "hanh_chinh_top_3": 215240,
+      "chi_tiet_duoi_xa_khop": 265523,
+      "dia_chi_sach_khop": 212428,
+      "khong_khop": 52296,
+      "tham_chieu_mo_ho": 448,
+      "mo_ho_bao_dung": 0,
+      "mo_ho_co_ung_vien_dung": 393,
+      "mo_ho_du_ung_vien": 390
+    },
+    "ty_le": {
+      "nhan_dich_khop": 0.7439852251173006,
+      "hanh_chinh_top_1": 0.7655520162269487,
+      "hanh_chinh_top_3": 0.7686374219720885,
+      "chi_tiet_duoi_xa_khop": 0.9482016084105875,
+      "dia_chi_sach_khop": 0.7585955690145271,
+      "mo_ho_bao_dung": 0.0,
+      "mo_ho_co_ung_vien_dung": 0.8772321428571429,
+      "mo_ho_du_ung_vien": 0.8705357142857143,
+      "khong_khop": 0.18645445599623497
+    }
+  },
+  "theo_ca": {
+    "00": {
+      "dem": {
+        "so_cau": 13356,
+        "xac_dinh": 13351,
+        "nhan_dich_khop": 13351,
+        "tham_chieu_xac_dinh": 13356,
+        "hanh_chinh_top_1": 13351,
+        "hanh_chinh_top_3": 13351,
+        "chi_tiet_duoi_xa_khop": 13352,
+        "dia_chi_sach_khop": 13351,
+        "khong_khop": 5
+      },
+      "ty_le": {
+        "nhan_dich_khop": 0.9996256364180892,
+        "hanh_chinh_top_1": 0.9996256364180892,
+        "hanh_chinh_top_3": 0.9996256364180892,
+        "chi_tiet_duoi_xa_khop": 0.9997005091344714,
+        "dia_chi_sach_khop": 0.9996256364180892,
+        "mo_ho_bao_dung": null,
+        "mo_ho_co_ung_vien_dung": null,
+        "mo_ho_du_ung_vien": null,
+        "khong_khop": 0.00037436358191075174
+      }
+    },
+    "01": {
+      "dem": {
+        "so_cau": 13356,
+        "xac_dinh": 13353,
+        "nhan_dich_khop": 13353,
+        "tham_chieu_xac_dinh": 13356,
+        "hanh_chinh_top_1": 13353,
+        "hanh_chinh_top_3": 13353,
+        "chi_tiet_duoi_xa_khop": 13354,
+        "dia_chi_sach_khop": 13353,
+        "khong_khop": 3
+      },
+      "ty_le": {
+        "nhan_dich_khop": 0.9997753818508536,
+        "hanh_chinh_top_1": 0.9997753818508536,
+        "hanh_chinh_top_3": 0.9997753818508536,
+        "chi_tiet_duoi_xa_khop": 0.9998502545672358,
+        "dia_chi_sach_khop": 0.9997753818508536,
+        "mo_ho_bao_dung": null,
+        "mo_ho_co_ung_vien_dung": null,
+        "mo_ho_du_ung_vien": null,
+        "khong_khop": 0.00022461814914645105
+      }
+    },
+    "02": {
+      "dem": {
+        "so_cau": 13356,
+        "xac_dinh": 13350,
+        "nhan_dich_khop": 13350,
+        "tham_chieu_xac_dinh": 13356,
+        "hanh_chinh_top_1": 13350,
+        "hanh_chinh_top_3": 13350,
+        "chi_tiet_duoi_xa_khop": 13352,
+        "dia_chi_sach_khop": 13350,
+        "khong_khop": 6
+      },
+      "ty_le": {
+        "nhan_dich_khop": 0.9995507637017071,
+        "hanh_chinh_top_1": 0.9995507637017071,
+        "hanh_chinh_top_3": 0.9995507637017071,
+        "chi_tiet_duoi_xa_khop": 0.9997005091344714,
+        "dia_chi_sach_khop": 0.9995507637017071,
+        "mo_ho_bao_dung": null,
+        "mo_ho_co_ung_vien_dung": null,
+        "mo_ho_du_ung_vien": null,
+        "khong_khop": 0.0004492362982929021
+      }
+    },
+    "03": {
+      "dem": {
+        "so_cau": 13356,
+        "xac_dinh": 12323,
+        "nhan_dich_khop": 7820,
+        "tham_chieu_xac_dinh": 13356,
+        "hanh_chinh_top_1": 8219,
+        "hanh_chinh_top_3": 8230,
+        "chi_tiet_duoi_xa_khop": 12963,
+        "dia_chi_sach_khop": 8187,
+        "khong_khop": 1033
+      },
+      "ty_le": {
+        "nhan_dich_khop": 0.5855046421084157,
+        "hanh_chinh_top_1": 0.6153788559448937,
+        "hanh_chinh_top_3": 0.6162024558250974,
+        "chi_tiet_duoi_xa_khop": 0.9705750224618149,
+        "dia_chi_sach_khop": 0.6129829290206649,
+        "mo_ho_bao_dung": null,
+        "mo_ho_co_ung_vien_dung": null,
+        "mo_ho_du_ung_vien": null,
+        "khong_khop": 0.07734351602276131
+      }
+    },
+    "04": {
+      "dem": {
+        "so_cau": 13356,
+        "xac_dinh": 13332,
+        "nhan_dich_khop": 12574,
+        "tham_chieu_xac_dinh": 13296,
+        "hanh_chinh_top_1": 13247,
+        "hanh_chinh_top_3": 13267,
+        "chi_tiet_duoi_xa_khop": 13288,
+        "dia_chi_sach_khop": 13243,
+        "khong_khop": 24,
+        "tham_chieu_mo_ho": 60,
+        "mo_ho_bao_dung": 0,
+        "mo_ho_co_ung_vien_dung": 60,
+        "mo_ho_du_ung_vien": 60
+      },
+      "ty_le": {
+        "nhan_dich_khop": 0.9414495357891585,
+        "hanh_chinh_top_1": 0.9963146811070999,
+        "hanh_chinh_top_3": 0.9978188929001204,
+        "chi_tiet_duoi_xa_khop": 0.9993983152827918,
+        "dia_chi_sach_khop": 0.9960138387484958,
+        "mo_ho_bao_dung": 0.0,
+        "mo_ho_co_ung_vien_dung": 1.0,
+        "mo_ho_du_ung_vien": 1.0,
+        "khong_khop": 0.0017969451931716084
+      }
+    },
+    "05": {
+      "dem": {
+        "so_cau": 13356,
+        "xac_dinh": 13351,
+        "nhan_dich_khop": 13351,
+        "tham_chieu_xac_dinh": 13356,
+        "hanh_chinh_top_1": 13351,
+        "hanh_chinh_top_3": 13351,
+        "chi_tiet_duoi_xa_khop": 13352,
+        "dia_chi_sach_khop": 13351,
+        "khong_khop": 5
+      },
+      "ty_le": {
+        "nhan_dich_khop": 0.9996256364180892,
+        "hanh_chinh_top_1": 0.9996256364180892,
+        "hanh_chinh_top_3": 0.9996256364180892,
+        "chi_tiet_duoi_xa_khop": 0.9997005091344714,
+        "dia_chi_sach_khop": 0.9996256364180892,
+        "mo_ho_bao_dung": null,
+        "mo_ho_co_ung_vien_dung": null,
+        "mo_ho_du_ung_vien": null,
+        "khong_khop": 0.00037436358191075174
+      }
+    },
+    "06": {
+      "dem": {
+        "so_cau": 13356,
+        "xac_dinh": 13338,
+        "nhan_dich_khop": 13314,
+        "tham_chieu_xac_dinh": 13356,
+        "hanh_chinh_top_1": 13338,
+        "hanh_chinh_top_3": 13338,
+        "chi_tiet_duoi_xa_khop": 13347,
+        "dia_chi_sach_khop": 13336,
+        "khong_khop": 18
+      },
+      "ty_le": {
+        "nhan_dich_khop": 0.9968553459119497,
+        "hanh_chinh_top_1": 0.9986522911051213,
+        "hanh_chinh_top_3": 0.9986522911051213,
+        "chi_tiet_duoi_xa_khop": 0.9993261455525606,
+        "dia_chi_sach_khop": 0.998502545672357,
+        "mo_ho_bao_dung": null,
+        "mo_ho_co_ung_vien_dung": null,
+        "mo_ho_du_ung_vien": null,
+        "khong_khop": 0.0013477088948787063
+      }
+    },
+    "07": {
+      "dem": {
+        "so_cau": 13356,
+        "xac_dinh": 13337,
+        "nhan_dich_khop": 13337,
+        "tham_chieu_xac_dinh": 13356,
+        "hanh_chinh_top_1": 13337,
+        "hanh_chinh_top_3": 13337,
+        "chi_tiet_duoi_xa_khop": 13338,
+        "dia_chi_sach_khop": 13337,
+        "khong_khop": 19
+      },
+      "ty_le": {
+        "nhan_dich_khop": 0.9985774183887391,
+        "hanh_chinh_top_1": 0.9985774183887391,
+        "hanh_chinh_top_3": 0.9985774183887391,
+        "chi_tiet_duoi_xa_khop": 0.9986522911051213,
+        "dia_chi_sach_khop": 0.9985774183887391,
+        "mo_ho_bao_dung": null,
+        "mo_ho_co_ung_vien_dung": null,
+        "mo_ho_du_ung_vien": null,
+        "khong_khop": 0.0014225816112608566
+      }
+    },
+    "08": {
+      "dem": {
+        "so_cau": 13356,
+        "xac_dinh": 13342,
+        "nhan_dich_khop": 13307,
+        "tham_chieu_xac_dinh": 13320,
+        "hanh_chinh_top_1": 13300,
+        "hanh_chinh_top_3": 13306,
+        "chi_tiet_duoi_xa_khop": 13284,
+        "dia_chi_sach_khop": 13278,
+        "tham_chieu_mo_ho": 36,
+        "mo_ho_bao_dung": 0,
+        "mo_ho_co_ung_vien_dung": 36,
+        "mo_ho_du_ung_vien": 36,
+        "khong_khop": 14
+      },
+      "ty_le": {
+        "nhan_dich_khop": 0.9963312368972747,
+        "hanh_chinh_top_1": 0.9984984984984985,
+        "hanh_chinh_top_3": 0.9989489489489489,
+        "chi_tiet_duoi_xa_khop": 0.9972972972972973,
+        "dia_chi_sach_khop": 0.9968468468468469,
+        "mo_ho_bao_dung": 0.0,
+        "mo_ho_co_ung_vien_dung": 1.0,
+        "mo_ho_du_ung_vien": 1.0,
+        "khong_khop": 0.0010482180293501049
+      }
+    },
+    "09": {
+      "dem": {
+        "so_cau": 13356,
+        "xac_dinh": 13352,
+        "nhan_dich_khop": 13352,
+        "tham_chieu_xac_dinh": 13356,
+        "hanh_chinh_top_1": 13352,
+        "hanh_chinh_top_3": 13352,
+        "chi_tiet_duoi_xa_khop": 13353,
+        "dia_chi_sach_khop": 13352,
+        "khong_khop": 4
+      },
+      "ty_le": {
+        "nhan_dich_khop": 0.9997005091344714,
+        "hanh_chinh_top_1": 0.9997005091344714,
+        "hanh_chinh_top_3": 0.9997005091344714,
+        "chi_tiet_duoi_xa_khop": 0.9997753818508536,
+        "dia_chi_sach_khop": 0.9997005091344714,
+        "mo_ho_bao_dung": null,
+        "mo_ho_co_ung_vien_dung": null,
+        "mo_ho_du_ung_vien": null,
+        "khong_khop": 0.0002994908655286014
+      }
+    },
+    "10": {
+      "dem": {
+        "so_cau": 13356,
+        "khong_khop": 12263,
+        "nhan_dich_khop": 0,
+        "tham_chieu_xac_dinh": 13356,
+        "hanh_chinh_top_1": 4,
+        "hanh_chinh_top_3": 4,
+        "chi_tiet_duoi_xa_khop": 13256,
+        "dia_chi_sach_khop": 4,
+        "xac_dinh": 1093
+      },
+      "ty_le": {
+        "nhan_dich_khop": 0.0,
+        "hanh_chinh_top_1": 0.0002994908655286014,
+        "hanh_chinh_top_3": 0.0002994908655286014,
+        "chi_tiet_duoi_xa_khop": 0.992512728361785,
+        "dia_chi_sach_khop": 0.0002994908655286014,
+        "mo_ho_bao_dung": null,
+        "mo_ho_co_ung_vien_dung": null,
+        "mo_ho_du_ung_vien": null,
+        "khong_khop": 0.9181641209943097
+      }
+    },
+    "11": {
+      "dem": {
+        "so_cau": 13356,
+        "xac_dinh": 7038,
+        "nhan_dich_khop": 6742,
+        "tham_chieu_xac_dinh": 13356,
+        "hanh_chinh_top_1": 6721,
+        "hanh_chinh_top_3": 6742,
+        "chi_tiet_duoi_xa_khop": 13353,
+        "dia_chi_sach_khop": 6721,
+        "khong_khop": 6318
+      },
+      "ty_le": {
+        "nhan_dich_khop": 0.5047918538484576,
+        "hanh_chinh_top_1": 0.5032195268044325,
+        "hanh_chinh_top_3": 0.5047918538484576,
+        "chi_tiet_duoi_xa_khop": 0.9997753818508536,
+        "dia_chi_sach_khop": 0.5032195268044325,
+        "mo_ho_bao_dung": null,
+        "mo_ho_co_ung_vien_dung": null,
+        "mo_ho_du_ung_vien": null,
+        "khong_khop": 0.47304582210242585
+      }
+    },
+    "12": {
+      "dem": {
+        "so_cau": 13356,
+        "xac_dinh": 13353,
+        "nhan_dich_khop": 13353,
+        "tham_chieu_xac_dinh": 13356,
+        "hanh_chinh_top_1": 13306,
+        "hanh_chinh_top_3": 13352,
+        "chi_tiet_duoi_xa_khop": 13354,
+        "dia_chi_sach_khop": 13306,
+        "khong_khop": 3
+      },
+      "ty_le": {
+        "nhan_dich_khop": 0.9997753818508536,
+        "hanh_chinh_top_1": 0.9962563641808925,
+        "hanh_chinh_top_3": 0.9997005091344714,
+        "chi_tiet_duoi_xa_khop": 0.9998502545672358,
+        "dia_chi_sach_khop": 0.9962563641808925,
+        "mo_ho_bao_dung": null,
+        "mo_ho_co_ung_vien_dung": null,
+        "mo_ho_du_ung_vien": null,
+        "khong_khop": 0.00022461814914645105
+      }
+    },
+    "13": {
+      "dem": {
+        "so_cau": 13356,
+        "khong_khop": 1217,
+        "nhan_dich_khop": 9598,
+        "tham_chieu_xac_dinh": 13356,
+        "hanh_chinh_top_1": 10628,
+        "hanh_chinh_top_3": 10639,
+        "chi_tiet_duoi_xa_khop": 12306,
+        "dia_chi_sach_khop": 10628,
+        "xac_dinh": 12139
+      },
+      "ty_le": {
+        "nhan_dich_khop": 0.718628331835879,
+        "hanh_chinh_top_1": 0.7957472297094939,
+        "hanh_chinh_top_3": 0.7965708295896975,
+        "chi_tiet_duoi_xa_khop": 0.9213836477987422,
+        "dia_chi_sach_khop": 0.7957472297094939,
+        "mo_ho_bao_dung": null,
+        "mo_ho_co_ung_vien_dung": null,
+        "mo_ho_du_ung_vien": null,
+        "khong_khop": 0.09112009583707698
+      }
+    },
+    "14": {
+      "dem": {
+        "so_cau": 13356,
+        "khong_khop": 1302,
+        "nhan_dich_khop": 9610,
+        "tham_chieu_xac_dinh": 13248,
+        "hanh_chinh_top_1": 11007,
+        "hanh_chinh_top_3": 11196,
+        "chi_tiet_duoi_xa_khop": 13197,
+        "dia_chi_sach_khop": 10992,
+        "xac_dinh": 12054,
+        "tham_chieu_mo_ho": 108,
+        "mo_ho_bao_dung": 0,
+        "mo_ho_co_ung_vien_dung": 83,
+        "mo_ho_du_ung_vien": 81
+      },
+      "ty_le": {
+        "nhan_dich_khop": 0.7195268044324649,
+        "hanh_chinh_top_1": 0.8308423913043478,
+        "hanh_chinh_top_3": 0.845108695652174,
+        "chi_tiet_duoi_xa_khop": 0.9961503623188406,
+        "dia_chi_sach_khop": 0.8297101449275363,
+        "mo_ho_bao_dung": 0.0,
+        "mo_ho_co_ung_vien_dung": 0.7685185185185185,
+        "mo_ho_du_ung_vien": 0.75,
+        "khong_khop": 0.09748427672955975
+      }
+    },
+    "15": {
+      "dem": {
+        "so_cau": 13356,
+        "xac_dinh": 13124,
+        "nhan_dich_khop": 12418,
+        "tham_chieu_xac_dinh": 13320,
+        "hanh_chinh_top_1": 12981,
+        "hanh_chinh_top_3": 13048,
+        "chi_tiet_duoi_xa_khop": 11422,
+        "dia_chi_sach_khop": 11146,
+        "tham_chieu_mo_ho": 36,
+        "mo_ho_bao_dung": 0,
+        "mo_ho_co_ung_vien_dung": 35,
+        "mo_ho_du_ung_vien": 35,
+        "khong_khop": 232
+      },
+      "ty_le": {
+        "nhan_dich_khop": 0.929769392033543,
+        "hanh_chinh_top_1": 0.9745495495495495,
+        "hanh_chinh_top_3": 0.9795795795795795,
+        "chi_tiet_duoi_xa_khop": 0.8575075075075075,
+        "dia_chi_sach_khop": 0.8367867867867868,
+        "mo_ho_bao_dung": 0.0,
+        "mo_ho_co_ung_vien_dung": 0.9722222222222222,
+        "mo_ho_du_ung_vien": 0.9722222222222222,
+        "khong_khop": 0.01737047020065888
+      }
+    },
+    "16": {
+      "dem": {
+        "so_cau": 13356,
+        "khong_khop": 2018,
+        "nhan_dich_khop": 10126,
+        "tham_chieu_xac_dinh": 13296,
+        "hanh_chinh_top_1": 10583,
+        "hanh_chinh_top_3": 10772,
+        "chi_tiet_duoi_xa_khop": 13118,
+        "dia_chi_sach_khop": 10583,
+        "xac_dinh": 11338,
+        "tham_chieu_mo_ho": 60,
+        "mo_ho_bao_dung": 0,
+        "mo_ho_co_ung_vien_dung": 54,
+        "mo_ho_du_ung_vien": 54
+      },
+      "ty_le": {
+        "nhan_dich_khop": 0.7581611260856543,
+        "hanh_chinh_top_1": 0.795953670276775,
+        "hanh_chinh_top_3": 0.8101684717208183,
+        "chi_tiet_duoi_xa_khop": 0.9866125150421179,
+        "dia_chi_sach_khop": 0.795953670276775,
+        "mo_ho_bao_dung": 0.0,
+        "mo_ho_co_ung_vien_dung": 0.9,
+        "mo_ho_du_ung_vien": 0.9,
+        "khong_khop": 0.1510931416591794
+      }
+    },
+    "17": {
+      "dem": {
+        "so_cau": 13356,
+        "xac_dinh": 13194,
+        "nhan_dich_khop": 12462,
+        "tham_chieu_xac_dinh": 13268,
+        "hanh_chinh_top_1": 13080,
+        "hanh_chinh_top_3": 13105,
+        "chi_tiet_duoi_xa_khop": 13240,
+        "dia_chi_sach_khop": 13080,
+        "khong_khop": 162,
+        "tham_chieu_mo_ho": 88,
+        "mo_ho_bao_dung": 0,
+        "mo_ho_co_ung_vien_dung": 88,
+        "mo_ho_du_ung_vien": 88
+      },
+      "ty_le": {
+        "nhan_dich_khop": 0.9330637915543576,
+        "hanh_chinh_top_1": 0.9858305697919807,
+        "hanh_chinh_top_3": 0.9877148025324088,
+        "chi_tiet_duoi_xa_khop": 0.9978896593307205,
+        "dia_chi_sach_khop": 0.9858305697919807,
+        "mo_ho_bao_dung": 0.0,
+        "mo_ho_co_ung_vien_dung": 1.0,
+        "mo_ho_du_ung_vien": 1.0,
+        "khong_khop": 0.012129380053908356
+      }
+    },
+    "18": {
+      "dem": {
+        "so_cau": 13356,
+        "khong_khop": 4840,
+        "nhan_dich_khop": 7252,
+        "tham_chieu_xac_dinh": 13296,
+        "hanh_chinh_top_1": 7831,
+        "hanh_chinh_top_3": 8051,
+        "chi_tiet_duoi_xa_khop": 13077,
+        "dia_chi_sach_khop": 7830,
+        "xac_dinh": 8516,
+        "tham_chieu_mo_ho": 60,
+        "mo_ho_bao_dung": 0,
+        "mo_ho_co_ung_vien_dung": 37,
+        "mo_ho_du_ung_vien": 36
+      },
+      "ty_le": {
+        "nhan_dich_khop": 0.5429769392033543,
+        "hanh_chinh_top_1": 0.58897412755716,
+        "hanh_chinh_top_3": 0.6055204572803851,
+        "chi_tiet_duoi_xa_khop": 0.983528880866426,
+        "dia_chi_sach_khop": 0.5888989169675091,
+        "mo_ho_bao_dung": 0.0,
+        "mo_ho_co_ung_vien_dung": 0.6166666666666667,
+        "mo_ho_du_ung_vien": 0.6,
+        "khong_khop": 0.36238394728960766
+      }
+    },
+    "19": {
+      "dem": {
+        "so_cau": 13356,
+        "khong_khop": 13341,
+        "nhan_dich_khop": 0,
+        "tham_chieu_xac_dinh": 13356,
+        "hanh_chinh_top_1": 0,
+        "hanh_chinh_top_3": 0,
+        "chi_tiet_duoi_xa_khop": 9424,
+        "dia_chi_sach_khop": 0,
+        "xac_dinh": 15
+      },
+      "ty_le": {
+        "nhan_dich_khop": 0.0,
+        "hanh_chinh_top_1": 0.0,
+        "hanh_chinh_top_3": 0.0,
+        "chi_tiet_duoi_xa_khop": 0.7056004791853848,
+        "dia_chi_sach_khop": 0.0,
+        "mo_ho_bao_dung": null,
+        "mo_ho_co_ung_vien_dung": null,
+        "mo_ho_du_ung_vien": null,
+        "khong_khop": 0.9988769092542678
+      }
+    },
+    "20": {
+      "dem": {
+        "so_cau": 13356,
+        "xac_dinh": 3887,
+        "nhan_dich_khop": 0,
+        "tham_chieu_xac_dinh": 13356,
+        "hanh_chinh_top_1": 37,
+        "hanh_chinh_top_3": 96,
+        "chi_tiet_duoi_xa_khop": 6793,
+        "dia_chi_sach_khop": 0,
+        "khong_khop": 9469
+      },
+      "ty_le": {
+        "nhan_dich_khop": 0.0,
+        "hanh_chinh_top_1": 0.002770290506139563,
+        "hanh_chinh_top_3": 0.0071877807726864335,
+        "chi_tiet_duoi_xa_khop": 0.5086103623839473,
+        "dia_chi_sach_khop": 0.0,
+        "mo_ho_bao_dung": null,
+        "mo_ho_co_ung_vien_dung": null,
+        "mo_ho_du_ung_vien": null,
+        "khong_khop": 0.7089697514225816
+      }
+    }
+  },
+  "theo_moc": {
+    "cu": {
+      "dem": {
+        "so_cau": 210735,
+        "xac_dinh": 168163,
+        "nhan_dich_khop": 151909,
+        "tham_chieu_xac_dinh": 210369,
+        "hanh_chinh_top_1": 157133,
+        "hanh_chinh_top_3": 157651,
+        "chi_tiet_duoi_xa_khop": 199012,
+        "dia_chi_sach_khop": 155678,
+        "khong_khop": 42572,
+        "tham_chieu_mo_ho": 366,
+        "mo_ho_bao_dung": 0,
+        "mo_ho_co_ung_vien_dung": 314,
+        "mo_ho_du_ung_vien": 311
+      },
+      "ty_le": {
+        "nhan_dich_khop": 0.720853204261276,
+        "hanh_chinh_top_1": 0.7469399008409033,
+        "hanh_chinh_top_3": 0.7494022408244561,
+        "chi_tiet_duoi_xa_khop": 0.9460139088934206,
+        "dia_chi_sach_khop": 0.7400234825473335,
+        "mo_ho_bao_dung": 0.0,
+        "mo_ho_co_ung_vien_dung": 0.8579234972677595,
+        "mo_ho_du_ung_vien": 0.8497267759562842,
+        "khong_khop": 0.20201675089567467
+      }
+    },
+    "moi": {
+      "dem": {
+        "so_cau": 69741,
+        "xac_dinh": 60017,
+        "nhan_dich_khop": 56761,
+        "tham_chieu_xac_dinh": 69659,
+        "hanh_chinh_top_1": 57243,
+        "hanh_chinh_top_3": 57589,
+        "chi_tiet_duoi_xa_khop": 66511,
+        "dia_chi_sach_khop": 56750,
+        "khong_khop": 9724,
+        "tham_chieu_mo_ho": 82,
+        "mo_ho_bao_dung": 0,
+        "mo_ho_co_ung_vien_dung": 79,
+        "mo_ho_du_ung_vien": 79
+      },
+      "ty_le": {
+        "nhan_dich_khop": 0.8138827949126052,
+        "hanh_chinh_top_1": 0.8217602894098394,
+        "hanh_chinh_top_3": 0.8267273432004479,
+        "chi_tiet_duoi_xa_khop": 0.9548084238935385,
+        "dia_chi_sach_khop": 0.8146829555405619,
+        "mo_ho_bao_dung": 0.0,
+        "mo_ho_co_ung_vien_dung": 0.9634146341463414,
+        "mo_ho_du_ung_vien": 0.9634146341463414,
+        "khong_khop": 0.13943017737055677
+      }
+    }
+  },
+  "vi_du_sai": {
+    "00": [
+      {
+        "id": "B-cu-00181-00",
+        "dau_vao": "191/14, ngõ 18, ngách 17, đường Văn Miếu - Quốc Tử Giám, phường Văn Miếu - Quốc Tử Giám, quận Đống Đa, thành phố Hà Nội",
+        "tham_chieu": "191/14, ngõ 18, ngách 17, đường Văn Miếu - Quốc Tử Giám, phường Văn Miếu - Quốc Tử Giám, quận Đống Đa, thành phố Hà Nội",
+        "du_doan": null,
+        "trang_thai": "khong_khop",
+        "tuyen": null
+      },
+      {
+        "id": "B-cu-22261-00",
+        "dau_vao": "77/23, đường Hoà Hiệp Trung, phường Hoà Hiệp Trung, thị xã Đông Hòa, tỉnh Phú Yên",
+        "tham_chieu": "77/23, đường Hoà Hiệp Trung, phường Hoà Hiệp Trung, thị xã Đông Hòa, tỉnh Phú Yên",
+        "du_doan": null,
+        "trang_thai": "khong_khop",
+        "tuyen": null
+      },
+      {
+        "id": "B-cu-25552-00",
+        "dau_vao": "241, đường Dương Minh Châu, thị trấn Dương Minh Châu, huyện Dương Minh Châu, tỉnh Tây Ninh",
+        "tham_chieu": "241, đường Dương Minh Châu, thị trấn Dương Minh Châu, huyện Dương Minh Châu, tỉnh Tây Ninh",
+        "du_doan": null,
+        "trang_thai": "khong_khop",
+        "tuyen": null
+      },
+      {
+        "id": "B-cu-27439-00",
+        "dau_vao": "156C, hẻm 19, đường Bình Hưng Hoà A, phường Bình Hưng Hoà A, quận Bình Tân, thành phố Hồ Chí Minh",
+        "tham_chieu": "156C, hẻm 19, đường Bình Hưng Hoà A, phường Bình Hưng Hoà A, quận Bình Tân, thành phố Hồ Chí Minh",
+        "du_doan": null,
+        "trang_thai": "khong_khop",
+        "tuyen": null
+      }
+    ],
+    "01": [
+      {
+        "id": "B-cu-00181-01",
+        "dau_vao": "191/14 ngõ 18 ngách 17 đường Văn Miếu - Quốc Tử Giám / phường văn miếu - quốc tử giám / quận đống đa / thành phố hà nội",
+        "tham_chieu": "191/14, ngõ 18, ngách 17, đường Văn Miếu - Quốc Tử Giám, phường Văn Miếu - Quốc Tử Giám, quận Đống Đa, thành phố Hà Nội",
+        "du_doan": null,
+        "trang_thai": "khong_khop",
+        "tuyen": null
+      },
+      {
+        "id": "B-cu-22261-01",
+        "dau_vao": "77/23 đường Hoà Hiệp Trung - phường hoà hiệp trung thị xã đông hòa tỉnh phú yên",
+        "tham_chieu": "77/23, đường Hoà Hiệp Trung, phường Hoà Hiệp Trung, thị xã Đông Hòa, tỉnh Phú Yên",
+        "du_doan": null,
+        "trang_thai": "khong_khop",
+        "tuyen": null
+      },
+      {
+        "id": "B-moi-11948-01",
+        "dau_vao": "thôn Đồi Chè / đặc khu bạch long vĩ / thành phố hải phòng",
+        "tham_chieu": "thôn Đồi Chè, đặc khu Bạch Long Vĩ, thành phố Hải Phòng",
+        "du_doan": null,
+        "trang_thai": "khong_khop",
+        "tuyen": null
+      }
+    ],
+    "02": [
+      {
+        "id": "B-cu-00181-02",
+        "dau_vao": "191/14, ngõ 18, ngách 17, đường Văn Miếu - Quốc Tử Giám, PHƯỜNG VĂN MIẾU - QUỐC TỬ GIÁM - QUẬN ĐỐNG ĐA - THÀNH PHỐ HÀ NỘI",
+        "tham_chieu": "191/14, ngõ 18, ngách 17, đường Văn Miếu - Quốc Tử Giám, phường Văn Miếu - Quốc Tử Giám, quận Đống Đa, thành phố Hà Nội",
+        "du_doan": null,
+        "trang_thai": "khong_khop",
+        "tuyen": null
+      },
+      {
+        "id": "B-cu-21688-02",
+        "dau_vao": "57/10, kiệt 9, đường Tăng Bạt Hổ | THỊ TRẤN TĂNG BẠT HỔ | HUYỆN HOÀI ÂN | TỈNH BÌNH ĐỊNH",
+        "tham_chieu": "57/10, kiệt 9, đường Tăng Bạt Hổ, thị trấn Tăng Bạt Hổ, huyện Hoài Ân, tỉnh Bình Định",
+        "du_doan": null,
+        "trang_thai": "khong_khop",
+        "tuyen": null
+      },
+      {
+        "id": "B-cu-22261-02",
+        "dau_vao": "77/23, đường Hoà Hiệp Trung, PHƯỜNG HOÀ HIỆP TRUNG - THỊ XÃ ĐÔNG HÒA - TỈNH PHÚ YÊN",
+        "tham_chieu": "77/23, đường Hoà Hiệp Trung, phường Hoà Hiệp Trung, thị xã Đông Hòa, tỉnh Phú Yên",
+        "du_doan": null,
+        "trang_thai": "khong_khop",
+        "tuyen": null
+      },
+      {
+        "id": "B-cu-27439-02",
+        "dau_vao": "156C, hẻm 19, đường Bình Hưng Hoà A, PHƯỜNG BÌNH HƯNG HOÀ A - QUẬN BÌNH TÂN - THÀNH PHỐ HỒ CHÍ MINH",
+        "tham_chieu": "156C, hẻm 19, đường Bình Hưng Hoà A, phường Bình Hưng Hoà A, quận Bình Tân, thành phố Hồ Chí Minh",
+        "du_doan": null,
+        "trang_thai": "khong_khop",
+        "tuyen": null
+      }
+    ],
+    "03": [
+      {
+        "id": "B-cu-00490-03",
+        "dau_vao": "xóm 1 x Kim Nỗ/h Đông Anh/tp Hà Nội",
+        "tham_chieu": "xóm 1, xã Kim Nỗ, huyện Đông Anh, thành phố Hà Nội",
+        "du_doan": "xóm 1, xã Đông Anh, thành phố Hà Nội",
+        "trang_thai": "xac_dinh",
+        "tuyen": {
+          "tinh": "01",
+          "xa": "00454"
+        }
+      },
+      {
+        "id": "B-cu-00388-03",
+        "dau_vao": "xóm 28 - x Nam Sơn h Sóc Sơn tp Hà Nội",
+        "tham_chieu": "xóm 28, xã Nam Sơn, huyện Sóc Sơn, thành phố Hà Nội",
+        "du_doan": "xóm 28, xã Sóc Sơn, thành phố Hà Nội",
+        "trang_thai": "xac_dinh",
+        "tuyen": {
+          "tinh": "01",
+          "xa": "00376"
+        }
+      },
+      {
+        "id": "B-cu-00517-03",
+        "dau_vao": "xóm 21 - x Tàm Xá h Đông Anh tp Hà Nội",
+        "tham_chieu": "xóm 21, xã Tàm Xá, huyện Đông Anh, thành phố Hà Nội",
+        "du_doan": "xóm 21, xã Đông Anh, thành phố Hà Nội",
+        "trang_thai": "xac_dinh",
+        "tuyen": {
+          "tinh": "01",
+          "xa": "00454"
+        }
+      },
+      {
+        "id": "B-cu-00523-03",
+        "dau_vao": "xóm 20 x Đông Hội/h Đông Anh/tp Hà Nội",
+        "tham_chieu": "xóm 20, xã Đông Hội, huyện Đông Anh, thành phố Hà Nội",
+        "du_doan": "xóm 20, xã Đông Anh, thành phố Hà Nội",
+        "trang_thai": "xac_dinh",
+        "tuyen": {
+          "tinh": "01",
+          "xa": "00454"
+        }
+      }
+    ],
+    "04": [
+      {
+        "id": "B-cu-00400-04",
+        "dau_vao": "xóm 15 · xa phu linh · huyen soc son · thanh pho ha noi",
+        "tham_chieu": "xóm 15, xã Phù Linh, huyện Sóc Sơn, thành phố Hà Nội",
+        "du_doan": "xóm 15, xã Phù Lỗ, huyện Sóc Sơn, thành phố Hà Nội",
+        "trang_thai": "xac_dinh",
+        "tuyen": {
+          "tinh": "01",
+          "huyen": "016",
+          "xa": "00448"
+        }
+      },
+      {
+        "id": "B-cu-00181-04",
+        "dau_vao": "191/14, ngõ 18, ngách 17, đường Văn Miếu - Quốc Tử Giám · phuong van mieu - quoc tu giam · quan dong da · thanh pho ha noi",
+        "tham_chieu": "191/14, ngõ 18, ngách 17, đường Văn Miếu - Quốc Tử Giám, phường Văn Miếu - Quốc Tử Giám, quận Đống Đa, thành phố Hà Nội",
+        "du_doan": null,
+        "trang_thai": "khong_khop",
+        "tuyen": null
+      },
+      {
+        "id": "B-cu-03544-04",
+        "dau_vao": "xóm An Lạc, thôn Đông Hòa / xa nam cuoi / huyen sin ho / tinh lai chau",
+        "tham_chieu": "xóm An Lạc, thôn Đông Hòa, xã Nậm Cuổi, huyện Sìn Hồ, tỉnh Lai Châu",
+        "du_doan": "xóm An Lạc, thôn Đông Hòa, xã Nậm Cha, huyện Sìn Hồ, tỉnh Lai Châu",
+        "trang_thai": "xac_dinh",
+        "tuyen": {
+          "tinh": "12",
+          "huyen": "108",
+          "xa": "03526"
+        }
+      },
+      {
+        "id": "B-cu-03748-04",
+        "dau_vao": "xóm Đồng Tâm, thôn Phổng Ly · xa phong ly · huyen thuan chau · tinh son la",
+        "tham_chieu": "xóm Đồng Tâm, thôn Phổng Ly, xã Phổng Ly, huyện Thuận Châu, tỉnh Sơn La",
+        "du_doan": "xóm Đồng Tâm, thôn Phổng Ly ·, xã Phổng Ly, huyện Thuận Châu, tỉnh Sơn La",
+        "trang_thai": "xac_dinh",
+        "tuyen": {
+          "tinh": "14",
+          "huyen": "119",
+          "xa": "03748"
+        }
+      }
+    ],
+    "05": [
+      {
+        "id": "B-cu-00181-05",
+        "dau_vao": "191/14 ngõ 18 ngách 17 đường Văn Miếu - Quốc Tử Giám / phường Văn Miếu - Quốc Tử Giám, quận Đống Đa, thành phố Hà Nội",
+        "tham_chieu": "191/14, ngõ 18, ngách 17, đường Văn Miếu - Quốc Tử Giám, phường Văn Miếu - Quốc Tử Giám, quận Đống Đa, thành phố Hà Nội",
+        "du_doan": null,
+        "trang_thai": "khong_khop",
+        "tuyen": null
+      },
+      {
+        "id": "B-cu-21688-05",
+        "dau_vao": "57/10 kiệt 9 đường Tăng Bạt Hổ - thị trấn Tăng Bạt Hổ / huyện Hoài Ân - tỉnh Bình Định",
+        "tham_chieu": "57/10, kiệt 9, đường Tăng Bạt Hổ, thị trấn Tăng Bạt Hổ, huyện Hoài Ân, tỉnh Bình Định",
+        "du_doan": null,
+        "trang_thai": "khong_khop",
+        "tuyen": null
+      },
+      {
+        "id": "B-cu-22261-05",
+        "dau_vao": "77/23 đường Hoà Hiệp Trung / phường Hoà Hiệp Trung, thị xã Đông Hòa, tỉnh Phú Yên",
+        "tham_chieu": "77/23, đường Hoà Hiệp Trung, phường Hoà Hiệp Trung, thị xã Đông Hòa, tỉnh Phú Yên",
+        "du_doan": null,
+        "trang_thai": "khong_khop",
+        "tuyen": null
+      },
+      {
+        "id": "B-cu-27439-05",
+        "dau_vao": "156C hẻm 19 đường Bình Hưng Hoà A - phường Bình Hưng Hoà A / quận Bình Tân - thành phố Hồ Chí Minh",
+        "tham_chieu": "156C, hẻm 19, đường Bình Hưng Hoà A, phường Bình Hưng Hoà A, quận Bình Tân, thành phố Hồ Chí Minh",
+        "du_doan": null,
+        "trang_thai": "khong_khop",
+        "tuyen": null
+      }
+    ],
+    "06": [
+      {
+        "id": "B-cu-00181-06",
+        "dau_vao": "thành phố Hà Nội / quận Đống Đa / phường Văn Miếu - Quốc Tử Giám / 191/14 ngõ 18 ngách 17 đường Văn Miếu - Quốc Tử Giám",
+        "tham_chieu": "191/14, ngõ 18, ngách 17, đường Văn Miếu - Quốc Tử Giám, phường Văn Miếu - Quốc Tử Giám, quận Đống Đa, thành phố Hà Nội",
+        "du_doan": null,
+        "trang_thai": "khong_khop",
+        "tuyen": null
+      },
+      {
+        "id": "B-cu-03046-06",
+        "dau_vao": "tỉnh Lào Cai · thị xã Sa Pa · xã Bản Hồ · làng Đồng Bưng",
+        "tham_chieu": "làng Đồng Bưng, xã Bản Hồ, thị xã Sa Pa, tỉnh Lào Cai",
+        "du_doan": null,
+        "trang_thai": "khong_khop",
+        "tuyen": null
+      },
+      {
+        "id": "B-cu-11542-06",
+        "dau_vao": "thành phố Hải Phòng / thành phố Thuỷ Nguyên / phường Nam Triệu Giang / 248C ngõ 3 ngách 21 đường Nam Triệu Giang",
+        "tham_chieu": "248C, ngõ 3, ngách 21, đường Nam Triệu Giang, phường Nam Triệu Giang, thành phố Thuỷ Nguyên, thành phố Hải Phòng",
+        "du_doan": null,
+        "trang_thai": "khong_khop",
+        "tuyen": null
+      },
+      {
+        "id": "B-cu-18008-06",
+        "dau_vao": "tỉnh Nghệ An · huyện Hưng Nguyên · xã Hưng Yên Bắc · làng Hưng Yên Bắc",
+        "tham_chieu": "làng Hưng Yên Bắc, xã Hưng Yên Bắc, huyện Hưng Nguyên, tỉnh Nghệ An",
+        "du_doan": null,
+        "trang_thai": "khong_khop",
+        "tuyen": null
+      }
+    ],
+    "07": [
+      {
+        "id": "B-cu-00181-07",
+        "dau_vao": "phường Văn Miếu - Quốc Tử Giám (191/14 ngõ 18 ngách 17 đường Văn Miếu - Quốc Tử Giám), quận Đống Đa, thành phố Hà Nội",
+        "tham_chieu": "191/14, ngõ 18, ngách 17, đường Văn Miếu - Quốc Tử Giám, phường Văn Miếu - Quốc Tử Giám, quận Đống Đa, thành phố Hà Nội",
+        "du_doan": null,
+        "trang_thai": "khong_khop",
+        "tuyen": null
+      },
+      {
+        "id": "B-cu-12055-07",
+        "dau_vao": "xã Nguyễn Văn Linh - làng Nguyễn Văn Linh - huyện Yên Mỹ - tỉnh Hưng Yên",
+        "tham_chieu": "làng Nguyễn Văn Linh, xã Nguyễn Văn Linh, huyện Yên Mỹ, tỉnh Hưng Yên",
+        "du_doan": null,
+        "trang_thai": "khong_khop",
+        "tuyen": null
+      },
+      {
+        "id": "B-cu-12103-07",
+        "dau_vao": "phường Bần Yên Nhân - 247 đường Bần Yên Nhân, thị xã Mỹ Hào - tỉnh Hưng Yên",
+        "tham_chieu": "247, đường Bần Yên Nhân, phường Bần Yên Nhân, thị xã Mỹ Hào, tỉnh Hưng Yên",
+        "du_doan": null,
+        "trang_thai": "khong_khop",
+        "tuyen": null
+      },
+      {
+        "id": "B-cu-12916-07",
+        "dau_vao": "xã Dương Hồng Thủy (thôn Dương Hồng Thủy), huyện Thái Thụy, tỉnh Thái Bình",
+        "tham_chieu": "thôn Dương Hồng Thủy, xã Dương Hồng Thủy, huyện Thái Thụy, tỉnh Thái Bình",
+        "du_doan": null,
+        "trang_thai": "khong_khop",
+        "tuyen": null
+      }
+    ],
+    "08": [
+      {
+        "id": "B-cu-00181-08",
+        "dau_vao": "191/14, ngõ 18, ngách 17, đường Văn Miếu - Quốc Tử Giám, Văn Miếu - Quốc Tử Giám - quận Đống Đa, Hà Nội",
+        "tham_chieu": "191/14, ngõ 18, ngách 17, đường Văn Miếu - Quốc Tử Giám, phường Văn Miếu - Quốc Tử Giám, quận Đống Đa, thành phố Hà Nội",
+        "du_doan": null,
+        "trang_thai": "khong_khop",
+        "tuyen": null
+      },
+      {
+        "id": "B-cu-03158-08",
+        "dau_vao": "xóm 30 Leng Su Sìn huyện Mường Nhé, Điện Biên",
+        "tham_chieu": "xóm 30, xã Leng Su Sìn, huyện Mường Nhé, tỉnh Điện Biên",
+        "du_doan": "xóm 30 Leng, xã Leng Su Sìn, huyện Mường Nhé, tỉnh Điện Biên",
+        "trang_thai": "xac_dinh",
+        "tuyen": {
+          "tinh": "11",
+          "huyen": "096",
+          "xa": "03158"
+        }
+      },
+      {
+        "id": "B-cu-03565-08",
+        "dau_vao": "làng Tông Qua Lìn Tông Qua Lìn huyện Phong Thổ, Lai Châu",
+        "tham_chieu": "làng Tông Qua Lìn, xã Tông Qua Lìn, huyện Phong Thổ, tỉnh Lai Châu",
+        "du_doan": "làng Tông Qua, xã Tông Qua Lìn, huyện Phong Thổ, tỉnh Lai Châu",
+        "trang_thai": "xac_dinh",
+        "tuyen": {
+          "tinh": "12",
+          "huyen": "109",
+          "xa": "03565"
+        }
+      },
+      {
+        "id": "B-cu-05611-08",
+        "dau_vao": "30/21, đường Đu Đu huyện Phú Lương, Thái Nguyên",
+        "tham_chieu": "30/21, đường Đu, thị trấn Đu, huyện Phú Lương, tỉnh Thái Nguyên",
+        "du_doan": null,
+        "trang_thai": "khong_khop",
+        "tuyen": null
+      }
+    ],
+    "09": [
+      {
+        "id": "B-cu-00181-09",
+        "dau_vao": "191/14, ngõ 18, ngách 17, đường Văn Miếu - Quốc Tử Giám / Phường: Văn Miếu - Quốc Tử Giám / Quận: Đống Đa / Thành phố: Hà Nội",
+        "tham_chieu": "191/14, ngõ 18, ngách 17, đường Văn Miếu - Quốc Tử Giám, phường Văn Miếu - Quốc Tử Giám, quận Đống Đa, thành phố Hà Nội",
+        "du_doan": null,
+        "trang_thai": "khong_khop",
+        "tuyen": null
+      },
+      {
+        "id": "B-cu-22261-09",
+        "dau_vao": "77/23, đường Hoà Hiệp Trung - Phường: Hoà Hiệp Trung - Thị xã: Đông Hòa - Tỉnh: Phú Yên",
+        "tham_chieu": "77/23, đường Hoà Hiệp Trung, phường Hoà Hiệp Trung, thị xã Đông Hòa, tỉnh Phú Yên",
+        "du_doan": null,
+        "trang_thai": "khong_khop",
+        "tuyen": null
+      },
+      {
+        "id": "B-cu-27439-09",
+        "dau_vao": "156C, hẻm 19, đường Bình Hưng Hoà A / Phường: Bình Hưng Hoà A / Quận: Bình Tân / Thành phố: Hồ Chí Minh",
+        "tham_chieu": "156C, hẻm 19, đường Bình Hưng Hoà A, phường Bình Hưng Hoà A, quận Bình Tân, thành phố Hồ Chí Minh",
+        "du_doan": null,
+        "trang_thai": "khong_khop",
+        "tuyen": null
+      },
+      {
+        "id": "B-moi-11948-09",
+        "dau_vao": "thôn Đồi Chè - Đặc khu: Bạch Long Vĩ - Thành phố: Hải Phòng",
+        "tham_chieu": "thôn Đồi Chè, đặc khu Bạch Long Vĩ, thành phố Hải Phòng",
+        "du_doan": null,
+        "trang_thai": "khong_khop",
+        "tuyen": null
+      }
+    ],
+    "10": [
+      {
+        "id": "B-cu-00490-10",
+        "dau_vao": "xóm 1, xã Kim Nỗ, huyện Đông Anh, thành phố Hà Nội (alo trc khi toi)",
+        "tham_chieu": "xóm 1, xã Kim Nỗ, huyện Đông Anh, thành phố Hà Nội",
+        "du_doan": null,
+        "trang_thai": "khong_khop",
+        "tuyen": null
+      },
+      {
+        "id": "B-cu-00400-10",
+        "dau_vao": "xóm 15, xã Phù Linh, huyện Sóc Sơn, thành phố Hà Nội (alo trc khi toi)",
+        "tham_chieu": "xóm 15, xã Phù Linh, huyện Sóc Sơn, thành phố Hà Nội",
+        "du_doan": null,
+        "trang_thai": "khong_khop",
+        "tuyen": null
+      },
+      {
+        "id": "B-cu-00427-10",
+        "dau_vao": "xóm 28, xã Mai Đình, huyện Sóc Sơn, thành phố Hà Nội (alo trc khi toi)",
+        "tham_chieu": "xóm 28, xã Mai Đình, huyện Sóc Sơn, thành phố Hà Nội",
+        "du_doan": null,
+        "trang_thai": "khong_khop",
+        "tuyen": null
+      },
+      {
+        "id": "B-cu-00679-10",
+        "dau_vao": "xóm 27, xã Đại áng, huyện Thanh Trì, thành phố Hà Nội (alo trc khi toi)",
+        "tham_chieu": "xóm 27, xã Đại áng, huyện Thanh Trì, thành phố Hà Nội",
+        "du_doan": null,
+        "trang_thai": "khong_khop",
+        "tuyen": null
+      }
+    ],
+    "11": [
+      {
+        "id": "B-cu-00400-11",
+        "dau_vao": "xóm 15, xã Pùh Linh, huyện Sóc Sơn, thành phố Hà Nội, tới nơi nhắn mình.",
+        "tham_chieu": "xóm 15, xã Phù Linh, huyện Sóc Sơn, thành phố Hà Nội",
+        "du_doan": null,
+        "trang_thai": "khong_khop",
+        "tuyen": null
+      },
+      {
+        "id": "B-cu-00427-11",
+        "dau_vao": "xóm 28, xã Mia Đình, huyện Sóc Sơn, thành phố Hà Nội, tới nơi nhắn mình.",
+        "tham_chieu": "xóm 28, xã Mai Đình, huyện Sóc Sơn, thành phố Hà Nội",
+        "du_doan": null,
+        "trang_thai": "khong_khop",
+        "tuyen": null
+      },
+      {
+        "id": "B-cu-00460-11",
+        "dau_vao": "xóm 11, xã Tuhỵ Lâm, huyện Đông Anh, thành phố Hà Nội, tới nơi nhắn mình.",
+        "tham_chieu": "xóm 11, xã Thuỵ Lâm, huyện Đông Anh, thành phố Hà Nội",
+        "du_doan": null,
+        "trang_thai": "khong_khop",
+        "tuyen": null
+      },
+      {
+        "id": "B-cu-00469-11",
+        "dau_vao": "xóm 26, xã Nma Hồng, huyện Đông Anh, thành phố Hà Nội, tới nơi nhắn mình.",
+        "tham_chieu": "xóm 26, xã Nam Hồng, huyện Đông Anh, thành phố Hà Nội",
+        "du_doan": null,
+        "trang_thai": "khong_khop",
+        "tuyen": null
+      }
+    ],
+    "12": [
+      {
+        "id": "B-cu-00181-12",
+        "dau_vao": "191/14 ngõ 18 ngách 17 đường Văn Miếu - Quốc Tử Giám, phường Văn Miếu - Quốc Tử Giams, quận Đống Đa, thành phố Hà Nội nhé",
+        "tham_chieu": "191/14, ngõ 18, ngách 17, đường Văn Miếu - Quốc Tử Giám, phường Văn Miếu - Quốc Tử Giám, quận Đống Đa, thành phố Hà Nội",
+        "du_doan": null,
+        "trang_thai": "khong_khop",
+        "tuyen": null
+      },
+      {
+        "id": "B-cu-03787-12",
+        "dau_vao": "xóm Cửa Đình, thôn Bờ Rạch, xã Chiềng Paacs, huyện Thuận Châu, tỉnh Sơn La nhé",
+        "tham_chieu": "xóm Cửa Đình, thôn Bờ Rạch, xã Chiềng Pấc, huyện Thuận Châu, tỉnh Sơn La",
+        "du_doan": "xóm Cửa Đình, thôn Bờ Rạch, xã Chiềng Pha, huyện Thuận Châu, tỉnh Sơn La",
+        "trang_thai": "xac_dinh",
+        "tuyen": {
+          "tinh": "14",
+          "huyen": "119",
+          "xa": "03730"
+        }
+      },
+      {
+        "id": "B-cu-12505-12",
+        "dau_vao": "Gửi tới xóm 16 / xã Quỳnh Hoongf / huyện Quỳnh Phụ / tỉnh Thái Bình",
+        "tham_chieu": "xóm 16, xã Quỳnh Hồng, huyện Quỳnh Phụ, tỉnh Thái Bình",
+        "du_doan": "xóm 16, xã Quỳnh Hoàng, huyện Quỳnh Phụ, tỉnh Thái Bình",
+        "trang_thai": "xac_dinh",
+        "tuyen": {
+          "tinh": "34",
+          "huyen": "338",
+          "xa": "12493"
+        }
+      },
+      {
+        "id": "B-cu-13993-12",
+        "dau_vao": "thôn Suối Mơ, xã Nam Hoongf, huyện Nam Trực, tỉnh Nam Định nhé",
+        "tham_chieu": "thôn Suối Mơ, xã Nam Hồng, huyện Nam Trực, tỉnh Nam Định",
+        "du_doan": "thôn Suối Mơ, xã Nam Hoa, huyện Nam Trực, tỉnh Nam Định",
+        "trang_thai": "xac_dinh",
+        "tuyen": {
+          "tinh": "36",
+          "huyen": "362",
+          "xa": "13999"
+        }
+      }
+    ],
+    "13": [
+      {
+        "id": "B-cu-00490-13",
+        "dau_vao": "xóm 1 / xã Kim Nỗ, h Đông Anhtp Hà Nội",
+        "tham_chieu": "xóm 1, xã Kim Nỗ, huyện Đông Anh, thành phố Hà Nội",
+        "du_doan": null,
+        "trang_thai": "khong_khop",
+        "tuyen": null
+      },
+      {
+        "id": "B-cu-00388-13",
+        "dau_vao": "xóm 28 / xã Nam Sơn, h Sóc Sơntp Hà Nội",
+        "tham_chieu": "xóm 28, xã Nam Sơn, huyện Sóc Sơn, thành phố Hà Nội",
+        "du_doan": "xóm 28, sóc h Sóc Sơntp, xã Nam Phù, thành phố Hà Nội",
+        "trang_thai": "xac_dinh",
+        "tuyen": {
+          "tinh": "01",
+          "xa": "00685"
+        }
+      },
+      {
+        "id": "B-cu-00400-13",
+        "dau_vao": "xóm 15 / xã Phù Linh, h Sóc Sơntp Hà Nội",
+        "tham_chieu": "xóm 15, xã Phù Linh, huyện Sóc Sơn, thành phố Hà Nội",
+        "du_doan": "xóm 15, sóc h Sóc Sơntp, phường Phú Lương, thành phố Hà Nội",
+        "trang_thai": "xac_dinh",
+        "tuyen": {
+          "tinh": "01",
+          "xa": "09568"
+        }
+      },
+      {
+        "id": "B-cu-00412-13",
+        "dau_vao": "xóm 8 / xã Hiền Ninh, h Sóc Sơntp Hà Nội",
+        "tham_chieu": "xóm 8, xã Hiền Ninh, huyện Sóc Sơn, thành phố Hà Nội",
+        "du_doan": "xóm 8, sóc h Sóc Sơntp, xã Hồng Vân, thành phố Hà Nội",
+        "trang_thai": "xac_dinh",
+        "tuyen": {
+          "tinh": "01",
+          "xa": "10210"
+        }
+      }
+    ],
+    "14": [
+      {
+        "id": "B-cu-00490-14",
+        "dau_vao": "xom 1 · Kmi No · h dong anh · Hà Nội",
+        "tham_chieu": "xóm 1, xã Kim Nỗ, huyện Đông Anh, thành phố Hà Nội",
+        "du_doan": null,
+        "trang_thai": "khong_khop",
+        "tuyen": null
+      },
+      {
+        "id": "B-cu-00412-14",
+        "dau_vao": "xom 8 · Hein Ninh · h soc son · Hà Nội",
+        "tham_chieu": "xóm 8, xã Hiền Ninh, huyện Sóc Sơn, thành phố Hà Nội",
+        "du_doan": "xóm 8, sóc son ·, phường Yên Nghĩa, thành phố Hà Nội",
+        "trang_thai": "xac_dinh",
+        "tuyen": {
+          "tinh": "01",
+          "xa": "09562"
+        }
+      },
+      {
+        "id": "B-cu-00427-14",
+        "dau_vao": "xom 28 · Mia Dinh · h soc son · Hà Nội",
+        "tham_chieu": "xóm 28, xã Mai Đình, huyện Sóc Sơn, thành phố Hà Nội",
+        "du_doan": "xóm 28, sóc son ·, xã Mỹ Đức, thành phố Hà Nội",
+        "trang_thai": "xac_dinh",
+        "tuyen": {
+          "tinh": "01",
+          "xa": "10441"
+        }
+      },
+      {
+        "id": "B-cu-00499-14",
+        "dau_vao": "xom 10 · Dia Mach · h dong anh · Hà Nội",
+        "tham_chieu": "xóm 10, xã Đại Mạch, huyện Đông Anh, thành phố Hà Nội",
+        "du_doan": null,
+        "trang_thai": "khong_khop",
+        "tuyen": null
+      }
+    ],
+    "15": [
+      {
+        "id": "B-cu-00181-15",
+        "dau_vao": "Văn Miếu - Quốc Tử Giams · số 191/14 ngox 18 ngachs 17 đường Văn Miếu - Quốc Tử Giám · Hà Nội · quan dong da",
+        "tham_chieu": "191/14, ngõ 18, ngách 17, đường Văn Miếu - Quốc Tử Giám, phường Văn Miếu - Quốc Tử Giám, quận Đống Đa, thành phố Hà Nội",
+        "du_doan": null,
+        "trang_thai": "khong_khop",
+        "tuyen": null
+      },
+      {
+        "id": "B-cu-01147-15",
+        "dau_vao": "Nà Chif · làng Cửa Đình · Hà Giang · huyen xin man",
+        "tham_chieu": "làng Cửa Đình, xã Nà Chì, huyện Xín Mần, tỉnh Hà Giang",
+        "du_doan": "làng Cửa Đình, xã Chí Cà, huyện Xín Mần, tỉnh Hà Giang",
+        "trang_thai": "xac_dinh",
+        "tuyen": {
+          "tinh": "02",
+          "huyen": "033",
+          "xa": "01105"
+        }
+      },
+      {
+        "id": "B-cu-01144-15",
+        "dau_vao": "Quảng Nguyeen | bản Quảng Nguyên | Hà Giang | huyen xin man",
+        "tham_chieu": "bản Quảng Nguyên, xã Quảng Nguyên, huyện Xín Mần, tỉnh Hà Giang",
+        "du_doan": null,
+        "trang_thai": "khong_khop",
+        "tuyen": null
+      },
+      {
+        "id": "B-cu-02020-15",
+        "dau_vao": "Bằng Lungx | số 115C đường Thăng Long | Bắc Kạn | huyen cho don",
+        "tham_chieu": "115C, đường Thăng Long, thị trấn Bằng Lũng, huyện Chợ Đồn, tỉnh Bắc Kạn",
+        "du_doan": "115C, đường Thăng Long, xã Bằng Lãng, huyện Chợ Đồn, tỉnh Bắc Kạn",
+        "trang_thai": "xac_dinh",
+        "tuyen": {
+          "tinh": "06",
+          "huyen": "064",
+          "xa": "02065"
+        }
+      }
+    ],
+    "16": [
+      {
+        "id": "B-cu-00490-16",
+        "dau_vao": "xom 1, KN, h Đông Anh, Hà Nội",
+        "tham_chieu": "xóm 1, xã Kim Nỗ, huyện Đông Anh, thành phố Hà Nội",
+        "du_doan": null,
+        "trang_thai": "khong_khop",
+        "tuyen": null
+      },
+      {
+        "id": "B-cu-00460-16",
+        "dau_vao": "xom 11, TL, h Đông Anh, Hà Nội",
+        "tham_chieu": "xóm 11, xã Thuỵ Lâm, huyện Đông Anh, thành phố Hà Nội",
+        "du_doan": null,
+        "trang_thai": "khong_khop",
+        "tuyen": null
+      },
+      {
+        "id": "B-cu-00412-16",
+        "dau_vao": "xom 8 - HN / h Sóc Sơn / Hà Nội",
+        "tham_chieu": "xóm 8, xã Hiền Ninh, huyện Sóc Sơn, thành phố Hà Nội",
+        "du_doan": "xóm 8, phường Hà Cầu, quận Hà Đông, thành phố Hà Nội",
+        "trang_thai": "xac_dinh",
+        "tuyen": {
+          "tinh": "01",
+          "huyen": "268",
+          "xa": "09556"
+        }
+      },
+      {
+        "id": "B-cu-00388-16",
+        "dau_vao": "xom 28 - NS - h Sóc Sơn - Hà Nội",
+        "tham_chieu": "xóm 28, xã Nam Sơn, huyện Sóc Sơn, thành phố Hà Nội",
+        "du_doan": null,
+        "trang_thai": "khong_khop",
+        "tuyen": null
+      }
+    ],
+    "17": [
+      {
+        "id": "B-cu-00280-17",
+        "dau_vao": "Đồng T4m: tổ dân ph0 11 - quán Hai Bà Trưng - HN",
+        "tham_chieu": "tổ dân phố 11, phường Đồng Tâm, quận Hai Bà Trưng, thành phố Hà Nội",
+        "du_doan": null,
+        "trang_thai": "khong_khop",
+        "tuyen": null
+      },
+      {
+        "id": "B-cu-00052-17",
+        "dau_vao": "Hàng B0: phòng 506, dãy nhà C, lô 11 - quán Hoàn Kiếm - HN",
+        "tham_chieu": "phòng 506, dãy nhà C, lô 11, phường Hàng Bồ, quận Hoàn Kiếm, thành phố Hà Nội",
+        "du_doan": null,
+        "trang_thai": "khong_khop",
+        "tuyen": null
+      },
+      {
+        "id": "B-cu-00208-17",
+        "dau_vao": "Nam Đ0ng: căn hộ 302, tầng 3, tòa nhà B7 - quán Đống Đa - HN",
+        "tham_chieu": "căn hộ 302, tầng 3, tòa nhà B7, phường Nam Đồng, quận Đống Đa, thành phố Hà Nội",
+        "du_doan": null,
+        "trang_thai": "khong_khop",
+        "tuyen": null
+      },
+      {
+        "id": "B-cu-00181-17",
+        "dau_vao": "Văn Miếu - Quốc Tử G1ám | sô 191/14 ng0 18 ng4ch 17 đường Văn Miếu - Quốc Tử Giám | quán Đống Đa, HN",
+        "tham_chieu": "191/14, ngõ 18, ngách 17, đường Văn Miếu - Quốc Tử Giám, phường Văn Miếu - Quốc Tử Giám, quận Đống Đa, thành phố Hà Nội",
+        "du_doan": null,
+        "trang_thai": "khong_khop",
+        "tuyen": null
+      }
+    ],
+    "18": [
+      {
+        "id": "B-cu-00490-18",
+        "dau_vao": "Hà Nội, h dong anh - xom 1, x Kmi No",
+        "tham_chieu": "xóm 1, xã Kim Nỗ, huyện Đông Anh, thành phố Hà Nội",
+        "du_doan": null,
+        "trang_thai": "khong_khop",
+        "tuyen": null
+      },
+      {
+        "id": "B-cu-00388-18",
+        "dau_vao": "Hà Nội / h soc son: x Nma Son, xom 28",
+        "tham_chieu": "xóm 28, xã Nam Sơn, huyện Sóc Sơn, thành phố Hà Nội",
+        "du_doan": "sóc son, xóm 28, xã Sóc Sơn, thành phố Hà Nội",
+        "trang_thai": "xac_dinh",
+        "tuyen": {
+          "tinh": "01",
+          "xa": "00376"
+        }
+      },
+      {
+        "id": "B-cu-00400-18",
+        "dau_vao": "Hà Nội, h soc son - xom 15, x Puh Linh",
+        "tham_chieu": "xóm 15, xã Phù Linh, huyện Sóc Sơn, thành phố Hà Nội",
+        "du_doan": "sóc son, xóm 15, xã Mê Linh, thành phố Hà Nội",
+        "trang_thai": "xac_dinh",
+        "tuyen": {
+          "tinh": "01",
+          "xa": "09022"
+        }
+      },
+      {
+        "id": "B-cu-00412-18",
+        "dau_vao": "Hà Nội, h soc son - xom 8, x Hein Ninh",
+        "tham_chieu": "xóm 8, xã Hiền Ninh, huyện Sóc Sơn, thành phố Hà Nội",
+        "du_doan": "sóc son, xóm 8, phường Yên Nghĩa, thành phố Hà Nội",
+        "trang_thai": "xac_dinh",
+        "tuyen": {
+          "tinh": "01",
+          "xa": "09562"
+        }
+      }
+    ],
+    "19": [
+      {
+        "id": "B-cu-00388-19",
+        "dau_vao": "Đơn này gửi xóm 28, xã Nam Sơn, huyện Sóc Sơn, thành phố Hà Nội nha, đừng nhầm với xã Hồng Kỳ",
+        "tham_chieu": "xóm 28, xã Nam Sơn, huyện Sóc Sơn, thành phố Hà Nội",
+        "du_doan": null,
+        "trang_thai": "khong_khop",
+        "tuyen": null
+      },
+      {
+        "id": "B-cu-00679-19",
+        "dau_vao": "Đơn này gửi xóm 27, xã Đại áng, huyện Thanh Trì, thành phố Hà Nội nha, đừng nhầm với xã Đông Mỹ",
+        "tham_chieu": "xóm 27, xã Đại áng, huyện Thanh Trì, thành phố Hà Nội",
+        "du_doan": null,
+        "trang_thai": "khong_khop",
+        "tuyen": null
+      },
+      {
+        "id": "B-cu-00400-19",
+        "dau_vao": "Đơn này gửi xóm 15, xã Phù Linh, huyện Sóc Sơn, thành phố Hà Nội nha, đừng nhầm với xã Tiên Dược",
+        "tham_chieu": "xóm 15, xã Phù Linh, huyện Sóc Sơn, thành phố Hà Nội",
+        "du_doan": null,
+        "trang_thai": "khong_khop",
+        "tuyen": null
+      },
+      {
+        "id": "B-cu-00523-19",
+        "dau_vao": "Đơn này gửi xóm 20, xã Đông Hội, huyện Đông Anh, thành phố Hà Nội nha, đừng nhầm với xã Bắc Hồng",
+        "tham_chieu": "xóm 20, xã Đông Hội, huyện Đông Anh, thành phố Hà Nội",
+        "du_doan": null,
+        "trang_thai": "khong_khop",
+        "tuyen": null
+      }
+    ],
+    "20": [
+      {
+        "id": "B-cu-00400-20",
+        "dau_vao": "xã Sóc Sơn, thành phố Hà Nội là cách ghi mới đang hiện. Không dùng địa chỉ đó nha. Gửi theo địa chỉ cũ: xóm 15, xã Phù Linh, huyện Sóc Sơn, thành phố Hà Nội.",
+        "tham_chieu": "xóm 15, xã Phù Linh, huyện Sóc Sơn, thành phố Hà Nội",
+        "du_doan": "phường Phúc Diễn, quận Bắc Từ Liêm, thành phố Hà Nội",
+        "trang_thai": "xac_dinh",
+        "tuyen": {
+          "tinh": "01",
+          "huyen": "021",
+          "xa": "00620"
+        }
+      },
+      {
+        "id": "B-cu-00412-20",
+        "dau_vao": "xã Nội Bài, thành phố Hà Nội là cách ghi mới đang hiện. Không dùng địa chỉ đó nha. Gửi theo địa chỉ cũ: xóm 8, xã Hiền Ninh, huyện Sóc Sơn, thành phố Hà Nội.",
+        "tham_chieu": "xóm 8, xã Hiền Ninh, huyện Sóc Sơn, thành phố Hà Nội",
+        "du_doan": "phường Cổ Nhuế 2, quận Bắc Từ Liêm, thành phố Hà Nội",
+        "trang_thai": "xac_dinh",
+        "tuyen": {
+          "tinh": "01",
+          "huyen": "021",
+          "xa": "00617"
+        }
+      },
+      {
+        "id": "B-cu-00427-20",
+        "dau_vao": "xã Sóc Sơn, thành phố Hà Nội là cách ghi mới đang hiện. Không dùng địa chỉ đó nha. Gửi theo địa chỉ cũ: xóm 28, xã Mai Đình, huyện Sóc Sơn, thành phố Hà Nội.",
+        "tham_chieu": "xóm 28, xã Mai Đình, huyện Sóc Sơn, thành phố Hà Nội",
+        "du_doan": "phường Phúc Diễn, quận Bắc Từ Liêm, thành phố Hà Nội",
+        "trang_thai": "xac_dinh",
+        "tuyen": {
+          "tinh": "01",
+          "huyen": "021",
+          "xa": "00620"
+        }
+      },
+      {
+        "id": "B-cu-00484-20",
+        "dau_vao": "xã Thư Lâm, thành phố Hà Nội là dòng mới em gửi trước. Đừng chép dòng đó. Chỗ cần lấy là địa chỉ cũ: xóm 14 / xã Liên Hà / huyện Đông Anh / thành phố Hà Nội.",
+        "tham_chieu": "xóm 14, xã Liên Hà, huyện Đông Anh, thành phố Hà Nội",
+        "du_doan": null,
+        "trang_thai": "khong_khop",
+        "tuyen": null
+      }
+    ]
+  },
+  "bo_du_lieu": "kiem_thu_chinh_thuc",
+  "so_tien_trinh": 3,
+  "sha256_checkpoint": {
+    "gan_nhan": "1b159e5c984be11ca2485f17e9a18696312bef7f137f26ea4215d3a8005938e5",
+    "cham_cu_tinh": "ed1b30d8abd4917a51bbb37858fbb635f29377e3801cfe4a5a20fae41ce21aca",
+    "cham_cu_huyen": "85faa4a27c439382f6f316ac6572ee7d3d00855666abe58b2c7e7cce594ce030",
+    "cham_cu_xa": "9ce71d920b94ee1a38f79ff2128454e564998b8a8798e9d4f6342a6a790fe391",
+    "cham_moi_tinh": "305336064f962e8b5fdf1904264dd510af3ec29b0c2a2a8b66e131d59e7c7247",
+    "cham_moi_xa": "6483f9ae8af06669ef8ace69f6d0ba8330d3055cd33c54ecf59b101ac4f1bf09"
+  }
+}

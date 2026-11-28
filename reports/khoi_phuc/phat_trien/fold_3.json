@@ -1,0 +1,1318 @@
+{
+  "tap": "fold_3",
+  "sha256_du_lieu": "40d9784a85c520cae438b6a833382f9cae5a7bf3884aed5151c8a746ad0d9f86",
+  "thiet_bi": "cpu",
+  "checkpoint_gan_nhan": "fold_3/best.pt",
+  "checkpoint_cham_hanh_chinh": "fold_3",
+  "beam_width": 4,
+  "mau_gioi_han": 0,
+  "giay": 225.92,
+  "toan_bo": {
+    "dem": {
+      "so_cau": 84147,
+      "xac_dinh": 84093,
+      "nhan_dich_khop": 83765,
+      "tham_chieu_xac_dinh": 84022,
+      "hanh_chinh_top_1": 83688,
+      "hanh_chinh_top_3": 83944,
+      "chi_tiet_duoi_xa_khop": 83422,
+      "dia_chi_sach_khop": 83124,
+      "khong_khop": 54,
+      "tham_chieu_mo_ho": 125,
+      "mo_ho_bao_dung": 0,
+      "mo_ho_co_ung_vien_dung": 125,
+      "mo_ho_du_ung_vien": 125
+    },
+    "ty_le": {
+      "nhan_dich_khop": 0.9954603253829608,
+      "hanh_chinh_top_1": 0.9960248506343576,
+      "hanh_chinh_top_3": 0.9990716717050296,
+      "chi_tiet_duoi_xa_khop": 0.9928590131156125,
+      "dia_chi_sach_khop": 0.9893123229630335,
+      "mo_ho_bao_dung": 0.0,
+      "mo_ho_co_ung_vien_dung": 1.0,
+      "mo_ho_du_ung_vien": 1.0,
+      "khong_khop": 0.0006417341081678492
+    }
+  },
+  "theo_ca": {
+    "00": {
+      "dem": {
+        "so_cau": 4007,
+        "xac_dinh": 4005,
+        "nhan_dich_khop": 4005,
+        "tham_chieu_xac_dinh": 4007,
+        "hanh_chinh_top_1": 4005,
+        "hanh_chinh_top_3": 4005,
+        "chi_tiet_duoi_xa_khop": 4006,
+        "dia_chi_sach_khop": 4005,
+        "khong_khop": 2
+      },
+      "ty_le": {
+        "nhan_dich_khop": 0.999500873471425,
+        "hanh_chinh_top_1": 0.999500873471425,
+        "hanh_chinh_top_3": 0.999500873471425,
+        "chi_tiet_duoi_xa_khop": 0.9997504367357125,
+        "dia_chi_sach_khop": 0.999500873471425,
+        "mo_ho_bao_dung": null,
+        "mo_ho_co_ung_vien_dung": null,
+        "mo_ho_du_ung_vien": null,
+        "khong_khop": 0.0004991265285749938
+      }
+    },
+    "01": {
+      "dem": {
+        "so_cau": 4007,
+        "xac_dinh": 4006,
+        "nhan_dich_khop": 4006,
+        "tham_chieu_xac_dinh": 4007,
+        "hanh_chinh_top_1": 4006,
+        "hanh_chinh_top_3": 4006,
+        "chi_tiet_duoi_xa_khop": 4007,
+        "dia_chi_sach_khop": 4006,
+        "khong_khop": 1
+      },
+      "ty_le": {
+        "nhan_dich_khop": 0.9997504367357125,
+        "hanh_chinh_top_1": 0.9997504367357125,
+        "hanh_chinh_top_3": 0.9997504367357125,
+        "chi_tiet_duoi_xa_khop": 1.0,
+        "dia_chi_sach_khop": 0.9997504367357125,
+        "mo_ho_bao_dung": null,
+        "mo_ho_co_ung_vien_dung": null,
+        "mo_ho_du_ung_vien": null,
+        "khong_khop": 0.0002495632642874969
+      }
+    },
+    "02": {
+      "dem": {
+        "so_cau": 4007,
+        "xac_dinh": 4005,
+        "nhan_dich_khop": 4005,
+        "tham_chieu_xac_dinh": 4007,
+        "hanh_chinh_top_1": 4005,
+        "hanh_chinh_top_3": 4005,
+        "chi_tiet_duoi_xa_khop": 4006,
+        "dia_chi_sach_khop": 4005,
+        "khong_khop": 2
+      },
+      "ty_le": {
+        "nhan_dich_khop": 0.999500873471425,
+        "hanh_chinh_top_1": 0.999500873471425,
+        "hanh_chinh_top_3": 0.999500873471425,
+        "chi_tiet_duoi_xa_khop": 0.9997504367357125,
+        "dia_chi_sach_khop": 0.999500873471425,
+        "mo_ho_bao_dung": null,
+        "mo_ho_co_ung_vien_dung": null,
+        "mo_ho_du_ung_vien": null,
+        "khong_khop": 0.0004991265285749938
+      }
+    },
+    "03": {
+      "dem": {
+        "so_cau": 4007,
+        "xac_dinh": 4003,
+        "nhan_dich_khop": 4003,
+        "tham_chieu_xac_dinh": 4007,
+        "hanh_chinh_top_1": 4001,
+        "hanh_chinh_top_3": 4003,
+        "chi_tiet_duoi_xa_khop": 4005,
+        "dia_chi_sach_khop": 4001,
+        "khong_khop": 4
+      },
+      "ty_le": {
+        "nhan_dich_khop": 0.99900174694285,
+        "hanh_chinh_top_1": 0.9985026204142751,
+        "hanh_chinh_top_3": 0.99900174694285,
+        "chi_tiet_duoi_xa_khop": 0.999500873471425,
+        "dia_chi_sach_khop": 0.9985026204142751,
+        "mo_ho_bao_dung": null,
+        "mo_ho_co_ung_vien_dung": null,
+        "mo_ho_du_ung_vien": null,
+        "khong_khop": 0.0009982530571499876
+      }
+    },
+    "04": {
+      "dem": {
+        "so_cau": 4007,
+        "xac_dinh": 4005,
+        "nhan_dich_khop": 4005,
+        "tham_chieu_xac_dinh": 3996,
+        "hanh_chinh_top_1": 3983,
+        "hanh_chinh_top_3": 3993,
+        "chi_tiet_duoi_xa_khop": 3995,
+        "dia_chi_sach_khop": 3983,
+        "tham_chieu_mo_ho": 11,
+        "mo_ho_bao_dung": 0,
+        "mo_ho_co_ung_vien_dung": 11,
+        "mo_ho_du_ung_vien": 11,
+        "khong_khop": 2
+      },
+      "ty_le": {
+        "nhan_dich_khop": 0.999500873471425,
+        "hanh_chinh_top_1": 0.9967467467467468,
+        "hanh_chinh_top_3": 0.9992492492492493,
+        "chi_tiet_duoi_xa_khop": 0.9997497497497497,
+        "dia_chi_sach_khop": 0.9967467467467468,
+        "mo_ho_bao_dung": 0.0,
+        "mo_ho_co_ung_vien_dung": 1.0,
+        "mo_ho_du_ung_vien": 1.0,
+        "khong_khop": 0.0004991265285749938
+      }
+    },
+    "05": {
+      "dem": {
+        "so_cau": 4007,
+        "xac_dinh": 4005,
+        "nhan_dich_khop": 4005,
+        "tham_chieu_xac_dinh": 4007,
+        "hanh_chinh_top_1": 4005,
+        "hanh_chinh_top_3": 4005,
+        "chi_tiet_duoi_xa_khop": 4006,
+        "dia_chi_sach_khop": 4005,
+        "khong_khop": 2
+      },
+      "ty_le": {
+        "nhan_dich_khop": 0.999500873471425,
+        "hanh_chinh_top_1": 0.999500873471425,
+        "hanh_chinh_top_3": 0.999500873471425,
+        "chi_tiet_duoi_xa_khop": 0.9997504367357125,
+        "dia_chi_sach_khop": 0.999500873471425,
+        "mo_ho_bao_dung": null,
+        "mo_ho_co_ung_vien_dung": null,
+        "mo_ho_du_ung_vien": null,
+        "khong_khop": 0.0004991265285749938
+      }
+    },
+    "06": {
+      "dem": {
+        "so_cau": 4007,
+        "xac_dinh": 4001,
+        "nhan_dich_khop": 4001,
+        "tham_chieu_xac_dinh": 4007,
+        "hanh_chinh_top_1": 4001,
+        "hanh_chinh_top_3": 4001,
+        "chi_tiet_duoi_xa_khop": 4003,
+        "dia_chi_sach_khop": 4001,
+        "khong_khop": 6
+      },
+      "ty_le": {
+        "nhan_dich_khop": 0.9985026204142751,
+        "hanh_chinh_top_1": 0.9985026204142751,
+        "hanh_chinh_top_3": 0.9985026204142751,
+        "chi_tiet_duoi_xa_khop": 0.99900174694285,
+        "dia_chi_sach_khop": 0.9985026204142751,
+        "mo_ho_bao_dung": null,
+        "mo_ho_co_ung_vien_dung": null,
+        "mo_ho_du_ung_vien": null,
+        "khong_khop": 0.0014973795857249812
+      }
+    },
+    "07": {
+      "dem": {
+        "so_cau": 4007,
+        "xac_dinh": 4004,
+        "nhan_dich_khop": 4004,
+        "tham_chieu_xac_dinh": 4007,
+        "hanh_chinh_top_1": 4004,
+        "hanh_chinh_top_3": 4004,
+        "chi_tiet_duoi_xa_khop": 4005,
+        "dia_chi_sach_khop": 4004,
+        "khong_khop": 3
+      },
+      "ty_le": {
+        "nhan_dich_khop": 0.9992513102071375,
+        "hanh_chinh_top_1": 0.9992513102071375,
+        "hanh_chinh_top_3": 0.9992513102071375,
+        "chi_tiet_duoi_xa_khop": 0.999500873471425,
+        "dia_chi_sach_khop": 0.9992513102071375,
+        "mo_ho_bao_dung": null,
+        "mo_ho_co_ung_vien_dung": null,
+        "mo_ho_du_ung_vien": null,
+        "khong_khop": 0.0007486897928624906
+      }
+    },
+    "08": {
+      "dem": {
+        "so_cau": 4007,
+        "xac_dinh": 4002,
+        "nhan_dich_khop": 3993,
+        "tham_chieu_xac_dinh": 3990,
+        "hanh_chinh_top_1": 3983,
+        "hanh_chinh_top_3": 3985,
+        "chi_tiet_duoi_xa_khop": 3980,
+        "dia_chi_sach_khop": 3978,
+        "tham_chieu_mo_ho": 17,
+        "mo_ho_bao_dung": 0,
+        "mo_ho_co_ung_vien_dung": 17,
+        "mo_ho_du_ung_vien": 17,
+        "khong_khop": 5
+      },
+      "ty_le": {
+        "nhan_dich_khop": 0.996506114299975,
+        "hanh_chinh_top_1": 0.9982456140350877,
+        "hanh_chinh_top_3": 0.9987468671679198,
+        "chi_tiet_duoi_xa_khop": 0.9974937343358395,
+        "dia_chi_sach_khop": 0.9969924812030075,
+        "mo_ho_bao_dung": 0.0,
+        "mo_ho_co_ung_vien_dung": 1.0,
+        "mo_ho_du_ung_vien": 1.0,
+        "khong_khop": 0.0012478163214374844
+      }
+    },
+    "09": {
+      "dem": {
+        "so_cau": 4007,
+        "xac_dinh": 4005,
+        "nhan_dich_khop": 4005,
+        "tham_chieu_xac_dinh": 4007,
+        "hanh_chinh_top_1": 4005,
+        "hanh_chinh_top_3": 4005,
+        "chi_tiet_duoi_xa_khop": 4006,
+        "dia_chi_sach_khop": 4005,
+        "khong_khop": 2
+      },
+      "ty_le": {
+        "nhan_dich_khop": 0.999500873471425,
+        "hanh_chinh_top_1": 0.999500873471425,
+        "hanh_chinh_top_3": 0.999500873471425,
+        "chi_tiet_duoi_xa_khop": 0.9997504367357125,
+        "dia_chi_sach_khop": 0.999500873471425,
+        "mo_ho_bao_dung": null,
+        "mo_ho_co_ung_vien_dung": null,
+        "mo_ho_du_ung_vien": null,
+        "khong_khop": 0.0004991265285749938
+      }
+    },
+    "10": {
+      "dem": {
+        "so_cau": 4007,
+        "xac_dinh": 4005,
+        "nhan_dich_khop": 4005,
+        "tham_chieu_xac_dinh": 4007,
+        "hanh_chinh_top_1": 4005,
+        "hanh_chinh_top_3": 4005,
+        "chi_tiet_duoi_xa_khop": 4006,
+        "dia_chi_sach_khop": 4005,
+        "khong_khop": 2
+      },
+      "ty_le": {
+        "nhan_dich_khop": 0.999500873471425,
+        "hanh_chinh_top_1": 0.999500873471425,
+        "hanh_chinh_top_3": 0.999500873471425,
+        "chi_tiet_duoi_xa_khop": 0.9997504367357125,
+        "dia_chi_sach_khop": 0.999500873471425,
+        "mo_ho_bao_dung": null,
+        "mo_ho_co_ung_vien_dung": null,
+        "mo_ho_du_ung_vien": null,
+        "khong_khop": 0.0004991265285749938
+      }
+    },
+    "11": {
+      "dem": {
+        "so_cau": 4007,
+        "xac_dinh": 4005,
+        "nhan_dich_khop": 4005,
+        "tham_chieu_xac_dinh": 4007,
+        "hanh_chinh_top_1": 3993,
+        "hanh_chinh_top_3": 4005,
+        "chi_tiet_duoi_xa_khop": 4006,
+        "dia_chi_sach_khop": 3993,
+        "khong_khop": 2
+      },
+      "ty_le": {
+        "nhan_dich_khop": 0.999500873471425,
+        "hanh_chinh_top_1": 0.996506114299975,
+        "hanh_chinh_top_3": 0.999500873471425,
+        "chi_tiet_duoi_xa_khop": 0.9997504367357125,
+        "dia_chi_sach_khop": 0.996506114299975,
+        "mo_ho_bao_dung": null,
+        "mo_ho_co_ung_vien_dung": null,
+        "mo_ho_du_ung_vien": null,
+        "khong_khop": 0.0004991265285749938
+      }
+    },
+    "12": {
+      "dem": {
+        "so_cau": 4007,
+        "xac_dinh": 4005,
+        "nhan_dich_khop": 4005,
+        "tham_chieu_xac_dinh": 4007,
+        "hanh_chinh_top_1": 3990,
+        "hanh_chinh_top_3": 4005,
+        "chi_tiet_duoi_xa_khop": 4006,
+        "dia_chi_sach_khop": 3990,
+        "khong_khop": 2
+      },
+      "ty_le": {
+        "nhan_dich_khop": 0.999500873471425,
+        "hanh_chinh_top_1": 0.9957574245071126,
+        "hanh_chinh_top_3": 0.999500873471425,
+        "chi_tiet_duoi_xa_khop": 0.9997504367357125,
+        "dia_chi_sach_khop": 0.9957574245071126,
+        "mo_ho_bao_dung": null,
+        "mo_ho_co_ung_vien_dung": null,
+        "mo_ho_du_ung_vien": null,
+        "khong_khop": 0.0004991265285749938
+      }
+    },
+    "13": {
+      "dem": {
+        "so_cau": 4007,
+        "xac_dinh": 4005,
+        "nhan_dich_khop": 4005,
+        "tham_chieu_xac_dinh": 4007,
+        "hanh_chinh_top_1": 4005,
+        "hanh_chinh_top_3": 4005,
+        "chi_tiet_duoi_xa_khop": 4006,
+        "dia_chi_sach_khop": 4005,
+        "khong_khop": 2
+      },
+      "ty_le": {
+        "nhan_dich_khop": 0.999500873471425,
+        "hanh_chinh_top_1": 0.999500873471425,
+        "hanh_chinh_top_3": 0.999500873471425,
+        "chi_tiet_duoi_xa_khop": 0.9997504367357125,
+        "dia_chi_sach_khop": 0.999500873471425,
+        "mo_ho_bao_dung": null,
+        "mo_ho_co_ung_vien_dung": null,
+        "mo_ho_du_ung_vien": null,
+        "khong_khop": 0.0004991265285749938
+      }
+    },
+    "14": {
+      "dem": {
+        "so_cau": 4007,
+        "xac_dinh": 4006,
+        "nhan_dich_khop": 4002,
+        "tham_chieu_xac_dinh": 3973,
+        "hanh_chinh_top_1": 3935,
+        "hanh_chinh_top_3": 3970,
+        "chi_tiet_duoi_xa_khop": 3972,
+        "dia_chi_sach_khop": 3935,
+        "tham_chieu_mo_ho": 34,
+        "mo_ho_bao_dung": 0,
+        "mo_ho_co_ung_vien_dung": 34,
+        "mo_ho_du_ung_vien": 34,
+        "khong_khop": 1
+      },
+      "ty_le": {
+        "nhan_dich_khop": 0.9987521836785626,
+        "hanh_chinh_top_1": 0.9904354392146992,
+        "hanh_chinh_top_3": 0.9992449030958973,
+        "chi_tiet_duoi_xa_khop": 0.9997483010319658,
+        "dia_chi_sach_khop": 0.9904354392146992,
+        "mo_ho_bao_dung": 0.0,
+        "mo_ho_co_ung_vien_dung": 1.0,
+        "mo_ho_du_ung_vien": 1.0,
+        "khong_khop": 0.0002495632642874969
+      }
+    },
+    "15": {
+      "dem": {
+        "so_cau": 4007,
+        "xac_dinh": 4006,
+        "nhan_dich_khop": 3820,
+        "tham_chieu_xac_dinh": 3990,
+        "hanh_chinh_top_1": 3964,
+        "hanh_chinh_top_3": 3988,
+        "chi_tiet_duoi_xa_khop": 3431,
+        "dia_chi_sach_khop": 3409,
+        "tham_chieu_mo_ho": 17,
+        "mo_ho_bao_dung": 0,
+        "mo_ho_co_ung_vien_dung": 17,
+        "mo_ho_du_ung_vien": 17,
+        "khong_khop": 1
+      },
+      "ty_le": {
+        "nhan_dich_khop": 0.9533316695782381,
+        "hanh_chinh_top_1": 0.993483709273183,
+        "hanh_chinh_top_3": 0.9994987468671679,
+        "chi_tiet_duoi_xa_khop": 0.8598997493734336,
+        "dia_chi_sach_khop": 0.8543859649122807,
+        "mo_ho_bao_dung": 0.0,
+        "mo_ho_co_ung_vien_dung": 1.0,
+        "mo_ho_du_ung_vien": 1.0,
+        "khong_khop": 0.0002495632642874969
+      }
+    },
+    "16": {
+      "dem": {
+        "so_cau": 4007,
+        "xac_dinh": 4003,
+        "nhan_dich_khop": 3995,
+        "tham_chieu_xac_dinh": 3996,
+        "hanh_chinh_top_1": 3856,
+        "hanh_chinh_top_3": 3975,
+        "chi_tiet_duoi_xa_khop": 3989,
+        "dia_chi_sach_khop": 3852,
+        "khong_khop": 4,
+        "tham_chieu_mo_ho": 11,
+        "mo_ho_bao_dung": 0,
+        "mo_ho_co_ung_vien_dung": 11,
+        "mo_ho_du_ung_vien": 11
+      },
+      "ty_le": {
+        "nhan_dich_khop": 0.99700524082855,
+        "hanh_chinh_top_1": 0.964964964964965,
+        "hanh_chinh_top_3": 0.9947447447447447,
+        "chi_tiet_duoi_xa_khop": 0.9982482482482482,
+        "dia_chi_sach_khop": 0.963963963963964,
+        "mo_ho_bao_dung": 0.0,
+        "mo_ho_co_ung_vien_dung": 1.0,
+        "mo_ho_du_ung_vien": 1.0,
+        "khong_khop": 0.0009982530571499876
+      }
+    },
+    "17": {
+      "dem": {
+        "so_cau": 4007,
+        "xac_dinh": 4003,
+        "nhan_dich_khop": 3884,
+        "tham_chieu_xac_dinh": 3983,
+        "hanh_chinh_top_1": 3971,
+        "hanh_chinh_top_3": 3979,
+        "chi_tiet_duoi_xa_khop": 3979,
+        "dia_chi_sach_khop": 3971,
+        "tham_chieu_mo_ho": 24,
+        "mo_ho_bao_dung": 0,
+        "mo_ho_co_ung_vien_dung": 24,
+        "mo_ho_du_ung_vien": 24,
+        "khong_khop": 4
+      },
+      "ty_le": {
+        "nhan_dich_khop": 0.9693037184926379,
+        "hanh_chinh_top_1": 0.9969871955812202,
+        "hanh_chinh_top_3": 0.9989957318604067,
+        "chi_tiet_duoi_xa_khop": 0.9989957318604067,
+        "dia_chi_sach_khop": 0.9969871955812202,
+        "mo_ho_bao_dung": 0.0,
+        "mo_ho_co_ung_vien_dung": 1.0,
+        "mo_ho_du_ung_vien": 1.0,
+        "khong_khop": 0.0009982530571499876
+      }
+    },
+    "18": {
+      "dem": {
+        "so_cau": 4007,
+        "xac_dinh": 4003,
+        "nhan_dich_khop": 4001,
+        "tham_chieu_xac_dinh": 3996,
+        "hanh_chinh_top_1": 3960,
+        "hanh_chinh_top_3": 3989,
+        "chi_tiet_duoi_xa_khop": 3995,
+        "dia_chi_sach_khop": 3960,
+        "tham_chieu_mo_ho": 11,
+        "mo_ho_bao_dung": 0,
+        "mo_ho_co_ung_vien_dung": 11,
+        "mo_ho_du_ung_vien": 11,
+        "khong_khop": 4
+      },
+      "ty_le": {
+        "nhan_dich_khop": 0.9985026204142751,
+        "hanh_chinh_top_1": 0.990990990990991,
+        "hanh_chinh_top_3": 0.9982482482482482,
+        "chi_tiet_duoi_xa_khop": 0.9997497497497497,
+        "dia_chi_sach_khop": 0.990990990990991,
+        "mo_ho_bao_dung": 0.0,
+        "mo_ho_co_ung_vien_dung": 1.0,
+        "mo_ho_du_ung_vien": 1.0,
+        "khong_khop": 0.0009982530571499876
+      }
+    },
+    "19": {
+      "dem": {
+        "so_cau": 4007,
+        "xac_dinh": 4005,
+        "nhan_dich_khop": 4005,
+        "tham_chieu_xac_dinh": 4007,
+        "hanh_chinh_top_1": 4005,
+        "hanh_chinh_top_3": 4005,
+        "chi_tiet_duoi_xa_khop": 4006,
+        "dia_chi_sach_khop": 4005,
+        "khong_khop": 2
+      },
+      "ty_le": {
+        "nhan_dich_khop": 0.999500873471425,
+        "hanh_chinh_top_1": 0.999500873471425,
+        "hanh_chinh_top_3": 0.999500873471425,
+        "chi_tiet_duoi_xa_khop": 0.9997504367357125,
+        "dia_chi_sach_khop": 0.999500873471425,
+        "mo_ho_bao_dung": null,
+        "mo_ho_co_ung_vien_dung": null,
+        "mo_ho_du_ung_vien": null,
+        "khong_khop": 0.0004991265285749938
+      }
+    },
+    "20": {
+      "dem": {
+        "so_cau": 4007,
+        "xac_dinh": 4006,
+        "nhan_dich_khop": 4006,
+        "tham_chieu_xac_dinh": 4007,
+        "hanh_chinh_top_1": 4006,
+        "hanh_chinh_top_3": 4006,
+        "chi_tiet_duoi_xa_khop": 4007,
+        "dia_chi_sach_khop": 4006,
+        "khong_khop": 1
+      },
+      "ty_le": {
+        "nhan_dich_khop": 0.9997504367357125,
+        "hanh_chinh_top_1": 0.9997504367357125,
+        "hanh_chinh_top_3": 0.9997504367357125,
+        "chi_tiet_duoi_xa_khop": 1.0,
+        "dia_chi_sach_khop": 0.9997504367357125,
+        "mo_ho_bao_dung": null,
+        "mo_ho_co_ung_vien_dung": null,
+        "mo_ho_du_ung_vien": null,
+        "khong_khop": 0.0002495632642874969
+      }
+    }
+  },
+  "theo_moc": {
+    "cu": {
+      "dem": {
+        "so_cau": 63273,
+        "xac_dinh": 63240,
+        "nhan_dich_khop": 62945,
+        "tham_chieu_xac_dinh": 63156,
+        "hanh_chinh_top_1": 62966,
+        "hanh_chinh_top_3": 63118,
+        "chi_tiet_duoi_xa_khop": 62713,
+        "dia_chi_sach_khop": 62553,
+        "khong_khop": 33,
+        "tham_chieu_mo_ho": 117,
+        "mo_ho_bao_dung": 0,
+        "mo_ho_co_ung_vien_dung": 117,
+        "mo_ho_du_ung_vien": 117
+      },
+      "ty_le": {
+        "nhan_dich_khop": 0.9948161142983579,
+        "hanh_chinh_top_1": 0.9969915764139591,
+        "hanh_chinh_top_3": 0.9993983152827918,
+        "chi_tiet_duoi_xa_khop": 0.9929856229020204,
+        "dia_chi_sach_khop": 0.990452213566407,
+        "mo_ho_bao_dung": 0.0,
+        "mo_ho_co_ung_vien_dung": 1.0,
+        "mo_ho_du_ung_vien": 1.0,
+        "khong_khop": 0.0005215494760798444
+      }
+    },
+    "moi": {
+      "dem": {
+        "so_cau": 20874,
+        "xac_dinh": 20853,
+        "nhan_dich_khop": 20820,
+        "tham_chieu_xac_dinh": 20866,
+        "hanh_chinh_top_1": 20722,
+        "hanh_chinh_top_3": 20826,
+        "chi_tiet_duoi_xa_khop": 20709,
+        "dia_chi_sach_khop": 20571,
+        "khong_khop": 21,
+        "tham_chieu_mo_ho": 8,
+        "mo_ho_bao_dung": 0,
+        "mo_ho_co_ung_vien_dung": 8,
+        "mo_ho_du_ung_vien": 8
+      },
+      "ty_le": {
+        "nhan_dich_khop": 0.997413049726933,
+        "hanh_chinh_top_1": 0.9930988210485958,
+        "hanh_chinh_top_3": 0.9980830058468322,
+        "chi_tiet_duoi_xa_khop": 0.9924757979488162,
+        "dia_chi_sach_khop": 0.9858621681203872,
+        "mo_ho_bao_dung": 0.0,
+        "mo_ho_co_ung_vien_dung": 1.0,
+        "mo_ho_du_ung_vien": 1.0,
+        "khong_khop": 0.001006036217303823
+      }
+    }
+  },
+  "vi_du_sai": {
+    "00": [
+      {
+        "id": "A-cu-27439-00",
+        "dau_vao": "213, hẻm 11, đường Bình Hưng Hoà A, phường Bình Hưng Hoà A, quận Bình Tân, thành phố Hồ Chí Minh",
+        "tham_chieu": "213, hẻm 11, đường Bình Hưng Hoà A, phường Bình Hưng Hoà A, quận Bình Tân, thành phố Hồ Chí Minh",
+        "du_doan": null,
+        "trang_thai": "khong_khop",
+        "tuyen": null
+      },
+      {
+        "id": "A-moi-11948-00",
+        "dau_vao": "thôn Hòa Lạc, đặc khu Bạch Long Vĩ, thành phố Hải Phòng",
+        "tham_chieu": "thôn Hòa Lạc, đặc khu Bạch Long Vĩ, thành phố Hải Phòng",
+        "du_doan": null,
+        "trang_thai": "khong_khop",
+        "tuyen": null
+      }
+    ],
+    "01": [
+      {
+        "id": "A-moi-11948-01",
+        "dau_vao": "thôn Hòa Lạc, đặc khu bạch long vĩ thành phố hải phòng",
+        "tham_chieu": "thôn Hòa Lạc, đặc khu Bạch Long Vĩ, thành phố Hải Phòng",
+        "du_doan": null,
+        "trang_thai": "khong_khop",
+        "tuyen": null
+      }
+    ],
+    "02": [
+      {
+        "id": "A-cu-27439-02",
+        "dau_vao": "213, hẻm 11, đường Bình Hưng Hoà A - PHƯỜNG BÌNH HƯNG HOÀ A - QUẬN BÌNH TÂN - THÀNH PHỐ HỒ CHÍ MINH",
+        "tham_chieu": "213, hẻm 11, đường Bình Hưng Hoà A, phường Bình Hưng Hoà A, quận Bình Tân, thành phố Hồ Chí Minh",
+        "du_doan": null,
+        "trang_thai": "khong_khop",
+        "tuyen": null
+      },
+      {
+        "id": "A-moi-11948-02",
+        "dau_vao": "thôn Hòa Lạc, ĐẶC KHU BẠCH LONG VĨ, THÀNH PHỐ HẢI PHÒNG",
+        "tham_chieu": "thôn Hòa Lạc, đặc khu Bạch Long Vĩ, thành phố Hải Phòng",
+        "du_doan": null,
+        "trang_thai": "khong_khop",
+        "tuyen": null
+      }
+    ],
+    "03": [
+      {
+        "id": "A-cu-04585-03",
+        "dau_vao": "50D ngõ 13 ngách 9 đường Bình An - TT. Trạm Tấu, h. Trạm Tấu tỉnh Yên Bái",
+        "tham_chieu": "50D, ngõ 13, ngách 9, đường Bình An, thị trấn Trạm Tấu, huyện Trạm Tấu, tỉnh Yên Bái",
+        "du_doan": "50D, ngõ 13, ngách 9, đường Bình An, xã Trạm Tấu, huyện Trạm Tấu, tỉnh Yên Bái",
+        "trang_thai": "xac_dinh",
+        "tuyen": {
+          "tinh": "15",
+          "huyen": "139",
+          "xa": "04600"
+        }
+      },
+      {
+        "id": "A-cu-27439-03",
+        "dau_vao": "213 hẻm 11 đường Bình Hưng Hoà A - p. Bình Hưng Hoà A, q. Bình Tân TP. Hồ Chí Minh",
+        "tham_chieu": "213, hẻm 11, đường Bình Hưng Hoà A, phường Bình Hưng Hoà A, quận Bình Tân, thành phố Hồ Chí Minh",
+        "du_doan": null,
+        "trang_thai": "khong_khop",
+        "tuyen": null
+      },
+      {
+        "id": "A-cu-30076-03",
+        "dau_vao": "90D đường Mỹ Thọ, TT. Mỹ Thọ, h. Cao Lãnh, tỉnh Đồng Tháp",
+        "tham_chieu": "90D, đường Mỹ Thọ, thị trấn Mỹ Thọ, huyện Cao Lãnh, tỉnh Đồng Tháp",
+        "du_doan": "90D, đường Mỹ Thọ, xã Mỹ Thọ, huyện Cao Lãnh, tỉnh Đồng Tháp",
+        "trang_thai": "xac_dinh",
+        "tuyen": {
+          "tinh": "87",
+          "huyen": "873",
+          "xa": "30100"
+        }
+      },
+      {
+        "id": "A-moi-11914-03",
+        "dau_vao": "xóm Cát Hải/ĐK. Cát Hải/TP. Hải Phòng",
+        "tham_chieu": "xóm Cát Hải, đặc khu Cát Hải, thành phố Hải Phòng",
+        "du_doan": null,
+        "trang_thai": "khong_khop",
+        "tuyen": null
+      }
+    ],
+    "04": [
+      {
+        "id": "A-cu-17650-04",
+        "dau_vao": "thôn Đặng Sơn - xa dang son - huyen do luong - tinh nghe an",
+        "tham_chieu": "thôn Đặng Sơn, xã Đặng Sơn, huyện Đô Lương, tỉnh Nghệ An",
+        "du_doan": "thôn Đặng Sơn, xã Đông Sơn, huyện Đô Lương, tỉnh Nghệ An",
+        "trang_thai": "xac_dinh",
+        "tuyen": {
+          "tinh": "40",
+          "huyen": "427",
+          "xa": "17653"
+        }
+      },
+      {
+        "id": "A-cu-17554-04",
+        "dau_vao": "thôn Đông Hòa (xa tang thanh - huyen yen thanh - tinh nghe an)",
+        "tham_chieu": "thôn Đông Hòa, xã Tăng Thành, huyện Yên Thành, tỉnh Nghệ An",
+        "du_doan": "thôn Đông Hòa, xã Tân Thành, huyện Yên Thành, tỉnh Nghệ An",
+        "trang_thai": "xac_dinh",
+        "tuyen": {
+          "tinh": "40",
+          "huyen": "426",
+          "xa": "17515"
+        }
+      },
+      {
+        "id": "A-cu-19252-04",
+        "dau_vao": "thôn Đồng Sậy, xa hong thuy, huyen le thuy, tinh quang binh",
+        "tham_chieu": "thôn Đồng Sậy, xã Hồng Thủy, huyện Lệ Thủy, tỉnh Quảng Bình",
+        "du_doan": "thôn Đồng Sậy, xã Hưng Thủy, huyện Lệ Thủy, tỉnh Quảng Bình",
+        "trang_thai": "xac_dinh",
+        "tuyen": {
+          "tinh": "44",
+          "huyen": "457",
+          "xa": "19288"
+        }
+      },
+      {
+        "id": "A-cu-21799-04",
+        "dau_vao": "thôn Đồng Tre, xa vinh hao, huyen vinh thanh, tinh binh dinh",
+        "tham_chieu": "thôn Đồng Tre, xã Vĩnh Hảo, huyện Vĩnh Thạnh, tỉnh Bình Định",
+        "du_doan": "thôn Đồng Tre, xã Vĩnh Hòa, huyện Vĩnh Thạnh, tỉnh Bình Định",
+        "trang_thai": "xac_dinh",
+        "tuyen": {
+          "tinh": "52",
+          "huyen": "546",
+          "xa": "21801"
+        }
+      }
+    ],
+    "05": [
+      {
+        "id": "A-cu-27439-05",
+        "dau_vao": "213 hẻm 11 đường Bình Hưng Hoà A, phường Bình Hưng Hoà A / quận Bình Tân - thành phố Hồ Chí Minh",
+        "tham_chieu": "213, hẻm 11, đường Bình Hưng Hoà A, phường Bình Hưng Hoà A, quận Bình Tân, thành phố Hồ Chí Minh",
+        "du_doan": null,
+        "trang_thai": "khong_khop",
+        "tuyen": null
+      },
+      {
+        "id": "A-moi-11948-05",
+        "dau_vao": "thôn Hòa Lạc / đặc khu Bạch Long Vĩ / thành phố Hải Phòng",
+        "tham_chieu": "thôn Hòa Lạc, đặc khu Bạch Long Vĩ, thành phố Hải Phòng",
+        "du_doan": null,
+        "trang_thai": "khong_khop",
+        "tuyen": null
+      }
+    ],
+    "06": [
+      {
+        "id": "A-cu-10366-06",
+        "dau_vao": "thành phố Hà Nội / huyện Ứng Hòa / xã Quảng Phú Cầu: xóm 2, thôn Quảng Phú Cầu",
+        "tham_chieu": "xóm 2, thôn Quảng Phú Cầu, xã Quảng Phú Cầu, huyện Ứng Hòa, thành phố Hà Nội",
+        "du_doan": null,
+        "trang_thai": "khong_khop",
+        "tuyen": null
+      },
+      {
+        "id": "A-cu-27439-06",
+        "dau_vao": "thành phố Hồ Chí Minh / quận Bình Tân / phường Bình Hưng Hoà A: 213 hẻm 11 đường Bình Hưng Hoà A",
+        "tham_chieu": "213, hẻm 11, đường Bình Hưng Hoà A, phường Bình Hưng Hoà A, quận Bình Tân, thành phố Hồ Chí Minh",
+        "du_doan": null,
+        "trang_thai": "khong_khop",
+        "tuyen": null
+      },
+      {
+        "id": "A-cu-28237-06",
+        "dau_vao": "tỉnh Long An / huyện Châu Thành / xã Dương Xuân Hội: 169/22, ấp Dương Xuân Hội",
+        "tham_chieu": "169/22, ấp Dương Xuân Hội, xã Dương Xuân Hội, huyện Châu Thành, tỉnh Long An",
+        "du_doan": null,
+        "trang_thai": "khong_khop",
+        "tuyen": null
+      },
+      {
+        "id": "A-cu-30970-06",
+        "dau_vao": "tỉnh Kiên Giang / huyện Gò Quao / xã Vĩnh Hòa Hưng Nam: ấp 27",
+        "tham_chieu": "ấp 27, xã Vĩnh Hòa Hưng Nam, huyện Gò Quao, tỉnh Kiên Giang",
+        "du_doan": null,
+        "trang_thai": "khong_khop",
+        "tuyen": null
+      }
+    ],
+    "07": [
+      {
+        "id": "A-cu-10366-07",
+        "dau_vao": "xã Quảng Phú Cầu, xóm 2, thôn Quảng Phú Cầu, huyện Ứng Hòa, thành phố Hà Nội",
+        "tham_chieu": "xóm 2, thôn Quảng Phú Cầu, xã Quảng Phú Cầu, huyện Ứng Hòa, thành phố Hà Nội",
+        "du_doan": null,
+        "trang_thai": "khong_khop",
+        "tuyen": null
+      },
+      {
+        "id": "A-cu-27439-07",
+        "dau_vao": "phường Bình Hưng Hoà A (213 hẻm 11 đường Bình Hưng Hoà A) - quận Bình Tân, thành phố Hồ Chí Minh",
+        "tham_chieu": "213, hẻm 11, đường Bình Hưng Hoà A, phường Bình Hưng Hoà A, quận Bình Tân, thành phố Hồ Chí Minh",
+        "du_doan": null,
+        "trang_thai": "khong_khop",
+        "tuyen": null
+      },
+      {
+        "id": "A-moi-11948-07",
+        "dau_vao": "đặc khu Bạch Long Vĩ - thôn Hòa Lạc / thành phố Hải Phòng",
+        "tham_chieu": "thôn Hòa Lạc, đặc khu Bạch Long Vĩ, thành phố Hải Phòng",
+        "du_doan": null,
+        "trang_thai": "khong_khop",
+        "tuyen": null
+      }
+    ],
+    "08": [
+      {
+        "id": "A-cu-09406-08",
+        "dau_vao": "xóm 6, thôn Hòa Lạc Đại Đồng Thành, thị xã Thuận Thành, Bắc Ninh",
+        "tham_chieu": "xóm 6, thôn Hòa Lạc, xã Đại Đồng Thành, thị xã Thuận Thành, tỉnh Bắc Ninh",
+        "du_doan": "xóm 6, thôn Hòa Lạc Đại, xã Đại Đồng Thành, thị xã Thuận Thành, tỉnh Bắc Ninh",
+        "trang_thai": "xac_dinh",
+        "tuyen": {
+          "tinh": "27",
+          "huyen": "262",
+          "xa": "09406"
+        }
+      },
+      {
+        "id": "A-cu-10366-08",
+        "dau_vao": "xóm 2, thôn Quảng Phú Cầu, Quảng Phú Cầu - huyện Ứng Hòa - Hà Nội",
+        "tham_chieu": "xóm 2, thôn Quảng Phú Cầu, xã Quảng Phú Cầu, huyện Ứng Hòa, thành phố Hà Nội",
+        "du_doan": null,
+        "trang_thai": "khong_khop",
+        "tuyen": null
+      },
+      {
+        "id": "A-cu-13711-08",
+        "dau_vao": "xóm Cầu Sen, thôn Mỹ Hà Mỹ Hà, thành phố Nam Định, Nam Định",
+        "tham_chieu": "xóm Cầu Sen, thôn Mỹ Hà, xã Mỹ Hà, thành phố Nam Định, tỉnh Nam Định",
+        "du_doan": null,
+        "trang_thai": "khong_khop",
+        "tuyen": null
+      },
+      {
+        "id": "A-cu-15772-08",
+        "dau_vao": "187A, đường Hải Đường Thiệu Hóa, huyện Thiệu Hóa, Thanh Hóa",
+        "tham_chieu": "187A, đường Hải Đường, thị trấn Thiệu Hóa, huyện Thiệu Hóa, tỉnh Thanh Hóa",
+        "du_doan": "187A, đường Hải Đường, xã Thiệu Hòa, huyện Thiệu Hóa, tỉnh Thanh Hóa",
+        "trang_thai": "xac_dinh",
+        "tuyen": {
+          "tinh": "38",
+          "huyen": "398",
+          "xa": "15823"
+        }
+      }
+    ],
+    "09": [
+      {
+        "id": "A-cu-27439-09",
+        "dau_vao": "[213, hẻm 11, đường Bình Hưng Hoà A] [Phường: Bình Hưng Hoà A] [Quận: Bình Tân] [Thành phố: Hồ Chí Minh]",
+        "tham_chieu": "213, hẻm 11, đường Bình Hưng Hoà A, phường Bình Hưng Hoà A, quận Bình Tân, thành phố Hồ Chí Minh",
+        "du_doan": null,
+        "trang_thai": "khong_khop",
+        "tuyen": null
+      },
+      {
+        "id": "A-moi-11948-09",
+        "dau_vao": "[thôn Hòa Lạc] - Đặc khu: Bạch Long Vĩ / Thành phố: Hải Phòng",
+        "tham_chieu": "thôn Hòa Lạc, đặc khu Bạch Long Vĩ, thành phố Hải Phòng",
+        "du_doan": null,
+        "trang_thai": "khong_khop",
+        "tuyen": null
+      }
+    ],
+    "10": [
+      {
+        "id": "A-cu-27439-10",
+        "dau_vao": "Gửi tới 213 hẻm 11 đường Bình Hưng Hoà A, phường Bình Hưng Hoà A, quận Bình Tân, thành phố Hồ Chí Minh, đến nơi nhắn em với.",
+        "tham_chieu": "213, hẻm 11, đường Bình Hưng Hoà A, phường Bình Hưng Hoà A, quận Bình Tân, thành phố Hồ Chí Minh",
+        "du_doan": null,
+        "trang_thai": "khong_khop",
+        "tuyen": null
+      },
+      {
+        "id": "A-moi-11948-10",
+        "dau_vao": "thôn Hòa Lạc, đặc khu Bạch Long Vĩ, thành phố Hải Phòng. Tới nơi gọi em ra lấy nha.",
+        "tham_chieu": "thôn Hòa Lạc, đặc khu Bạch Long Vĩ, thành phố Hải Phòng",
+        "du_doan": null,
+        "trang_thai": "khong_khop",
+        "tuyen": null
+      }
+    ],
+    "11": [
+      {
+        "id": "A-cu-20668-11",
+        "dau_vao": "Giao về thôn Suối Mơ, xã Ninh Phưcớ, huyện Quế Sơn, tỉnh Quảng Nam nha.",
+        "tham_chieu": "thôn Suối Mơ, xã Ninh Phước, huyện Quế Sơn, tỉnh Quảng Nam",
+        "du_doan": "thôn Suối Mơ, xã Phước Ninh, huyện Quế Sơn, tỉnh Quảng Nam",
+        "trang_thai": "xac_dinh",
+        "tuyen": {
+          "tinh": "49",
+          "huyen": "509",
+          "xa": "20669"
+        }
+      },
+      {
+        "id": "A-cu-21799-11",
+        "dau_vao": "Giao về thôn Đồng Tre, xã Vĩnh Hoả, huyện Vĩnh Thạnh, tỉnh Bình Định nha.",
+        "tham_chieu": "thôn Đồng Tre, xã Vĩnh Hảo, huyện Vĩnh Thạnh, tỉnh Bình Định",
+        "du_doan": "thôn Đồng Tre, xã Vĩnh Hòa, huyện Vĩnh Thạnh, tỉnh Bình Định",
+        "trang_thai": "xac_dinh",
+        "tuyen": {
+          "tinh": "52",
+          "huyen": "546",
+          "xa": "21801"
+        }
+      },
+      {
+        "id": "A-cu-23920-11",
+        "dau_vao": "làng Tân Bình, xã Ia Em, huyện Chư Prông, tỉnh Gia Lai",
+        "tham_chieu": "làng Tân Bình, xã Ia Me, huyện Chư Prông, tỉnh Gia Lai",
+        "du_doan": "làng Tân Bình, xã Ia Mơ, huyện Chư Prông, tỉnh Gia Lai",
+        "trang_thai": "xac_dinh",
+        "tuyen": {
+          "tinh": "64",
+          "huyen": "632",
+          "xa": "23938"
+        }
+      },
+      {
+        "id": "A-cu-24379-11",
+        "dau_vao": "thôn Cầu Cát, xã Ea Ôs, huyện Ea Kar, tỉnh Đắk Lắk",
+        "tham_chieu": "thôn Cầu Cát, xã Ea Sô, huyện Ea Kar, tỉnh Đắk Lắk",
+        "du_doan": "thôn Cầu Cát, xã Ea Ô, huyện Ea Kar, tỉnh Đắk Lắk",
+        "trang_thai": "xac_dinh",
+        "tuyen": {
+          "tinh": "66",
+          "huyen": "651",
+          "xa": "24403"
+        }
+      }
+    ],
+    "12": [
+      {
+        "id": "A-cu-16168-12",
+        "dau_vao": "Chỗ nhận: xóm 21, thôn Đông Hòa / xã Nga Thawngs / huyện Nga Sơn / tỉnh Thanh Hóa",
+        "tham_chieu": "xóm 21, thôn Đông Hòa, xã Nga Thắng, huyện Nga Sơn, tỉnh Thanh Hóa",
+        "du_doan": "xóm 21, thôn Đông Hòa, xã Nga Thanh, huyện Nga Sơn, tỉnh Thanh Hóa",
+        "trang_thai": "xac_dinh",
+        "tuyen": {
+          "tinh": "38",
+          "huyen": "401",
+          "xa": "16123"
+        }
+      },
+      {
+        "id": "A-cu-16837-12",
+        "dau_vao": "Chỗ nhận: thôn Nậm Cắn / xã Naamj Cắn / huyện Kỳ Sơn / tỉnh Nghệ An",
+        "tham_chieu": "thôn Nậm Cắn, xã Nậm Cắn, huyện Kỳ Sơn, tỉnh Nghệ An",
+        "du_doan": "thôn Nậm Cắn, xã Nậm Càn, huyện Kỳ Sơn, tỉnh Nghệ An",
+        "trang_thai": "xac_dinh",
+        "tuyen": {
+          "tinh": "40",
+          "huyen": "417",
+          "xa": "16873"
+        }
+      },
+      {
+        "id": "A-cu-17644-12",
+        "dau_vao": "Đ/c thôn Thượng Sơn, xã Thuwowngj Sơn, huyện Đô Lương, tỉnh Nghệ An",
+        "tham_chieu": "thôn Thượng Sơn, xã Thượng Sơn, huyện Đô Lương, tỉnh Nghệ An",
+        "du_doan": "thôn Thượng Sơn, xã Thuận Sơn, huyện Đô Lương, tỉnh Nghệ An",
+        "trang_thai": "xac_dinh",
+        "tuyen": {
+          "tinh": "40",
+          "huyen": "427",
+          "xa": "17695"
+        }
+      },
+      {
+        "id": "A-cu-17650-12",
+        "dau_vao": "Chỗ nhận: thôn Đặng Sơn / xã Ddawngj Sơn / huyện Đô Lương / tỉnh Nghệ An",
+        "tham_chieu": "thôn Đặng Sơn, xã Đặng Sơn, huyện Đô Lương, tỉnh Nghệ An",
+        "du_doan": "thôn Đặng Sơn, xã Đông Sơn, huyện Đô Lương, tỉnh Nghệ An",
+        "trang_thai": "xac_dinh",
+        "tuyen": {
+          "tinh": "40",
+          "huyen": "427",
+          "xa": "17653"
+        }
+      }
+    ],
+    "13": [
+      {
+        "id": "A-cu-27439-13",
+        "dau_vao": "Đ/c 213 hẻm 11 đường Bình Hưng Hoà A, phường Bình Hưng Hoà A, q. Bình TânTP. Hồ Chí Minh",
+        "tham_chieu": "213, hẻm 11, đường Bình Hưng Hoà A, phường Bình Hưng Hoà A, quận Bình Tân, thành phố Hồ Chí Minh",
+        "du_doan": null,
+        "trang_thai": "khong_khop",
+        "tuyen": null
+      },
+      {
+        "id": "A-moi-11948-13",
+        "dau_vao": "Đ/c thôn Hòa Lạc, ĐK. Bạch Long VĩTP. Hải Phòng",
+        "tham_chieu": "thôn Hòa Lạc, đặc khu Bạch Long Vĩ, thành phố Hải Phòng",
+        "du_doan": null,
+        "trang_thai": "khong_khop",
+        "tuyen": null
+      }
+    ],
+    "14": [
+      {
+        "id": "A-cu-03208-14",
+        "dau_vao": "xom 6, thon Đồng Tiến, Phi Nuh, h. dien bien dong, Điện Biên",
+        "tham_chieu": "xóm 6, thôn Đồng Tiến, xã Phì Nhừ, huyện Điện Biên Đông, tỉnh Điện Biên",
+        "du_doan": "xóm 6, thôn Đồng Tiến, xã Pú Nhi, huyện Điện Biên Đông, tỉnh Điện Biên",
+        "trang_thai": "xac_dinh",
+        "tuyen": {
+          "tinh": "11",
+          "huyen": "101",
+          "xa": "03370"
+        }
+      },
+      {
+        "id": "A-cu-04126-14",
+        "dau_vao": "xom Bàu Sen, thon Suối Đá, Muong Bno, h. mai son, Sơn La",
+        "tham_chieu": "xóm Bàu Sen, thôn Suối Đá, xã Mường Bon, huyện Mai Sơn, tỉnh Sơn La",
+        "du_doan": "xóm Bàu Sen, thôn Suối Đá, xã Mường Bằng, huyện Mai Sơn, tỉnh Sơn La",
+        "trang_thai": "xac_dinh",
+        "tuyen": {
+          "tinh": "14",
+          "huyen": "125",
+          "xa": "04111"
+        }
+      },
+      {
+        "id": "A-cu-04978-14",
+        "dau_vao": "so 188/27 đường Đồng Tâm / Ob / h. kim boi / Hoà Bình",
+        "tham_chieu": "188/27, đường Đồng Tâm, thị trấn Bo, huyện Kim Bôi, tỉnh Hoà Bình",
+        "du_doan": "188/27, đường Đồng Tâm, xã Sào Báy, huyện Kim Bôi, tỉnh Hoà Bình",
+        "trang_thai": "xac_dinh",
+        "tuyen": {
+          "tinh": "17",
+          "huyen": "153",
+          "xa": "05080"
+        }
+      },
+      {
+        "id": "A-cu-04624-14",
+        "dau_vao": "xom Cửa Đình, thon Đồng Sậy, Nghai Lo, tx. nghia lo, Yên Bái",
+        "tham_chieu": "xóm Cửa Đình, thôn Đồng Sậy, xã Nghĩa Lộ, thị xã Nghĩa Lộ, tỉnh Yên Bái",
+        "du_doan": "xóm Cửa Đình, thôn Đồng Sậy, xã Nghĩa Lợi, thị xã Nghĩa Lộ, tỉnh Yên Bái",
+        "trang_thai": "xac_dinh",
+        "tuyen": {
+          "tinh": "15",
+          "huyen": "133",
+          "xa": "04294"
+        }
+      }
+    ],
+    "15": [
+      {
+        "id": "A-cu-05290-15",
+        "dau_vao": "Nhaan Nghĩa, xoms Nhân Nghĩa, Hoà Bình, huyen lac son",
+        "tham_chieu": "xóm Nhân Nghĩa, xã Nhân Nghĩa, huyện Lạc Sơn, tỉnh Hoà Bình",
+        "du_doan": "xóm Nhân Nghĩa, xã Ân Nghĩa, huyện Lạc Sơn, tỉnh Hoà Bình",
+        "trang_thai": "xac_dinh",
+        "tuyen": {
+          "tinh": "17",
+          "huyen": "157",
+          "xa": "05347"
+        }
+      },
+      {
+        "id": "A-cu-04699-15",
+        "dau_vao": "Chaans Thịnh - làng Bình An - Yên Bái - huyen van chan",
+        "tham_chieu": "làng Bình An, xã Chấn Thịnh, huyện Văn Chấn, tỉnh Yên Bái",
+        "du_doan": "làng Bình An, xã Cát Thịnh, huyện Văn Chấn, tỉnh Yên Bái",
+        "trang_thai": "xac_dinh",
+        "tuyen": {
+          "tinh": "15",
+          "huyen": "140",
+          "xa": "04693"
+        }
+      },
+      {
+        "id": "A-cu-09145-15",
+        "dau_vao": "Tuws Trưng, so 307/15 đường Hạ Long, Vĩnh Phúc, huyen vinh tuong",
+        "tham_chieu": "307/15, đường Hạ Long, thị trấn Tứ Trưng, huyện Vĩnh Tường, tỉnh Vĩnh Phúc",
+        "du_doan": "307/15, đường Hạ Long, xã Thượng Trưng, huyện Vĩnh Tường, tỉnh Vĩnh Phúc",
+        "trang_thai": "xac_dinh",
+        "tuyen": {
+          "tinh": "26",
+          "huyen": "252",
+          "xa": "09127"
+        }
+      },
+      {
+        "id": "A-cu-17650-15",
+        "dau_vao": "Ddawngj Sơn, thoon Đặng Sơn, Nghệ An, huyen do luong",
+        "tham_chieu": "thôn Đặng Sơn, xã Đặng Sơn, huyện Đô Lương, tỉnh Nghệ An",
+        "du_doan": "thôn Đặng Sơn, xã Đông Sơn, huyện Đô Lương, tỉnh Nghệ An",
+        "trang_thai": "xac_dinh",
+        "tuyen": {
+          "tinh": "40",
+          "huyen": "427",
+          "xa": "17653"
+        }
+      }
+    ],
+    "16": [
+      {
+        "id": "A-cu-01075-16",
+        "dau_vao": "xom 24 Nậm D. h. Hoàng Su Phì Hà Giang",
+        "tham_chieu": "xóm 24, xã Nậm Dịch, huyện Hoàng Su Phì, tỉnh Hà Giang",
+        "du_doan": "xóm 24, xã Nàng Đôn, huyện Hoàng Su Phì, tỉnh Hà Giang",
+        "trang_thai": "xac_dinh",
+        "tuyen": {
+          "tinh": "02",
+          "huyen": "032",
+          "xa": "01054"
+        }
+      },
+      {
+        "id": "A-cu-00730-16",
+        "dau_vao": "xom 31, thon Đông Hòa,TPT,h. Đồng Văn,Hà Giang",
+        "tham_chieu": "xóm 31, thôn Đông Hòa, xã Thài Phìn Tủng, huyện Đồng Văn, tỉnh Hà Giang",
+        "du_doan": "xóm 31, thôn Đông Hòa, xã Tả Phìn, huyện Đồng Văn, tỉnh Hà Giang",
+        "trang_thai": "xac_dinh",
+        "tuyen": {
+          "tinh": "02",
+          "huyen": "026",
+          "xa": "00739"
+        }
+      },
+      {
+        "id": "A-cu-01738-16",
+        "dau_vao": "xom 5 CT h. Nguyên Bình Cao Bằng",
+        "tham_chieu": "xóm 5, xã Ca Thành, huyện Nguyên Bình, tỉnh Cao Bằng",
+        "du_doan": "xóm 5, thị trấn Tĩnh Túc, huyện Nguyên Bình, tỉnh Cao Bằng",
+        "trang_thai": "xac_dinh",
+        "tuyen": {
+          "tinh": "04",
+          "huyen": "052",
+          "xa": "01729"
+        }
+      },
+      {
+        "id": "A-cu-02824-16",
+        "dau_vao": "thon Cửa Đình,Sín C.,h. Si Ma Cai,Lào Cai",
+        "tham_chieu": "thôn Cửa Đình, xã Sín Chéng, huyện Si Ma Cai, tỉnh Lào Cai",
+        "du_doan": "thôn Cửa Đình, xã Sán Chải, huyện Si Ma Cai, tỉnh Lào Cai",
+        "trang_thai": "xac_dinh",
+        "tuyen": {
+          "tinh": "10",
+          "huyen": "084",
+          "xa": "02812"
+        }
+      }
+    ],
+    "17": [
+      {
+        "id": "A-cu-04978-17",
+        "dau_vao": "sio 188/27 đường Đồng Tâm | B0 | huyên Kim Bôi | H0à Bình",
+        "tham_chieu": "188/27, đường Đồng Tâm, thị trấn Bo, huyện Kim Bôi, tỉnh Hoà Bình",
+        "du_doan": "188/27, đường Đồng Tâm, xã Đông Bắc, huyện Kim Bôi, tỉnh Hoà Bình",
+        "trang_thai": "xac_dinh",
+        "tuyen": {
+          "tinh": "17",
+          "huyen": "153",
+          "xa": "05014"
+        }
+      },
+      {
+        "id": "A-cu-05611-17",
+        "dau_vao": "sio 307 đường Đu | Ud | huyên Phú Lương | Th4i Nguyên",
+        "tham_chieu": "307, đường Đu, thị trấn Đu, huyện Phú Lương, tỉnh Thái Nguyên",
+        "du_doan": "307, đường Đu, xã Động Đạt, huyện Phú Lương, tỉnh Thái Nguyên",
+        "trang_thai": "xac_dinh",
+        "tuyen": {
+          "tinh": "19",
+          "huyen": "168",
+          "xa": "05629"
+        }
+      },
+      {
+        "id": "A-cu-10366-17",
+        "dau_vao": "Qu4ng Phú Cầu, x0m 2, th0n Quảng Phú Cầu, huyên Ứng Hòa, H4 Nội",
+        "tham_chieu": "xóm 2, thôn Quảng Phú Cầu, xã Quảng Phú Cầu, huyện Ứng Hòa, thành phố Hà Nội",
+        "du_doan": null,
+        "trang_thai": "khong_khop",
+        "tuyen": null
+      },
+      {
+        "id": "A-cu-15772-17",
+        "dau_vao": "Th1ệu Hóa, sio 187A đường Hải Đường, huyên Thiệu Hóa, Th4nh Hóa",
+        "tham_chieu": "187A, đường Hải Đường, thị trấn Thiệu Hóa, huyện Thiệu Hóa, tỉnh Thanh Hóa",
+        "du_doan": "187A, đường Hải Đường, xã Thiệu Hòa, huyện Thiệu Hóa, tỉnh Thanh Hóa",
+        "trang_thai": "xac_dinh",
+        "tuyen": {
+          "tinh": "38",
+          "huyen": "398",
+          "xa": "15823"
+        }
+      }
+    ],
+    "18": [
+      {
+        "id": "A-cu-03208-18",
+        "dau_vao": "Điện Biên - h. dien bien dong : xom 6, thon Đồng Tiến, x. Phi Nuh",
+        "tham_chieu": "xóm 6, thôn Đồng Tiến, xã Phì Nhừ, huyện Điện Biên Đông, tỉnh Điện Biên",
+        "du_doan": "xóm 6, thôn Đồng Tiến, xã Pú Nhi, huyện Điện Biên Đông, tỉnh Điện Biên",
+        "trang_thai": "xac_dinh",
+        "tuyen": {
+          "tinh": "11",
+          "huyen": "101",
+          "xa": "03370"
+        }
+      },
+      {
+        "id": "A-cu-04126-18",
+        "dau_vao": "Sơn La - h. mai son : xom Bàu Sen, thon Suối Đá, x. Muong Bno",
+        "tham_chieu": "xóm Bàu Sen, thôn Suối Đá, xã Mường Bon, huyện Mai Sơn, tỉnh Sơn La",
+        "du_doan": "xóm Bàu Sen, thôn Suối Đá, xã Mường Bằng, huyện Mai Sơn, tỉnh Sơn La",
+        "trang_thai": "xac_dinh",
+        "tuyen": {
+          "tinh": "14",
+          "huyen": "125",
+          "xa": "04111"
+        }
+      },
+      {
+        "id": "A-cu-04624-18",
+        "dau_vao": "Yên Bái - tx. nghia lo : xom Cửa Đình, thon Đồng Sậy, x. Nghai Lo",
+        "tham_chieu": "xóm Cửa Đình, thôn Đồng Sậy, xã Nghĩa Lộ, thị xã Nghĩa Lộ, tỉnh Yên Bái",
+        "du_doan": "xóm Cửa Đình, thôn Đồng Sậy, xã Nghĩa Lợi, thị xã Nghĩa Lộ, tỉnh Yên Bái",
+        "trang_thai": "xac_dinh",
+        "tuyen": {
+          "tinh": "15",
+          "huyen": "133",
+          "xa": "04294"
+        }
+      },
+      {
+        "id": "A-cu-04585-18",
+        "dau_vao": "Yên Bái, h. tram tau, so50D ngo 13 ngach 9 đường Bình An, TT. Tram Tua",
+        "tham_chieu": "50D, ngõ 13, ngách 9, đường Bình An, thị trấn Trạm Tấu, huyện Trạm Tấu, tỉnh Yên Bái",
+        "du_doan": "50D, ngõ 13, ngách 9, đường Bình An, xã Trạm Tấu, huyện Trạm Tấu, tỉnh Yên Bái",
+        "trang_thai": "xac_dinh",
+        "tuyen": {
+          "tinh": "15",
+          "huyen": "139",
+          "xa": "04600"
+        }
+      }
+    ],
+    "19": [
+      {
+        "id": "A-cu-27439-19",
+        "dau_vao": "nhận tại 213 hẻm 11 đường Bình Hưng Hoà A, phường Bình Hưng Hoà A, quận Bình Tân, thành phố Hồ Chí Minh (không giao về phường Bình Hưng Hòa)",
+        "tham_chieu": "213, hẻm 11, đường Bình Hưng Hoà A, phường Bình Hưng Hoà A, quận Bình Tân, thành phố Hồ Chí Minh",
+        "du_doan": null,
+        "trang_thai": "khong_khop",
+        "tuyen": null
+      },
+      {
+        "id": "A-moi-11948-19",
+        "dau_vao": "nhận tại thôn Hòa Lạc, đặc khu Bạch Long Vĩ, thành phố Hải Phòng (không giao về đặc khu Cát Hải)",
+        "tham_chieu": "thôn Hòa Lạc, đặc khu Bạch Long Vĩ, thành phố Hải Phòng",
+        "du_doan": null,
+        "trang_thai": "khong_khop",
+        "tuyen": null
+      }
+    ],
+    "20": [
+      {
+        "id": "A-moi-11948-20",
+        "dau_vao": "phường Hợp Đức, quận Đồ Sơn, thành phố Hải Phòng là địa chỉ cũ. Đừng dùng dòng đó, điền địa chỉ mới giùm em: thôn Hòa Lạc / đặc khu Bạch Long Vĩ / thành phố Hải Phòng.",
+        "tham_chieu": "thôn Hòa Lạc, đặc khu Bạch Long Vĩ, thành phố Hải Phòng",
+        "du_doan": null,
+        "trang_thai": "khong_khop",
+        "tuyen": null
+      }
+    ]
+  }
+}

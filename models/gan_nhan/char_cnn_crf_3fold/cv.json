@@ -1,0 +1,85 @@
+{
+  "model": "char_cnn_crf",
+  "so_fold": 3,
+  "f1_trung_binh": 0.9986838827893901,
+  "f1_do_lech_chuan": 0.0001902867522964288,
+  "exact_match_trung_binh": 0.9948657019303857,
+  "epoch_train_cuoi": 6,
+  "fold": {
+    "fold_1": {
+      "epoch_tot_nhat": 6,
+      "sample_counts": {
+        "train": 168273,
+        "dev": 84147
+      },
+      "toan_bo": {
+        "so_cau": 84147,
+        "exact_match": 0.9942719288863536,
+        "precision": 0.99823432325549,
+        "recall": 0.9986115838933011,
+        "f1": 0.9984229179367962,
+        "so_doan_dung": 372569,
+        "so_doan_du_doan": 373228,
+        "so_doan_tham_chieu": 373087
+      },
+      "dac_khu": {
+        "precision": 0.9852941176470589,
+        "recall": 0.6979166666666666,
+        "f1": 0.8170731707317073,
+        "so_doan_dung": 67,
+        "so_doan_du_doan": 68,
+        "so_doan_tham_chieu": 96
+      }
+    },
+    "fold_2": {
+      "epoch_tot_nhat": 6,
+      "sample_counts": {
+        "train": 168294,
+        "dev": 84126
+      },
+      "toan_bo": {
+        "so_cau": 84126,
+        "exact_match": 0.9948886194517748,
+        "precision": 0.9987240076881218,
+        "recall": 0.9987909430644097,
+        "f1": 0.9987574742547861,
+        "so_doan_dung": 372567,
+        "so_doan_du_doan": 373043,
+        "so_doan_tham_chieu": 373018
+      },
+      "dac_khu": {
+        "precision": 0.9736842105263158,
+        "recall": 0.7254901960784313,
+        "f1": 0.8314606741573034,
+        "so_doan_dung": 74,
+        "so_doan_du_doan": 76,
+        "so_doan_tham_chieu": 102
+      }
+    },
+    "fold_3": {
+      "epoch_tot_nhat": 5,
+      "sample_counts": {
+        "train": 168273,
+        "dev": 84147
+      },
+      "toan_bo": {
+        "so_cau": 84147,
+        "exact_match": 0.9954365574530286,
+        "precision": 0.9988016310685859,
+        "recall": 0.9989408909922108,
+        "f1": 0.9988712561765881,
+        "so_doan_dung": 372560,
+        "so_doan_du_doan": 373007,
+        "so_doan_tham_chieu": 372955
+      },
+      "dac_khu": {
+        "precision": 0.7540983606557377,
+        "recall": 0.575,
+        "f1": 0.6524822695035462,
+        "so_doan_dung": 46,
+        "so_doan_du_doan": 61,
+        "so_doan_tham_chieu": 80
+      }
+    }
+  }
+}

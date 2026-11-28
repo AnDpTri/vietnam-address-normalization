@@ -97,3 +97,7 @@ Sáu bộ ca kiểm thử tương ứng sáu bảng chuyển đổi 01–06. Cá
 Các bộ 01–04 và 06 dùng đầu vào từ cấp xã trở lên, mỗi mã cấp xã có một ca. Bộ 05 dùng đầu vào từ cấp huyện trở lên, mỗi huyện có một ca chuyển trực tiếp sang đặc khu. Khi chạy test, đưa trường `dia_chi_dau_vao` vào hệ thống và dùng trường `mong_doi` để so kết quả. Trường `ma_xa_cu` hoặc `ma_huyen_cu` giúp truy căn cứ.
 
 Nhóm 04 có 440 ca mang trạng thái `chua_xac_dinh_dich`, đặt `dia_chi_moi` là `null` và kèm `dich_co_the`. Đối chiếu ứng viên theo tập mã đích. Ca xã Kỳ Lợi có một đích địa bàn là phường Vũng Áng. Đáp án lấy tên đầy đủ từ danh mục mới và chỉ xét quan hệ có `co_chuyen_dia_ban=1`.
+
+## Dữ liệu phát triển và kiểm thử chính thức
+
+Hai bộ đã sinh đủ 560.952 dòng JSONL nén gzip, gồm một ca sạch và 20 ca bẩn cho mỗi địa chỉ gốc ở mỗi bộ. Bộ phát triển chia train, dev và kiểm tra nội bộ. Bộ kiểm thử chính thức dành cho đánh giá end-to-end. [Định dạng, số lượng và cách đọc](du_lieu_khoi_phuc/README.md)

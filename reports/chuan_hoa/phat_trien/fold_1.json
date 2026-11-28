@@ -1,0 +1,1144 @@
+{
+  "tap": "fold_1",
+  "sha256_du_lieu": "6ff3ed440fd0f0b8d9af163c58d3f8263e9a0f3f9209d062ecca5add3869fa5b",
+  "thiet_bi": "cpu",
+  "checkpoint_gan_nhan": "fold_1/best.pt",
+  "checkpoint_cham_hanh_chinh": "fold_1",
+  "beam_width": 4,
+  "mau_gioi_han": 0,
+  "giay": 223.67,
+  "toan_bo": {
+    "dem": {
+      "so_cau": 84147,
+      "khop_end_to_end": 83066,
+      "khop_trang_thai": 83894,
+      "khop_dia_chi_hoac_tap_dich": 83106,
+      "khop_ma_hoac_tap_ma": 83681,
+      "co_ma_dich_dung": 83777,
+      "chon_mot_dich_khi_nhieu_dich": 96
+    },
+    "ty_le": {
+      "khop_end_to_end": 0.987153433871677,
+      "khop_trang_thai": 0.9969933568635839,
+      "khop_dia_chi_hoac_tap_dich": 0.9876287924703198,
+      "khop_ma_hoac_tap_ma": 0.9944620723258107,
+      "co_ma_dich_dung": 0.9956029329625536,
+      "chon_mot_dich_khi_nhieu_dich": 0.001140860636742843
+    }
+  },
+  "theo_ca": {
+    "00": {
+      "dem": {
+        "so_cau": 4007,
+        "khop_end_to_end": 4003,
+        "khop_trang_thai": 4003,
+        "khop_dia_chi_hoac_tap_dich": 4003,
+        "khop_ma_hoac_tap_ma": 4003,
+        "co_ma_dich_dung": 4003,
+        "chon_mot_dich_khi_nhieu_dich": 0
+      },
+      "ty_le": {
+        "khop_end_to_end": 0.99900174694285,
+        "khop_trang_thai": 0.99900174694285,
+        "khop_dia_chi_hoac_tap_dich": 0.99900174694285,
+        "khop_ma_hoac_tap_ma": 0.99900174694285,
+        "co_ma_dich_dung": 0.99900174694285,
+        "chon_mot_dich_khi_nhieu_dich": 0.0
+      }
+    },
+    "01": {
+      "dem": {
+        "so_cau": 4007,
+        "khop_end_to_end": 4002,
+        "khop_trang_thai": 4002,
+        "khop_dia_chi_hoac_tap_dich": 4002,
+        "khop_ma_hoac_tap_ma": 4002,
+        "co_ma_dich_dung": 4002,
+        "chon_mot_dich_khi_nhieu_dich": 0
+      },
+      "ty_le": {
+        "khop_end_to_end": 0.9987521836785626,
+        "khop_trang_thai": 0.9987521836785626,
+        "khop_dia_chi_hoac_tap_dich": 0.9987521836785626,
+        "khop_ma_hoac_tap_ma": 0.9987521836785626,
+        "co_ma_dich_dung": 0.9987521836785626,
+        "chon_mot_dich_khi_nhieu_dich": 0.0
+      }
+    },
+    "02": {
+      "dem": {
+        "so_cau": 4007,
+        "khop_end_to_end": 4003,
+        "khop_trang_thai": 4003,
+        "khop_dia_chi_hoac_tap_dich": 4003,
+        "khop_ma_hoac_tap_ma": 4003,
+        "co_ma_dich_dung": 4003,
+        "chon_mot_dich_khi_nhieu_dich": 0
+      },
+      "ty_le": {
+        "khop_end_to_end": 0.99900174694285,
+        "khop_trang_thai": 0.99900174694285,
+        "khop_dia_chi_hoac_tap_dich": 0.99900174694285,
+        "khop_ma_hoac_tap_ma": 0.99900174694285,
+        "co_ma_dich_dung": 0.99900174694285,
+        "chon_mot_dich_khi_nhieu_dich": 0.0
+      }
+    },
+    "03": {
+      "dem": {
+        "so_cau": 4007,
+        "khop_end_to_end": 4002,
+        "khop_trang_thai": 4002,
+        "khop_dia_chi_hoac_tap_dich": 4002,
+        "khop_ma_hoac_tap_ma": 4002,
+        "co_ma_dich_dung": 4002,
+        "chon_mot_dich_khi_nhieu_dich": 0
+      },
+      "ty_le": {
+        "khop_end_to_end": 0.9987521836785626,
+        "khop_trang_thai": 0.9987521836785626,
+        "khop_dia_chi_hoac_tap_dich": 0.9987521836785626,
+        "khop_ma_hoac_tap_ma": 0.9987521836785626,
+        "co_ma_dich_dung": 0.9987521836785626,
+        "chon_mot_dich_khi_nhieu_dich": 0.0
+      }
+    },
+    "04": {
+      "dem": {
+        "so_cau": 4007,
+        "khop_end_to_end": 3973,
+        "khop_trang_thai": 3980,
+        "khop_dia_chi_hoac_tap_dich": 3975,
+        "khop_ma_hoac_tap_ma": 3975,
+        "co_ma_dich_dung": 3995,
+        "chon_mot_dich_khi_nhieu_dich": 20
+      },
+      "ty_le": {
+        "khop_end_to_end": 0.9915148490142252,
+        "khop_trang_thai": 0.9932617918642376,
+        "khop_dia_chi_hoac_tap_dich": 0.9920139755428001,
+        "khop_ma_hoac_tap_ma": 0.9920139755428001,
+        "co_ma_dich_dung": 0.99700524082855,
+        "chon_mot_dich_khi_nhieu_dich": 0.0049912652857499375
+      }
+    },
+    "05": {
+      "dem": {
+        "so_cau": 4007,
+        "khop_end_to_end": 4003,
+        "khop_trang_thai": 4003,
+        "khop_dia_chi_hoac_tap_dich": 4003,
+        "khop_ma_hoac_tap_ma": 4003,
+        "co_ma_dich_dung": 4003,
+        "chon_mot_dich_khi_nhieu_dich": 0
+      },
+      "ty_le": {
+        "khop_end_to_end": 0.99900174694285,
+        "khop_trang_thai": 0.99900174694285,
+        "khop_dia_chi_hoac_tap_dich": 0.99900174694285,
+        "khop_ma_hoac_tap_ma": 0.99900174694285,
+        "co_ma_dich_dung": 0.99900174694285,
+        "chon_mot_dich_khi_nhieu_dich": 0.0
+      }
+    },
+    "06": {
+      "dem": {
+        "so_cau": 4007,
+        "khop_end_to_end": 3996,
+        "khop_trang_thai": 3996,
+        "khop_dia_chi_hoac_tap_dich": 3996,
+        "khop_ma_hoac_tap_ma": 3996,
+        "co_ma_dich_dung": 3996,
+        "chon_mot_dich_khi_nhieu_dich": 0
+      },
+      "ty_le": {
+        "khop_end_to_end": 0.9972548040928375,
+        "khop_trang_thai": 0.9972548040928375,
+        "khop_dia_chi_hoac_tap_dich": 0.9972548040928375,
+        "khop_ma_hoac_tap_ma": 0.9972548040928375,
+        "co_ma_dich_dung": 0.9972548040928375,
+        "chon_mot_dich_khi_nhieu_dich": 0.0
+      }
+    },
+    "07": {
+      "dem": {
+        "so_cau": 4007,
+        "khop_end_to_end": 4000,
+        "khop_trang_thai": 4000,
+        "khop_dia_chi_hoac_tap_dich": 4000,
+        "khop_ma_hoac_tap_ma": 4000,
+        "co_ma_dich_dung": 4000,
+        "chon_mot_dich_khi_nhieu_dich": 0
+      },
+      "ty_le": {
+        "khop_end_to_end": 0.9982530571499876,
+        "khop_trang_thai": 0.9982530571499876,
+        "khop_dia_chi_hoac_tap_dich": 0.9982530571499876,
+        "khop_ma_hoac_tap_ma": 0.9982530571499876,
+        "co_ma_dich_dung": 0.9982530571499876,
+        "chon_mot_dich_khi_nhieu_dich": 0.0
+      }
+    },
+    "08": {
+      "dem": {
+        "so_cau": 4007,
+        "khop_end_to_end": 3981,
+        "khop_trang_thai": 3991,
+        "khop_dia_chi_hoac_tap_dich": 3989,
+        "khop_ma_hoac_tap_ma": 3996,
+        "co_ma_dich_dung": 3998,
+        "chon_mot_dich_khi_nhieu_dich": 2
+      },
+      "ty_le": {
+        "khop_end_to_end": 0.9935113551285251,
+        "khop_trang_thai": 0.9960069877714001,
+        "khop_dia_chi_hoac_tap_dich": 0.9955078612428251,
+        "khop_ma_hoac_tap_ma": 0.9972548040928375,
+        "co_ma_dich_dung": 0.9977539306214125,
+        "chon_mot_dich_khi_nhieu_dich": 0.0004991265285749938
+      }
+    },
+    "09": {
+      "dem": {
+        "so_cau": 4007,
+        "khop_end_to_end": 4003,
+        "khop_trang_thai": 4003,
+        "khop_dia_chi_hoac_tap_dich": 4003,
+        "khop_ma_hoac_tap_ma": 4003,
+        "co_ma_dich_dung": 4003,
+        "chon_mot_dich_khi_nhieu_dich": 0
+      },
+      "ty_le": {
+        "khop_end_to_end": 0.99900174694285,
+        "khop_trang_thai": 0.99900174694285,
+        "khop_dia_chi_hoac_tap_dich": 0.99900174694285,
+        "khop_ma_hoac_tap_ma": 0.99900174694285,
+        "co_ma_dich_dung": 0.99900174694285,
+        "chon_mot_dich_khi_nhieu_dich": 0.0
+      }
+    },
+    "10": {
+      "dem": {
+        "so_cau": 4007,
+        "khop_end_to_end": 4003,
+        "khop_trang_thai": 4003,
+        "khop_dia_chi_hoac_tap_dich": 4003,
+        "khop_ma_hoac_tap_ma": 4003,
+        "co_ma_dich_dung": 4003,
+        "chon_mot_dich_khi_nhieu_dich": 0
+      },
+      "ty_le": {
+        "khop_end_to_end": 0.99900174694285,
+        "khop_trang_thai": 0.99900174694285,
+        "khop_dia_chi_hoac_tap_dich": 0.99900174694285,
+        "khop_ma_hoac_tap_ma": 0.99900174694285,
+        "co_ma_dich_dung": 0.99900174694285,
+        "chon_mot_dich_khi_nhieu_dich": 0.0
+      }
+    },
+    "11": {
+      "dem": {
+        "so_cau": 4007,
+        "khop_end_to_end": 3989,
+        "khop_trang_thai": 4003,
+        "khop_dia_chi_hoac_tap_dich": 3989,
+        "khop_ma_hoac_tap_ma": 3989,
+        "co_ma_dich_dung": 3989,
+        "chon_mot_dich_khi_nhieu_dich": 0
+      },
+      "ty_le": {
+        "khop_end_to_end": 0.9955078612428251,
+        "khop_trang_thai": 0.99900174694285,
+        "khop_dia_chi_hoac_tap_dich": 0.9955078612428251,
+        "khop_ma_hoac_tap_ma": 0.9955078612428251,
+        "co_ma_dich_dung": 0.9955078612428251,
+        "chon_mot_dich_khi_nhieu_dich": 0.0
+      }
+    },
+    "12": {
+      "dem": {
+        "so_cau": 4007,
+        "khop_end_to_end": 3994,
+        "khop_trang_thai": 4003,
+        "khop_dia_chi_hoac_tap_dich": 3994,
+        "khop_ma_hoac_tap_ma": 3994,
+        "co_ma_dich_dung": 3994,
+        "chon_mot_dich_khi_nhieu_dich": 0
+      },
+      "ty_le": {
+        "khop_end_to_end": 0.9967556775642625,
+        "khop_trang_thai": 0.99900174694285,
+        "khop_dia_chi_hoac_tap_dich": 0.9967556775642625,
+        "khop_ma_hoac_tap_ma": 0.9967556775642625,
+        "co_ma_dich_dung": 0.9967556775642625,
+        "chon_mot_dich_khi_nhieu_dich": 0.0
+      }
+    },
+    "13": {
+      "dem": {
+        "so_cau": 4007,
+        "khop_end_to_end": 4003,
+        "khop_trang_thai": 4003,
+        "khop_dia_chi_hoac_tap_dich": 4003,
+        "khop_ma_hoac_tap_ma": 4003,
+        "co_ma_dich_dung": 4003,
+        "chon_mot_dich_khi_nhieu_dich": 0
+      },
+      "ty_le": {
+        "khop_end_to_end": 0.99900174694285,
+        "khop_trang_thai": 0.99900174694285,
+        "khop_dia_chi_hoac_tap_dich": 0.99900174694285,
+        "khop_ma_hoac_tap_ma": 0.99900174694285,
+        "co_ma_dich_dung": 0.99900174694285,
+        "chon_mot_dich_khi_nhieu_dich": 0.0
+      }
+    },
+    "14": {
+      "dem": {
+        "so_cau": 4007,
+        "khop_end_to_end": 3933,
+        "khop_trang_thai": 3967,
+        "khop_dia_chi_hoac_tap_dich": 3943,
+        "khop_ma_hoac_tap_ma": 3943,
+        "co_ma_dich_dung": 3967,
+        "chon_mot_dich_khi_nhieu_dich": 24
+      },
+      "ty_le": {
+        "khop_end_to_end": 0.9815323184427253,
+        "khop_trang_thai": 0.9900174694285001,
+        "khop_dia_chi_hoac_tap_dich": 0.9840279510856001,
+        "khop_ma_hoac_tap_ma": 0.9840279510856001,
+        "co_ma_dich_dung": 0.9900174694285001,
+        "chon_mot_dich_khi_nhieu_dich": 0.005989518342899925
+      }
+    },
+    "15": {
+      "dem": {
+        "so_cau": 4007,
+        "khop_end_to_end": 3410,
+        "khop_trang_thai": 3991,
+        "khop_dia_chi_hoac_tap_dich": 3416,
+        "khop_ma_hoac_tap_ma": 3976,
+        "co_ma_dich_dung": 3978,
+        "chon_mot_dich_khi_nhieu_dich": 2
+      },
+      "ty_le": {
+        "khop_end_to_end": 0.8510107312203644,
+        "khop_trang_thai": 0.9960069877714001,
+        "khop_dia_chi_hoac_tap_dich": 0.8525081108060893,
+        "khop_ma_hoac_tap_ma": 0.9922635388070876,
+        "co_ma_dich_dung": 0.9927626653356626,
+        "chon_mot_dich_khi_nhieu_dich": 0.0004991265285749938
+      }
+    },
+    "16": {
+      "dem": {
+        "so_cau": 4007,
+        "khop_end_to_end": 3827,
+        "khop_trang_thai": 3969,
+        "khop_dia_chi_hoac_tap_dich": 3829,
+        "khop_ma_hoac_tap_ma": 3837,
+        "co_ma_dich_dung": 3861,
+        "chon_mot_dich_khi_nhieu_dich": 25
+      },
+      "ty_le": {
+        "khop_end_to_end": 0.9550786124282505,
+        "khop_trang_thai": 0.9905165959570751,
+        "khop_dia_chi_hoac_tap_dich": 0.9555777389568255,
+        "khop_ma_hoac_tap_ma": 0.9575742450711255,
+        "co_ma_dich_dung": 0.9635637634140255,
+        "chon_mot_dich_khi_nhieu_dich": 0.006239081607187422
+      }
+    },
+    "17": {
+      "dem": {
+        "so_cau": 4007,
+        "khop_end_to_end": 3978,
+        "khop_trang_thai": 3987,
+        "khop_dia_chi_hoac_tap_dich": 3988,
+        "khop_ma_hoac_tap_ma": 3988,
+        "co_ma_dich_dung": 3991,
+        "chon_mot_dich_khi_nhieu_dich": 3
+      },
+      "ty_le": {
+        "khop_end_to_end": 0.9927626653356626,
+        "khop_trang_thai": 0.9950087347142501,
+        "khop_dia_chi_hoac_tap_dich": 0.9952582979785376,
+        "khop_ma_hoac_tap_ma": 0.9952582979785376,
+        "co_ma_dich_dung": 0.9960069877714001,
+        "chon_mot_dich_khi_nhieu_dich": 0.0007486897928624906
+      }
+    },
+    "18": {
+      "dem": {
+        "so_cau": 4007,
+        "khop_end_to_end": 3957,
+        "khop_trang_thai": 3979,
+        "khop_dia_chi_hoac_tap_dich": 3959,
+        "khop_ma_hoac_tap_ma": 3959,
+        "co_ma_dich_dung": 3980,
+        "chon_mot_dich_khi_nhieu_dich": 20
+      },
+      "ty_le": {
+        "khop_end_to_end": 0.9875218367856251,
+        "khop_trang_thai": 0.9930122285999501,
+        "khop_dia_chi_hoac_tap_dich": 0.9880209633142002,
+        "khop_ma_hoac_tap_ma": 0.9880209633142002,
+        "co_ma_dich_dung": 0.9932617918642376,
+        "chon_mot_dich_khi_nhieu_dich": 0.0049912652857499375
+      }
+    },
+    "19": {
+      "dem": {
+        "so_cau": 4007,
+        "khop_end_to_end": 4003,
+        "khop_trang_thai": 4003,
+        "khop_dia_chi_hoac_tap_dich": 4003,
+        "khop_ma_hoac_tap_ma": 4003,
+        "co_ma_dich_dung": 4003,
+        "chon_mot_dich_khi_nhieu_dich": 0
+      },
+      "ty_le": {
+        "khop_end_to_end": 0.99900174694285,
+        "khop_trang_thai": 0.99900174694285,
+        "khop_dia_chi_hoac_tap_dich": 0.99900174694285,
+        "khop_ma_hoac_tap_ma": 0.99900174694285,
+        "co_ma_dich_dung": 0.99900174694285,
+        "chon_mot_dich_khi_nhieu_dich": 0.0
+      }
+    },
+    "20": {
+      "dem": {
+        "so_cau": 4007,
+        "khop_end_to_end": 4003,
+        "khop_trang_thai": 4003,
+        "khop_dia_chi_hoac_tap_dich": 4003,
+        "khop_ma_hoac_tap_ma": 4003,
+        "co_ma_dich_dung": 4003,
+        "chon_mot_dich_khi_nhieu_dich": 0
+      },
+      "ty_le": {
+        "khop_end_to_end": 0.99900174694285,
+        "khop_trang_thai": 0.99900174694285,
+        "khop_dia_chi_hoac_tap_dich": 0.99900174694285,
+        "khop_ma_hoac_tap_ma": 0.99900174694285,
+        "co_ma_dich_dung": 0.99900174694285,
+        "chon_mot_dich_khi_nhieu_dich": 0.0
+      }
+    }
+  },
+  "theo_moc": {
+    "cu": {
+      "dem": {
+        "so_cau": 63147,
+        "khop_end_to_end": 62419,
+        "khop_trang_thai": 62977,
+        "khop_dia_chi_hoac_tap_dich": 62459,
+        "khop_ma_hoac_tap_ma": 62881,
+        "co_ma_dich_dung": 62944,
+        "chon_mot_dich_khi_nhieu_dich": 63
+      },
+      "ty_le": {
+        "khop_end_to_end": 0.9884713446402837,
+        "khop_trang_thai": 0.9973078689407257,
+        "khop_dia_chi_hoac_tap_dich": 0.989104787242466,
+        "khop_ma_hoac_tap_ma": 0.9957876066954883,
+        "co_ma_dich_dung": 0.9967852787939253,
+        "chon_mot_dich_khi_nhieu_dich": 0.0009976720984369804
+      }
+    },
+    "moi": {
+      "dem": {
+        "so_cau": 21000,
+        "khop_end_to_end": 20647,
+        "khop_trang_thai": 20917,
+        "khop_dia_chi_hoac_tap_dich": 20647,
+        "khop_ma_hoac_tap_ma": 20800,
+        "co_ma_dich_dung": 20833,
+        "chon_mot_dich_khi_nhieu_dich": 33
+      },
+      "ty_le": {
+        "khop_end_to_end": 0.9831904761904762,
+        "khop_trang_thai": 0.9960476190476191,
+        "khop_dia_chi_hoac_tap_dich": 0.9831904761904762,
+        "khop_ma_hoac_tap_ma": 0.9904761904761905,
+        "co_ma_dich_dung": 0.9920476190476191,
+        "chon_mot_dich_khi_nhieu_dich": 0.0015714285714285715
+      }
+    }
+  },
+  "theo_trang_thai_chuan": {
+    "chua_xac_dinh_dich": {
+      "dem": {
+        "so_cau": 4263,
+        "khop_end_to_end": 4198,
+        "khop_trang_thai": 4213,
+        "khop_dia_chi_hoac_tap_dich": 4198,
+        "khop_ma_hoac_tap_ma": 4208,
+        "co_ma_dich_dung": 4211,
+        "chon_mot_dich_khi_nhieu_dich": 5
+      },
+      "ty_le": {
+        "khop_end_to_end": 0.9847525216983345,
+        "khop_trang_thai": 0.9882711705371804,
+        "khop_dia_chi_hoac_tap_dich": 0.9847525216983345,
+        "khop_ma_hoac_tap_ma": 0.9870982875908985,
+        "co_ma_dich_dung": 0.9878020173586676,
+        "chon_mot_dich_khi_nhieu_dich": 0.001172882946281961
+      }
+    },
+    "da_chuan": {
+      "dem": {
+        "so_cau": 20967,
+        "khop_end_to_end": 20647,
+        "khop_trang_thai": 20917,
+        "khop_dia_chi_hoac_tap_dich": 20647,
+        "khop_ma_hoac_tap_ma": 20800,
+        "co_ma_dich_dung": 20800,
+        "chon_mot_dich_khi_nhieu_dich": 0
+      },
+      "ty_le": {
+        "khop_end_to_end": 0.9847379214956837,
+        "khop_trang_thai": 0.9976153002337006,
+        "khop_dia_chi_hoac_tap_dich": 0.9847379214956837,
+        "khop_ma_hoac_tap_ma": 0.99203510278056,
+        "co_ma_dich_dung": 0.99203510278056,
+        "chon_mot_dich_khi_nhieu_dich": 0.0
+      }
+    },
+    "da_chuyen_doi": {
+      "dem": {
+        "so_cau": 58784,
+        "khop_end_to_end": 58221,
+        "khop_trang_thai": 58764,
+        "khop_dia_chi_hoac_tap_dich": 58221,
+        "khop_ma_hoac_tap_ma": 58631,
+        "co_ma_dich_dung": 58634,
+        "chon_mot_dich_khi_nhieu_dich": 0
+      },
+      "ty_le": {
+        "khop_end_to_end": 0.9904225639629831,
+        "khop_trang_thai": 0.9996597713663582,
+        "khop_dia_chi_hoac_tap_dich": 0.9904225639629831,
+        "khop_ma_hoac_tap_ma": 0.9973972509526402,
+        "co_ma_dich_dung": 0.9974482852476865,
+        "chon_mot_dich_khi_nhieu_dich": 0.0
+      }
+    },
+    "khoi_phuc_mo_ho": {
+      "dem": {
+        "so_cau": 133,
+        "khop_end_to_end": 0,
+        "khop_trang_thai": 0,
+        "khop_dia_chi_hoac_tap_dich": 40,
+        "khop_ma_hoac_tap_ma": 42,
+        "co_ma_dich_dung": 132,
+        "chon_mot_dich_khi_nhieu_dich": 91
+      },
+      "ty_le": {
+        "khop_end_to_end": 0.0,
+        "khop_trang_thai": 0.0,
+        "khop_dia_chi_hoac_tap_dich": 0.3007518796992481,
+        "khop_ma_hoac_tap_ma": 0.3157894736842105,
+        "co_ma_dich_dung": 0.9924812030075187,
+        "chon_mot_dich_khi_nhieu_dich": 0.6842105263157895
+      }
+    }
+  },
+  "trang_thai_tham_chieu_va_du_doan": {
+    "chua_xac_dinh_dich": {
+      "chua_xac_dinh_dich": 4213,
+      "da_chuyen_doi": 5,
+      "khong_khoi_phuc_duoc": 45
+    },
+    "da_chuyen_doi": {
+      "da_chuyen_doi": 58764,
+      "chua_xac_dinh_dich": 4,
+      "khong_khoi_phuc_duoc": 16
+    },
+    "khoi_phuc_mo_ho": {
+      "da_chuyen_doi": 100,
+      "da_chuan": 33
+    },
+    "da_chuan": {
+      "da_chuan": 20917,
+      "khong_khoi_phuc_duoc": 30,
+      "da_chuyen_doi": 20
+    }
+  },
+  "vi_du_sai": {
+    "chua_xac_dinh_dich": [
+      {
+        "id": "A-cu-00214-16",
+        "dau_vao": "to dan pho 15 QT q. Đống Đa HN",
+        "mong_doi": [
+          [
+            "00229",
+            "tổ dân phố 15, Phường Kim Liên, Thành phố Hà Nội"
+          ],
+          [
+            "00235",
+            "tổ dân phố 15, Phường Đống Đa, Thành phố Hà Nội"
+          ]
+        ],
+        "du_doan": [
+          [
+            "00235",
+            "tổ dân phố 15, Phường Đống Đa, Thành phố Hà Nội"
+          ]
+        ],
+        "trang_thai_du_doan": "da_chuyen_doi"
+      },
+      {
+        "id": "A-cu-00226-16",
+        "dau_vao": "100 ngo 16 ngach 24 đường Tân Hòa PLTT q. Đống Đa HN",
+        "mong_doi": [
+          [
+            "00226",
+            "100, ngõ 16, ngách 24, đường Tân Hòa, Phường Văn Miếu - Quốc Tử Giám, Thành phố Hà Nội"
+          ],
+          [
+            "00229",
+            "100, ngõ 16, ngách 24, đường Tân Hòa, Phường Kim Liên, Thành phố Hà Nội"
+          ]
+        ],
+        "du_doan": [
+          [
+            "00199",
+            "100, ngõ 16, ngách 24, đường Tân Hòa, Phường Láng, Thành phố Hà Nội"
+          ]
+        ],
+        "trang_thai_du_doan": "da_chuyen_doi"
+      },
+      {
+        "id": "A-cu-00217-16",
+        "dau_vao": "189 ngo 21 ngach 3 đường Hương Giang. TL. q. Đống Đa. HN",
+        "mong_doi": [
+          [
+            "00190",
+            "189, ngõ 21, ngách 3, đường Hương Giang, Phường Ô Chợ Dừa, Thành phố Hà Nội"
+          ],
+          [
+            "00229",
+            "189, ngõ 21, ngách 3, đường Hương Giang, Phường Kim Liên, Thành phố Hà Nội"
+          ],
+          [
+            "00235",
+            "189, ngõ 21, ngách 3, đường Hương Giang, Phường Đống Đa, Thành phố Hà Nội"
+          ]
+        ],
+        "du_doan": [
+          [
+            "00199",
+            "189, ngõ 21, ngách 3, đường Hương Giang, Phường Láng, Thành phố Hà Nội"
+          ]
+        ],
+        "trang_thai_du_doan": "da_chuyen_doi"
+      },
+      {
+        "id": "A-cu-00208-15",
+        "dau_vao": "Nam Ddoongf, căn hộ 905, tầng 9, tòa nhà E5, HN, quan dong da",
+        "mong_doi": [
+          [
+            "00226",
+            "căn hộ 905, tầng 9, tòa nhà E5, Phường Văn Miếu - Quốc Tử Giám, Thành phố Hà Nội"
+          ],
+          [
+            "00229",
+            "căn hộ 905, tầng 9, tòa nhà E5, Phường Kim Liên, Thành phố Hà Nội"
+          ],
+          [
+            "00235",
+            "căn hộ 905, tầng 9, tòa nhà E5, Phường Đống Đa, Thành phố Hà Nội"
+          ]
+        ],
+        "du_doan": [],
+        "trang_thai_du_doan": "khong_khoi_phuc_duoc"
+      },
+      {
+        "id": "A-cu-00214-12",
+        "dau_vao": "Đ/c tổ dân phố 15, phường Quang Trung, quận Ddoongs Đa, thành phố Hà Nội",
+        "mong_doi": [
+          [
+            "00229",
+            "tổ dân phố 15, Phường Kim Liên, Thành phố Hà Nội"
+          ],
+          [
+            "00235",
+            "tổ dân phố 15, Phường Đống Đa, Thành phố Hà Nội"
+          ]
+        ],
+        "du_doan": [
+          [
+            "09552",
+            "tổ dân phố 15, Phường Kiến Hưng, Thành phố Hà Nội"
+          ],
+          [
+            "09556",
+            "tổ dân phố 15, Phường Hà Đông, Thành phố Hà Nội"
+          ]
+        ],
+        "trang_thai_du_doan": "chua_xac_dinh_dich"
+      },
+      {
+        "id": "A-cu-00226-14",
+        "dau_vao": "so 100 ngo16 ngach 24 đường Tân Hòa / Phuong Lien - Trugn Tu / q. dong da / HN",
+        "mong_doi": [
+          [
+            "00226",
+            "100, ngõ 16, ngách 24, đường Tân Hòa, Phường Văn Miếu - Quốc Tử Giám, Thành phố Hà Nội"
+          ],
+          [
+            "00229",
+            "100, ngõ 16, ngách 24, đường Tân Hòa, Phường Kim Liên, Thành phố Hà Nội"
+          ]
+        ],
+        "du_doan": [],
+        "trang_thai_du_doan": "khong_khoi_phuc_duoc"
+      },
+      {
+        "id": "A-cu-00226-18",
+        "dau_vao": "HN, q. dong da, so100 ngo 16 ngach 24 đường Tân Hòa, p. Phuong Lien - Trugn Tu",
+        "mong_doi": [
+          [
+            "00226",
+            "100, ngõ 16, ngách 24, đường Tân Hòa, Phường Văn Miếu - Quốc Tử Giám, Thành phố Hà Nội"
+          ],
+          [
+            "00229",
+            "100, ngõ 16, ngách 24, đường Tân Hòa, Phường Kim Liên, Thành phố Hà Nội"
+          ]
+        ],
+        "du_doan": [],
+        "trang_thai_du_doan": "khong_khoi_phuc_duoc"
+      },
+      {
+        "id": "A-cu-00181-14",
+        "dau_vao": "so 72/26 ngo9 ngach 23 đường Thành Công - Van Mieu - Quoc Tu Gima - q. dong da - HN",
+        "mong_doi": [
+          [
+            "00190",
+            "72/26, ngõ 9, ngách 23, đường Thành Công, Phường Ô Chợ Dừa, Thành phố Hà Nội"
+          ],
+          [
+            "00226",
+            "72/26, ngõ 9, ngách 23, đường Thành Công, Phường Văn Miếu - Quốc Tử Giám, Thành phố Hà Nội"
+          ]
+        ],
+        "du_doan": [],
+        "trang_thai_du_doan": "khong_khoi_phuc_duoc"
+      }
+    ],
+    "da_chuan": [
+      {
+        "id": "A-moi-00430-16",
+        "dau_vao": "xom 23. Đa P.. HN",
+        "mong_doi": [
+          [
+            "00430",
+            "xóm 23, Xã Đa Phúc, Thành phố Hà Nội"
+          ]
+        ],
+        "du_doan": [
+          [
+            "09784",
+            "xóm 23, Xã Đan Phượng, Thành phố Hà Nội"
+          ]
+        ],
+        "trang_thai_du_doan": "da_chuan"
+      },
+      {
+        "id": "A-moi-00577-16",
+        "dau_vao": "làng Bình An. BT. HN",
+        "mong_doi": [
+          [
+            "00577",
+            "làng Bình An, Xã Bát Tràng, Thành phố Hà Nội"
+          ]
+        ],
+        "du_doan": [
+          [
+            "09676",
+            "làng Bình An, Xã Bất Bạt, Thành phố Hà Nội"
+          ]
+        ],
+        "trang_thai_du_doan": "da_chuan"
+      },
+      {
+        "id": "A-moi-00004-16",
+        "dau_vao": "to dan pho 5 Ba Đ. HN",
+        "mong_doi": [
+          [
+            "00004",
+            "tổ dân phố 5, Phường Ba Đình, Thành phố Hà Nội"
+          ]
+        ],
+        "du_doan": [
+          [
+            "00118",
+            "tổ dân phố 5, Phường Bồ Đề, Thành phố Hà Nội"
+          ]
+        ],
+        "trang_thai_du_doan": "da_chuan"
+      },
+      {
+        "id": "A-moi-00454-16",
+        "dau_vao": "thon Tân Bình. DA. HN",
+        "mong_doi": [
+          [
+            "00454",
+            "thôn Tân Bình, Xã Đông Anh, Thành phố Hà Nội"
+          ]
+        ],
+        "du_doan": [
+          [
+            "00235",
+            "thôn Tân Bình, Phường Đống Đa, Thành phố Hà Nội"
+          ]
+        ],
+        "trang_thai_du_doan": "da_chuan"
+      },
+      {
+        "id": "A-moi-00328-16",
+        "dau_vao": "40B đường Bình Minh LN HN",
+        "mong_doi": [
+          [
+            "00328",
+            "40B, đường Bình Minh, Phường Lĩnh Nam, Thành phố Hà Nội"
+          ]
+        ],
+        "du_doan": [
+          [
+            "00199",
+            "40B, đường Bình Minh, Phường Láng, Thành phố Hà Nội"
+          ]
+        ],
+        "trang_thai_du_doan": "da_chuan"
+      },
+      {
+        "id": "A-moi-00316-16",
+        "dau_vao": "52/16 đường Trúc Đào,DC,HN",
+        "mong_doi": [
+          [
+            "00316",
+            "52/16, đường Trúc Đào, Phường Định Công, Thành phố Hà Nội"
+          ]
+        ],
+        "du_doan": [
+          [
+            "10279",
+            "52/16, đường Trúc Đào, Xã Phượng Dực, Thành phố Hà Nội"
+          ]
+        ],
+        "trang_thai_du_doan": "da_chuan"
+      },
+      {
+        "id": "A-moi-00352-16",
+        "dau_vao": "to dan pho 14. Phương L.. HN",
+        "mong_doi": [
+          [
+            "00352",
+            "tổ dân phố 14, Phường Phương Liệt, Thành phố Hà Nội"
+          ]
+        ],
+        "du_doan": [
+          [
+            "09568",
+            "tổ dân phố 14, Phường Phú Lương, Thành phố Hà Nội"
+          ]
+        ],
+        "trang_thai_du_doan": "da_chuan"
+      },
+      {
+        "id": "A-moi-00091-16",
+        "dau_vao": "256/6 đường Hồng Hà. Phú T.. HN",
+        "mong_doi": [
+          [
+            "00091",
+            "256/6, đường Hồng Hà, Phường Phú Thượng, Thành phố Hà Nội"
+          ]
+        ],
+        "du_doan": [
+          [
+            "09715",
+            "256/6, đường Hồng Hà, Xã Phúc Thọ, Thành phố Hà Nội"
+          ]
+        ],
+        "trang_thai_du_doan": "da_chuan"
+      }
+    ],
+    "da_chuyen_doi": [
+      {
+        "id": "A-cu-00085-16",
+        "dau_vao": "304/21 đường Hòa Bình,PCT,q. Hoàn Kiếm,HN",
+        "mong_doi": [
+          [
+            "00082",
+            "304/21, đường Hòa Bình, Phường Cửa Nam, Thành phố Hà Nội"
+          ]
+        ],
+        "du_doan": [
+          [
+            "00097",
+            "304/21, đường Hòa Bình, Phường Hồng Hà, Thành phố Hà Nội"
+          ]
+        ],
+        "trang_thai_du_doan": "da_chuyen_doi"
+      },
+      {
+        "id": "A-cu-00052-14",
+        "dau_vao": "phòng 314, dãy nhà B, lô 8, Hagn Bo, q. hoan kiem, HN",
+        "mong_doi": [
+          [
+            "00070",
+            "phòng 314, dãy nhà B, lô 8, Phường Hoàn Kiếm, Thành phố Hà Nội"
+          ]
+        ],
+        "du_doan": [
+          [
+            "00070",
+            "phòng 314, dãy nhà B, lô 8, Phường Hoàn Kiếm, Thành phố Hà Nội"
+          ],
+          [
+            "00082",
+            "phòng 314, dãy nhà B, lô 8, Phường Cửa Nam, Thành phố Hà Nội"
+          ]
+        ],
+        "trang_thai_du_doan": "chua_xac_dinh_dich"
+      },
+      {
+        "id": "A-cu-00052-18",
+        "dau_vao": "HN - q. hoan kiem : phòng 314, dãy nhà B, lô 8, p. Hagn Bo",
+        "mong_doi": [
+          [
+            "00070",
+            "phòng 314, dãy nhà B, lô 8, Phường Hoàn Kiếm, Thành phố Hà Nội"
+          ]
+        ],
+        "du_doan": [
+          [
+            "00070",
+            "phòng 314, dãy nhà B, lô 8, Phường Hoàn Kiếm, Thành phố Hà Nội"
+          ],
+          [
+            "00082",
+            "phòng 314, dãy nhà B, lô 8, Phường Cửa Nam, Thành phố Hà Nội"
+          ]
+        ],
+        "trang_thai_du_doan": "chua_xac_dinh_dich"
+      },
+      {
+        "id": "A-cu-00463-16",
+        "dau_vao": "xom 4, thon Bắc Hồng,BH,h. Đông Anh,HN",
+        "mong_doi": [
+          [
+            "00466",
+            "xóm 4, thôn Bắc Hồng, Xã Phúc Thịnh, Thành phố Hà Nội"
+          ]
+        ],
+        "du_doan": [
+          [
+            "00493",
+            "xóm 4, thôn Bắc Hồng, Xã Thiên Lộc, Thành phố Hà Nội"
+          ],
+          [
+            "00508",
+            "xóm 4, thôn Bắc Hồng, Xã Vĩnh Thanh, Thành phố Hà Nội"
+          ]
+        ],
+        "trang_thai_du_doan": "chua_xac_dinh_dich"
+      },
+      {
+        "id": "A-cu-00602-16",
+        "dau_vao": "to dan pho 12 DT q. Bắc Từ Liêm HN",
+        "mong_doi": [
+          [
+            "00602",
+            "tổ dân phố 12, Phường Đông Ngạc, Thành phố Hà Nội"
+          ]
+        ],
+        "du_doan": [],
+        "trang_thai_du_doan": "khong_khoi_phuc_duoc"
+      },
+      {
+        "id": "A-cu-00595-16",
+        "dau_vao": "64D đường Hưng Phú TC q. Bắc Từ Liêm HN",
+        "mong_doi": [
+          [
+            "00598",
+            "64D, đường Hưng Phú, Phường Thượng Cát, Thành phố Hà Nội"
+          ]
+        ],
+        "du_doan": [],
+        "trang_thai_du_doan": "khong_khoi_phuc_duoc"
+      },
+      {
+        "id": "A-cu-00623-16",
+        "dau_vao": "19 ngo 20 ngach 3 đường Hưng Phú PC q. Nam Từ Liêm HN",
+        "mong_doi": [
+          [
+            "00622",
+            "19, ngõ 20, ngách 3, đường Hưng Phú, Phường Xuân Phương, Thành phố Hà Nội"
+          ]
+        ],
+        "du_doan": [],
+        "trang_thai_du_doan": "khong_khoi_phuc_duoc"
+      },
+      {
+        "id": "A-cu-00844-08",
+        "dau_vao": "thôn Lao Và Chải Lao Và Chải, huyện Yên Minh, Hà Giang",
+        "mong_doi": [
+          [
+            "00820",
+            "thôn Lao Và Chải, Xã Yên Minh, Tỉnh Tuyên Quang"
+          ]
+        ],
+        "du_doan": [
+          [
+            "00820",
+            "thôn Lao Và, Xã Yên Minh, Tỉnh Tuyên Quang"
+          ]
+        ],
+        "trang_thai_du_doan": "da_chuyen_doi"
+      }
+    ],
+    "khoi_phuc_mo_ho": [
+      {
+        "id": "A-cu-00532-14",
+        "dau_vao": "xom 17, thon Bờ Rạch - Yen Vine - h. gia lam - HN",
+        "mong_doi": [
+          [
+            "00541",
+            "xóm 17, thôn Bờ Rạch, Xã Phù Đổng, Thành phố Hà Nội"
+          ]
+        ],
+        "du_doan": [
+          [
+            "00541",
+            "xóm 17, thôn Bờ Rạch, Xã Phù Đổng, Thành phố Hà Nội"
+          ]
+        ],
+        "trang_thai_du_doan": "da_chuyen_doi"
+      },
+      {
+        "id": "A-cu-00532-08",
+        "dau_vao": "xóm 17, thôn Bờ Rạch, Yên Viên, huyện Gia Lâm Hà Nội",
+        "mong_doi": [
+          [
+            "00541",
+            "xóm 17, thôn Bờ Rạch, Xã Phù Đổng, Thành phố Hà Nội"
+          ]
+        ],
+        "du_doan": [
+          [
+            "00541",
+            "xóm 17, thôn Bờ Rạch, Xã Phù Đổng, Thành phố Hà Nội"
+          ]
+        ],
+        "trang_thai_du_doan": "da_chuyen_doi"
+      },
+      {
+        "id": "A-cu-00532-15",
+        "dau_vao": "Yeen Viên - xoms 17, thoon Bờ Rạch - HN - huyen gia lam",
+        "mong_doi": [
+          [
+            "00541",
+            "xóm 17, thôn Bờ Rạch, Xã Phù Đổng, Thành phố Hà Nội"
+          ]
+        ],
+        "du_doan": [
+          [
+            "00541",
+            "xóm 17, thôn Bờ Rạch, Xã Phù Đổng, Thành phố Hà Nội"
+          ]
+        ],
+        "trang_thai_du_doan": "da_chuyen_doi"
+      },
+      {
+        "id": "A-cu-00532-17",
+        "dau_vao": "Yên V1ên ; x0m 17, th0n Bờ Rạch ; huyên Gia Lâm ; H4 Nội",
+        "mong_doi": [
+          [
+            "00541",
+            "xóm 17, thôn Bờ Rạch, Xã Phù Đổng, Thành phố Hà Nội"
+          ]
+        ],
+        "du_doan": [
+          [
+            "00541",
+            "xóm 17, thôn Bờ Rạch, Xã Phù Đổng, Thành phố Hà Nội"
+          ]
+        ],
+        "trang_thai_du_doan": "da_chuyen_doi"
+      },
+      {
+        "id": "A-cu-00526-14",
+        "dau_vao": "so 100 ngo15 ngach 11 đường Yên Viên, Yen Vine, h. gia lam, HN",
+        "mong_doi": [
+          [
+            "00541",
+            "100, ngõ 15, ngách 11, đường Yên Viên, Xã Phù Đổng, Thành phố Hà Nội"
+          ]
+        ],
+        "du_doan": [
+          [
+            "00541",
+            "100, ngõ 15, ngách 11, đường Yên Viên, Xã Phù Đổng, Thành phố Hà Nội"
+          ]
+        ],
+        "trang_thai_du_doan": "da_chuyen_doi"
+      },
+      {
+        "id": "A-cu-00526-08",
+        "dau_vao": "100, ngõ 15, ngách 11, đường Yên Viên, Yên Viên - huyện Gia Lâm - Hà Nội",
+        "mong_doi": [
+          [
+            "00541",
+            "100, ngõ 15, ngách 11, đường Yên Viên, Xã Phù Đổng, Thành phố Hà Nội"
+          ]
+        ],
+        "du_doan": [
+          [
+            "00541",
+            "100, ngõ 15, ngách 11, đường Yên Viên, Xã Phù Đổng, Thành phố Hà Nội"
+          ]
+        ],
+        "trang_thai_du_doan": "da_chuyen_doi"
+      },
+      {
+        "id": "A-cu-00526-15",
+        "dau_vao": "Yeen Viên - so 100 ngox 15 ngachs 11 đường Yên Viên - HN - huyen gia lam",
+        "mong_doi": [
+          [
+            "00541",
+            "100, ngõ 15, ngách 11, đường Yên Viên, Xã Phù Đổng, Thành phố Hà Nội"
+          ]
+        ],
+        "du_doan": [
+          [
+            "00541",
+            "100, ngõ 15, ngách 11, đường Yên Viên, Xã Phù Đổng, Thành phố Hà Nội"
+          ]
+        ],
+        "trang_thai_du_doan": "da_chuyen_doi"
+      },
+      {
+        "id": "A-cu-00526-17",
+        "dau_vao": "sio 100 ng0 15 ng4ch 11 đường Yên Viên | Yên V1ên | huyên Gia Lâm | H4 Nội",
+        "mong_doi": [
+          [
+            "00541",
+            "100, ngõ 15, ngách 11, đường Yên Viên, Xã Phù Đổng, Thành phố Hà Nội"
+          ]
+        ],
+        "du_doan": [
+          [
+            "00541",
+            "100, ngõ 15, ngách 11, đường Yên Viên, Xã Phù Đổng, Thành phố Hà Nội"
+          ]
+        ],
+        "trang_thai_du_doan": "da_chuyen_doi"
+      }
+    ]
+  }
+}
